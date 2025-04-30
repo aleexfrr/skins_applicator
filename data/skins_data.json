@@ -1,0 +1,4716 @@
+{
+    "assets": [
+        {
+            "appid": 730,
+            "contextid": "2",
+            "assetid": "42862191651",
+            "classid": "3608087501",
+            "instanceid": "6284032517",
+            "amount": "1"
+        },
+        {
+            "appid": 730,
+            "contextid": "2",
+            "assetid": "42862165609",
+            "classid": "4141779060",
+            "instanceid": "480085569",
+            "amount": "1"
+        },
+        {
+            "appid": 730,
+            "contextid": "2",
+            "assetid": "42862163259",
+            "classid": "6216439265",
+            "instanceid": "519977179",
+            "amount": "1"
+        },
+        {
+            "appid": 730,
+            "contextid": "2",
+            "assetid": "42857544259",
+            "classid": "6216351253",
+            "instanceid": "519977179",
+            "amount": "1"
+        },
+        {
+            "appid": 730,
+            "contextid": "2",
+            "assetid": "42857544247",
+            "classid": "6216347861",
+            "instanceid": "519977179",
+            "amount": "1"
+        },
+        {
+            "appid": 730,
+            "contextid": "2",
+            "assetid": "42855166672",
+            "classid": "2736659020",
+            "instanceid": "188530139",
+            "amount": "1"
+        },
+        {
+            "appid": 730,
+            "contextid": "2",
+            "assetid": "42854915206",
+            "classid": "4141803960",
+            "instanceid": "188530139",
+            "amount": "1"
+        },
+        {
+            "appid": 730,
+            "contextid": "2",
+            "assetid": "42854364130",
+            "classid": "2736553692",
+            "instanceid": "188530139",
+            "amount": "1"
+        },
+        {
+            "appid": 730,
+            "contextid": "2",
+            "assetid": "42853502741",
+            "classid": "992317711",
+            "instanceid": "6664714152",
+            "amount": "1"
+        },
+        {
+            "appid": 730,
+            "contextid": "2",
+            "assetid": "38241593771",
+            "classid": "5672009126",
+            "instanceid": "6356516925",
+            "amount": "1"
+        },
+        {
+            "appid": 730,
+            "contextid": "2",
+            "assetid": "42832855592",
+            "classid": "4578734409",
+            "instanceid": "480085569",
+            "amount": "1"
+        },
+        {
+            "appid": 730,
+            "contextid": "2",
+            "assetid": "42802549974",
+            "classid": "992179309",
+            "instanceid": "302028390",
+            "amount": "1"
+        },
+        {
+            "appid": 730,
+            "contextid": "2",
+            "assetid": "36429899141",
+            "classid": "6276299434",
+            "instanceid": "6276337632",
+            "amount": "1"
+        },
+        {
+            "appid": 730,
+            "contextid": "2",
+            "assetid": "42733717188",
+            "classid": "6216400367",
+            "instanceid": "519977179",
+            "amount": "1"
+        },
+        {
+            "appid": 730,
+            "contextid": "2",
+            "assetid": "42666187862",
+            "classid": "3608087501",
+            "instanceid": "6286519992",
+            "amount": "1"
+        },
+        {
+            "appid": 730,
+            "contextid": "2",
+            "assetid": "42658670629",
+            "classid": "1989284146",
+            "instanceid": "302028390",
+            "amount": "1"
+        },
+        {
+            "appid": 730,
+            "contextid": "2",
+            "assetid": "42585602915",
+            "classid": "4141795097",
+            "instanceid": "6289243274",
+            "amount": "1"
+        },
+        {
+            "appid": 730,
+            "contextid": "2",
+            "assetid": "42541447740",
+            "classid": "782801761",
+            "instanceid": "143865972",
+            "amount": "1"
+        },
+        {
+            "appid": 730,
+            "contextid": "2",
+            "assetid": "42541447585",
+            "classid": "2076467957",
+            "instanceid": "188530170",
+            "amount": "1"
+        },
+        {
+            "appid": 730,
+            "contextid": "2",
+            "assetid": "42496688564",
+            "classid": "3608085066",
+            "instanceid": "6276979965",
+            "amount": "1"
+        },
+        {
+            "appid": 730,
+            "contextid": "2",
+            "assetid": "42437820801",
+            "classid": "6216346470",
+            "instanceid": "519977179",
+            "amount": "1"
+        },
+        {
+            "appid": 730,
+            "contextid": "2",
+            "assetid": "42260095536",
+            "classid": "3608119512",
+            "instanceid": "188530139",
+            "amount": "1"
+        },
+        {
+            "appid": 730,
+            "contextid": "2",
+            "assetid": "42234410435",
+            "classid": "6216346711",
+            "instanceid": "519977179",
+            "amount": "1"
+        },
+        {
+            "appid": 730,
+            "contextid": "2",
+            "assetid": "42076043816",
+            "classid": "6216346711",
+            "instanceid": "519977179",
+            "amount": "1"
+        },
+        {
+            "appid": 730,
+            "contextid": "2",
+            "assetid": "33543585714",
+            "classid": "5537026493",
+            "instanceid": "0",
+            "amount": "1"
+        },
+        {
+            "appid": 730,
+            "contextid": "2",
+            "assetid": "33543585713",
+            "classid": "5537026494",
+            "instanceid": "0",
+            "amount": "1"
+        },
+        {
+            "appid": 730,
+            "contextid": "2",
+            "assetid": "41840950328",
+            "classid": "6216351253",
+            "instanceid": "519977179",
+            "amount": "1"
+        },
+        {
+            "appid": 730,
+            "contextid": "2",
+            "assetid": "41683204173",
+            "classid": "6216351623",
+            "instanceid": "519977179",
+            "amount": "1"
+        },
+        {
+            "appid": 730,
+            "contextid": "2",
+            "assetid": "41634476466",
+            "classid": "6610970132",
+            "instanceid": "565664004",
+            "amount": "1"
+        },
+        {
+            "appid": 730,
+            "contextid": "2",
+            "assetid": "41607186557",
+            "classid": "2077639777",
+            "instanceid": "188530139",
+            "amount": "1"
+        },
+        {
+            "appid": 730,
+            "contextid": "2",
+            "assetid": "41380089432",
+            "classid": "6216346711",
+            "instanceid": "519977179",
+            "amount": "1"
+        },
+        {
+            "appid": 730,
+            "contextid": "2",
+            "assetid": "41316290463",
+            "classid": "6216346470",
+            "instanceid": "519977179",
+            "amount": "1"
+        },
+        {
+            "appid": 730,
+            "contextid": "2",
+            "assetid": "41316290441",
+            "classid": "6216347861",
+            "instanceid": "519977179",
+            "amount": "1"
+        },
+        {
+            "appid": 730,
+            "contextid": "2",
+            "assetid": "41316290428",
+            "classid": "6216351253",
+            "instanceid": "519977179",
+            "amount": "1"
+        },
+        {
+            "appid": 730,
+            "contextid": "2",
+            "assetid": "41315615191",
+            "classid": "6216347320",
+            "instanceid": "519977179",
+            "amount": "1"
+        },
+        {
+            "appid": 730,
+            "contextid": "2",
+            "assetid": "41272873732",
+            "classid": "6216351623",
+            "instanceid": "6574017693",
+            "amount": "1"
+        },
+        {
+            "appid": 730,
+            "contextid": "2",
+            "assetid": "41160712029",
+            "classid": "6216347861",
+            "instanceid": "519977179",
+            "amount": "1"
+        },
+        {
+            "appid": 730,
+            "contextid": "2",
+            "assetid": "41159800223",
+            "classid": "6216351623",
+            "instanceid": "519977179",
+            "amount": "1"
+        },
+        {
+            "appid": 730,
+            "contextid": "2",
+            "assetid": "40734502862",
+            "classid": "6216347861",
+            "instanceid": "519977179",
+            "amount": "1"
+        },
+        {
+            "appid": 730,
+            "contextid": "2",
+            "assetid": "40604282788",
+            "classid": "6409281019",
+            "instanceid": "6360294237",
+            "amount": "1"
+        },
+        {
+            "appid": 730,
+            "contextid": "2",
+            "assetid": "40508667056",
+            "classid": "6216351253",
+            "instanceid": "519977179",
+            "amount": "1"
+        },
+        {
+            "appid": 730,
+            "contextid": "2",
+            "assetid": "42864568525",
+            "classid": "4141779073",
+            "instanceid": "519977179",
+            "amount": "1"
+        },
+        {
+            "appid": 730,
+            "contextid": "2",
+            "assetid": "40349093062",
+            "classid": "6216351623",
+            "instanceid": "519977179",
+            "amount": "1"
+        },
+        {
+            "appid": 730,
+            "contextid": "2",
+            "assetid": "40349093002",
+            "classid": "6216346711",
+            "instanceid": "519977179",
+            "amount": "1"
+        },
+        {
+            "appid": 730,
+            "contextid": "2",
+            "assetid": "30390024996",
+            "classid": "5137072796",
+            "instanceid": "5598608734",
+            "amount": "1"
+        },
+        {
+            "appid": 730,
+            "contextid": "2",
+            "assetid": "30192254199",
+            "classid": "4614639254",
+            "instanceid": "188530139",
+            "amount": "1"
+        },
+        {
+            "appid": 730,
+            "contextid": "2",
+            "assetid": "30192254122",
+            "classid": "4614639254",
+            "instanceid": "188530139",
+            "amount": "1"
+        },
+        {
+            "appid": 730,
+            "contextid": "2",
+            "assetid": "30192253937",
+            "classid": "4614639254",
+            "instanceid": "188530139",
+            "amount": "1"
+        },
+        {
+            "appid": 730,
+            "contextid": "2",
+            "assetid": "30192253899",
+            "classid": "4614639254",
+            "instanceid": "188530139",
+            "amount": "1"
+        },
+        {
+            "appid": 730,
+            "contextid": "2",
+            "assetid": "30192253840",
+            "classid": "4614639254",
+            "instanceid": "188530139",
+            "amount": "1"
+        },
+        {
+            "appid": 730,
+            "contextid": "2",
+            "assetid": "30192253770",
+            "classid": "4614639254",
+            "instanceid": "188530139",
+            "amount": "1"
+        },
+        {
+            "appid": 730,
+            "contextid": "2",
+            "assetid": "30192253742",
+            "classid": "4614639254",
+            "instanceid": "188530139",
+            "amount": "1"
+        },
+        {
+            "appid": 730,
+            "contextid": "2",
+            "assetid": "30192253687",
+            "classid": "4614639254",
+            "instanceid": "188530139",
+            "amount": "1"
+        },
+        {
+            "appid": 730,
+            "contextid": "2",
+            "assetid": "30192253632",
+            "classid": "4614639254",
+            "instanceid": "188530139",
+            "amount": "1"
+        },
+        {
+            "appid": 730,
+            "contextid": "2",
+            "assetid": "30192253570",
+            "classid": "4614639254",
+            "instanceid": "188530139",
+            "amount": "1"
+        },
+        {
+            "appid": 730,
+            "contextid": "2",
+            "assetid": "30192253532",
+            "classid": "4614639254",
+            "instanceid": "188530139",
+            "amount": "1"
+        },
+        {
+            "appid": 730,
+            "contextid": "2",
+            "assetid": "30192253511",
+            "classid": "4614639254",
+            "instanceid": "188530139",
+            "amount": "1"
+        },
+        {
+            "appid": 730,
+            "contextid": "2",
+            "assetid": "30192253479",
+            "classid": "4614639254",
+            "instanceid": "188530139",
+            "amount": "1"
+        },
+        {
+            "appid": 730,
+            "contextid": "2",
+            "assetid": "30192253398",
+            "classid": "4614639254",
+            "instanceid": "188530139",
+            "amount": "1"
+        },
+        {
+            "appid": 730,
+            "contextid": "2",
+            "assetid": "30192253366",
+            "classid": "4614639254",
+            "instanceid": "188530139",
+            "amount": "1"
+        },
+        {
+            "appid": 730,
+            "contextid": "2",
+            "assetid": "30192253325",
+            "classid": "4614639254",
+            "instanceid": "188530139",
+            "amount": "1"
+        },
+        {
+            "appid": 730,
+            "contextid": "2",
+            "assetid": "30192253282",
+            "classid": "4614639254",
+            "instanceid": "188530139",
+            "amount": "1"
+        },
+        {
+            "appid": 730,
+            "contextid": "2",
+            "assetid": "30191600569",
+            "classid": "4614639254",
+            "instanceid": "188530139",
+            "amount": "1"
+        },
+        {
+            "appid": 730,
+            "contextid": "2",
+            "assetid": "30191600511",
+            "classid": "4614639254",
+            "instanceid": "188530139",
+            "amount": "1"
+        },
+        {
+            "appid": 730,
+            "contextid": "2",
+            "assetid": "30191600475",
+            "classid": "4614639254",
+            "instanceid": "188530139",
+            "amount": "1"
+        },
+        {
+            "appid": 730,
+            "contextid": "2",
+            "assetid": "30191600446",
+            "classid": "4614639254",
+            "instanceid": "188530139",
+            "amount": "1"
+        },
+        {
+            "appid": 730,
+            "contextid": "2",
+            "assetid": "30191600117",
+            "classid": "4614639254",
+            "instanceid": "188530139",
+            "amount": "1"
+        },
+        {
+            "appid": 730,
+            "contextid": "2",
+            "assetid": "30191600075",
+            "classid": "4614639254",
+            "instanceid": "188530139",
+            "amount": "1"
+        },
+        {
+            "appid": 730,
+            "contextid": "2",
+            "assetid": "30191600004",
+            "classid": "4614639254",
+            "instanceid": "188530139",
+            "amount": "1"
+        },
+        {
+            "appid": 730,
+            "contextid": "2",
+            "assetid": "30191599947",
+            "classid": "4614639254",
+            "instanceid": "188530139",
+            "amount": "1"
+        },
+        {
+            "appid": 730,
+            "contextid": "2",
+            "assetid": "30191599888",
+            "classid": "4614639254",
+            "instanceid": "188530139",
+            "amount": "1"
+        },
+        {
+            "appid": 730,
+            "contextid": "2",
+            "assetid": "30191599767",
+            "classid": "4614639254",
+            "instanceid": "188530139",
+            "amount": "1"
+        },
+        {
+            "appid": 730,
+            "contextid": "2",
+            "assetid": "30191599722",
+            "classid": "4614639254",
+            "instanceid": "188530139",
+            "amount": "1"
+        },
+        {
+            "appid": 730,
+            "contextid": "2",
+            "assetid": "30191599669",
+            "classid": "4614639254",
+            "instanceid": "188530139",
+            "amount": "1"
+        },
+        {
+            "appid": 730,
+            "contextid": "2",
+            "assetid": "30191599632",
+            "classid": "4614639254",
+            "instanceid": "188530139",
+            "amount": "1"
+        },
+        {
+            "appid": 730,
+            "contextid": "2",
+            "assetid": "30191599607",
+            "classid": "4614639254",
+            "instanceid": "188530139",
+            "amount": "1"
+        },
+        {
+            "appid": 730,
+            "contextid": "2",
+            "assetid": "30191599569",
+            "classid": "4614639254",
+            "instanceid": "188530139",
+            "amount": "1"
+        },
+        {
+            "appid": 730,
+            "contextid": "2",
+            "assetid": "30191599524",
+            "classid": "4614639254",
+            "instanceid": "188530139",
+            "amount": "1"
+        },
+        {
+            "appid": 730,
+            "contextid": "2",
+            "assetid": "30191599476",
+            "classid": "4614639254",
+            "instanceid": "188530139",
+            "amount": "1"
+        },
+        {
+            "appid": 730,
+            "contextid": "2",
+            "assetid": "30191599425",
+            "classid": "4614639254",
+            "instanceid": "188530139",
+            "amount": "1"
+        },
+        {
+            "appid": 730,
+            "contextid": "2",
+            "assetid": "30191599357",
+            "classid": "4614639254",
+            "instanceid": "188530139",
+            "amount": "1"
+        },
+        {
+            "appid": 730,
+            "contextid": "2",
+            "assetid": "30184038352",
+            "classid": "4614639460",
+            "instanceid": "188530139",
+            "amount": "1"
+        },
+        {
+            "appid": 730,
+            "contextid": "2",
+            "assetid": "30184038334",
+            "classid": "4614639460",
+            "instanceid": "188530139",
+            "amount": "1"
+        },
+        {
+            "appid": 730,
+            "contextid": "2",
+            "assetid": "30184038309",
+            "classid": "4614639460",
+            "instanceid": "188530139",
+            "amount": "1"
+        },
+        {
+            "appid": 730,
+            "contextid": "2",
+            "assetid": "30184038280",
+            "classid": "4614639460",
+            "instanceid": "188530139",
+            "amount": "1"
+        },
+        {
+            "appid": 730,
+            "contextid": "2",
+            "assetid": "30184038261",
+            "classid": "4614639460",
+            "instanceid": "188530139",
+            "amount": "1"
+        },
+        {
+            "appid": 730,
+            "contextid": "2",
+            "assetid": "30184038154",
+            "classid": "4614639460",
+            "instanceid": "188530139",
+            "amount": "1"
+        },
+        {
+            "appid": 730,
+            "contextid": "2",
+            "assetid": "30184038138",
+            "classid": "4614639460",
+            "instanceid": "188530139",
+            "amount": "1"
+        },
+        {
+            "appid": 730,
+            "contextid": "2",
+            "assetid": "30184038123",
+            "classid": "4614639460",
+            "instanceid": "188530139",
+            "amount": "1"
+        },
+        {
+            "appid": 730,
+            "contextid": "2",
+            "assetid": "30184038119",
+            "classid": "4614639460",
+            "instanceid": "188530139",
+            "amount": "1"
+        },
+        {
+            "appid": 730,
+            "contextid": "2",
+            "assetid": "30184038105",
+            "classid": "4614639460",
+            "instanceid": "188530139",
+            "amount": "1"
+        },
+        {
+            "appid": 730,
+            "contextid": "2",
+            "assetid": "30184038089",
+            "classid": "4614639460",
+            "instanceid": "188530139",
+            "amount": "1"
+        },
+        {
+            "appid": 730,
+            "contextid": "2",
+            "assetid": "30184012512",
+            "classid": "4614639460",
+            "instanceid": "188530139",
+            "amount": "1"
+        },
+        {
+            "appid": 730,
+            "contextid": "2",
+            "assetid": "30184012503",
+            "classid": "4614639460",
+            "instanceid": "188530139",
+            "amount": "1"
+        },
+        {
+            "appid": 730,
+            "contextid": "2",
+            "assetid": "30184012490",
+            "classid": "4614639460",
+            "instanceid": "188530139",
+            "amount": "1"
+        },
+        {
+            "appid": 730,
+            "contextid": "2",
+            "assetid": "30184012478",
+            "classid": "4614639460",
+            "instanceid": "188530139",
+            "amount": "1"
+        },
+        {
+            "appid": 730,
+            "contextid": "2",
+            "assetid": "30184012464",
+            "classid": "4614639460",
+            "instanceid": "188530139",
+            "amount": "1"
+        },
+        {
+            "appid": 730,
+            "contextid": "2",
+            "assetid": "30184012451",
+            "classid": "4614639460",
+            "instanceid": "188530139",
+            "amount": "1"
+        },
+        {
+            "appid": 730,
+            "contextid": "2",
+            "assetid": "30184012436",
+            "classid": "4614639460",
+            "instanceid": "188530139",
+            "amount": "1"
+        },
+        {
+            "appid": 730,
+            "contextid": "2",
+            "assetid": "30184012322",
+            "classid": "4614639460",
+            "instanceid": "188530139",
+            "amount": "1"
+        },
+        {
+            "appid": 730,
+            "contextid": "2",
+            "assetid": "30184012308",
+            "classid": "4614639460",
+            "instanceid": "188530139",
+            "amount": "1"
+        },
+        {
+            "appid": 730,
+            "contextid": "2",
+            "assetid": "30184012296",
+            "classid": "4614639460",
+            "instanceid": "188530139",
+            "amount": "1"
+        },
+        {
+            "appid": 730,
+            "contextid": "2",
+            "assetid": "30184012286",
+            "classid": "4614639460",
+            "instanceid": "188530139",
+            "amount": "1"
+        },
+        {
+            "appid": 730,
+            "contextid": "2",
+            "assetid": "30184012269",
+            "classid": "4614639460",
+            "instanceid": "188530139",
+            "amount": "1"
+        },
+        {
+            "appid": 730,
+            "contextid": "2",
+            "assetid": "30184012255",
+            "classid": "4614639460",
+            "instanceid": "188530139",
+            "amount": "1"
+        },
+        {
+            "appid": 730,
+            "contextid": "2",
+            "assetid": "30184012241",
+            "classid": "4614639460",
+            "instanceid": "188530139",
+            "amount": "1"
+        },
+        {
+            "appid": 730,
+            "contextid": "2",
+            "assetid": "30184012231",
+            "classid": "4614639460",
+            "instanceid": "188530139",
+            "amount": "1"
+        },
+        {
+            "appid": 730,
+            "contextid": "2",
+            "assetid": "30184012223",
+            "classid": "4614639460",
+            "instanceid": "188530139",
+            "amount": "1"
+        },
+        {
+            "appid": 730,
+            "contextid": "2",
+            "assetid": "30184012204",
+            "classid": "4614639460",
+            "instanceid": "188530139",
+            "amount": "1"
+        },
+        {
+            "appid": 730,
+            "contextid": "2",
+            "assetid": "30184012195",
+            "classid": "4614639460",
+            "instanceid": "188530139",
+            "amount": "1"
+        },
+        {
+            "appid": 730,
+            "contextid": "2",
+            "assetid": "30184012179",
+            "classid": "4614639460",
+            "instanceid": "188530139",
+            "amount": "1"
+        },
+        {
+            "appid": 730,
+            "contextid": "2",
+            "assetid": "30184012157",
+            "classid": "4614639460",
+            "instanceid": "188530139",
+            "amount": "1"
+        },
+        {
+            "appid": 730,
+            "contextid": "2",
+            "assetid": "30184012144",
+            "classid": "4614639460",
+            "instanceid": "188530139",
+            "amount": "1"
+        },
+        {
+            "appid": 730,
+            "contextid": "2",
+            "assetid": "30184012127",
+            "classid": "4614639460",
+            "instanceid": "188530139",
+            "amount": "1"
+        },
+        {
+            "appid": 730,
+            "contextid": "2",
+            "assetid": "30184012111",
+            "classid": "4614639460",
+            "instanceid": "188530139",
+            "amount": "1"
+        },
+        {
+            "appid": 730,
+            "contextid": "2",
+            "assetid": "30184012102",
+            "classid": "4614639460",
+            "instanceid": "188530139",
+            "amount": "1"
+        },
+        {
+            "appid": 730,
+            "contextid": "2",
+            "assetid": "30184012076",
+            "classid": "4614639460",
+            "instanceid": "188530139",
+            "amount": "1"
+        },
+        {
+            "appid": 730,
+            "contextid": "2",
+            "assetid": "30184012054",
+            "classid": "4614639460",
+            "instanceid": "188530139",
+            "amount": "1"
+        },
+        {
+            "appid": 730,
+            "contextid": "2",
+            "assetid": "30184012041",
+            "classid": "4614639460",
+            "instanceid": "188530139",
+            "amount": "1"
+        },
+        {
+            "appid": 730,
+            "contextid": "2",
+            "assetid": "30184012025",
+            "classid": "4614639460",
+            "instanceid": "188530139",
+            "amount": "1"
+        },
+        {
+            "appid": 730,
+            "contextid": "2",
+            "assetid": "30184011908",
+            "classid": "4614639460",
+            "instanceid": "188530139",
+            "amount": "1"
+        },
+        {
+            "appid": 730,
+            "contextid": "2",
+            "assetid": "30184011896",
+            "classid": "4614639460",
+            "instanceid": "188530139",
+            "amount": "1"
+        },
+        {
+            "appid": 730,
+            "contextid": "2",
+            "assetid": "30184011888",
+            "classid": "4614639460",
+            "instanceid": "188530139",
+            "amount": "1"
+        },
+        {
+            "appid": 730,
+            "contextid": "2",
+            "assetid": "30184011871",
+            "classid": "4614639460",
+            "instanceid": "188530139",
+            "amount": "1"
+        },
+        {
+            "appid": 730,
+            "contextid": "2",
+            "assetid": "30184011750",
+            "classid": "4614639460",
+            "instanceid": "188530139",
+            "amount": "1"
+        },
+        {
+            "appid": 730,
+            "contextid": "2",
+            "assetid": "30184011740",
+            "classid": "4614639460",
+            "instanceid": "188530139",
+            "amount": "1"
+        },
+        {
+            "appid": 730,
+            "contextid": "2",
+            "assetid": "30184011727",
+            "classid": "4614639460",
+            "instanceid": "188530139",
+            "amount": "1"
+        },
+        {
+            "appid": 730,
+            "contextid": "2",
+            "assetid": "30184011710",
+            "classid": "4614639460",
+            "instanceid": "188530139",
+            "amount": "1"
+        },
+        {
+            "appid": 730,
+            "contextid": "2",
+            "assetid": "30184011689",
+            "classid": "4614639460",
+            "instanceid": "188530139",
+            "amount": "1"
+        },
+        {
+            "appid": 730,
+            "contextid": "2",
+            "assetid": "30184011674",
+            "classid": "4614639460",
+            "instanceid": "188530139",
+            "amount": "1"
+        },
+        {
+            "appid": 730,
+            "contextid": "2",
+            "assetid": "30184011662",
+            "classid": "4614639460",
+            "instanceid": "188530139",
+            "amount": "1"
+        },
+        {
+            "appid": 730,
+            "contextid": "2",
+            "assetid": "30184011647",
+            "classid": "4614639460",
+            "instanceid": "188530139",
+            "amount": "1"
+        },
+        {
+            "appid": 730,
+            "contextid": "2",
+            "assetid": "30184011633",
+            "classid": "4614639460",
+            "instanceid": "188530139",
+            "amount": "1"
+        },
+        {
+            "appid": 730,
+            "contextid": "2",
+            "assetid": "30184011594",
+            "classid": "4614639460",
+            "instanceid": "188530139",
+            "amount": "1"
+        },
+        {
+            "appid": 730,
+            "contextid": "2",
+            "assetid": "30184011578",
+            "classid": "4614639460",
+            "instanceid": "188530139",
+            "amount": "1"
+        },
+        {
+            "appid": 730,
+            "contextid": "2",
+            "assetid": "30184011560",
+            "classid": "4614639460",
+            "instanceid": "188530139",
+            "amount": "1"
+        },
+        {
+            "appid": 730,
+            "contextid": "2",
+            "assetid": "30184011549",
+            "classid": "4614639460",
+            "instanceid": "188530139",
+            "amount": "1"
+        },
+        {
+            "appid": 730,
+            "contextid": "2",
+            "assetid": "30184011535",
+            "classid": "4614639460",
+            "instanceid": "188530139",
+            "amount": "1"
+        },
+        {
+            "appid": 730,
+            "contextid": "2",
+            "assetid": "30184011472",
+            "classid": "4614639460",
+            "instanceid": "188530139",
+            "amount": "1"
+        },
+        {
+            "appid": 730,
+            "contextid": "2",
+            "assetid": "30181185380",
+            "classid": "4614639460",
+            "instanceid": "188530139",
+            "amount": "1"
+        },
+        {
+            "appid": 730,
+            "contextid": "2",
+            "assetid": "30181185368",
+            "classid": "4614639460",
+            "instanceid": "188530139",
+            "amount": "1"
+        },
+        {
+            "appid": 730,
+            "contextid": "2",
+            "assetid": "30181185359",
+            "classid": "4614639460",
+            "instanceid": "188530139",
+            "amount": "1"
+        },
+        {
+            "appid": 730,
+            "contextid": "2",
+            "assetid": "30181185349",
+            "classid": "4614639460",
+            "instanceid": "188530139",
+            "amount": "1"
+        },
+        {
+            "appid": 730,
+            "contextid": "2",
+            "assetid": "30181185284",
+            "classid": "4614639460",
+            "instanceid": "188530139",
+            "amount": "1"
+        },
+        {
+            "appid": 730,
+            "contextid": "2",
+            "assetid": "30181185270",
+            "classid": "4614639460",
+            "instanceid": "188530139",
+            "amount": "1"
+        },
+        {
+            "appid": 730,
+            "contextid": "2",
+            "assetid": "30181185262",
+            "classid": "4614639460",
+            "instanceid": "188530139",
+            "amount": "1"
+        },
+        {
+            "appid": 730,
+            "contextid": "2",
+            "assetid": "30181185247",
+            "classid": "4614639460",
+            "instanceid": "188530139",
+            "amount": "1"
+        },
+        {
+            "appid": 730,
+            "contextid": "2",
+            "assetid": "30181185237",
+            "classid": "4614639460",
+            "instanceid": "188530139",
+            "amount": "1"
+        },
+        {
+            "appid": 730,
+            "contextid": "2",
+            "assetid": "30174494982",
+            "classid": "6276298784",
+            "instanceid": "6276302549",
+            "amount": "1"
+        },
+        {
+            "appid": 730,
+            "contextid": "2",
+            "assetid": "30171701256",
+            "classid": "4614639460",
+            "instanceid": "188530139",
+            "amount": "1"
+        },
+        {
+            "appid": 730,
+            "contextid": "2",
+            "assetid": "30171701218",
+            "classid": "4614639460",
+            "instanceid": "188530139",
+            "amount": "1"
+        },
+        {
+            "appid": 730,
+            "contextid": "2",
+            "assetid": "30171701203",
+            "classid": "4614639460",
+            "instanceid": "188530139",
+            "amount": "1"
+        },
+        {
+            "appid": 730,
+            "contextid": "2",
+            "assetid": "30171701174",
+            "classid": "4614639460",
+            "instanceid": "188530139",
+            "amount": "1"
+        },
+        {
+            "appid": 730,
+            "contextid": "2",
+            "assetid": "30171701153",
+            "classid": "4614639460",
+            "instanceid": "188530139",
+            "amount": "1"
+        },
+        {
+            "appid": 730,
+            "contextid": "2",
+            "assetid": "30171701108",
+            "classid": "4614639460",
+            "instanceid": "188530139",
+            "amount": "1"
+        },
+        {
+            "appid": 730,
+            "contextid": "2",
+            "assetid": "30171701093",
+            "classid": "4614639460",
+            "instanceid": "188530139",
+            "amount": "1"
+        },
+        {
+            "appid": 730,
+            "contextid": "2",
+            "assetid": "30171701078",
+            "classid": "4614639460",
+            "instanceid": "188530139",
+            "amount": "1"
+        },
+        {
+            "appid": 730,
+            "contextid": "2",
+            "assetid": "30171701064",
+            "classid": "4614639460",
+            "instanceid": "188530139",
+            "amount": "1"
+        },
+        {
+            "appid": 730,
+            "contextid": "2",
+            "assetid": "30171701045",
+            "classid": "4614639460",
+            "instanceid": "188530139",
+            "amount": "1"
+        },
+        {
+            "appid": 730,
+            "contextid": "2",
+            "assetid": "30171701032",
+            "classid": "4614639460",
+            "instanceid": "188530139",
+            "amount": "1"
+        },
+        {
+            "appid": 730,
+            "contextid": "2",
+            "assetid": "30171701021",
+            "classid": "4614639460",
+            "instanceid": "188530139",
+            "amount": "1"
+        },
+        {
+            "appid": 730,
+            "contextid": "2",
+            "assetid": "30171701005",
+            "classid": "4614639460",
+            "instanceid": "188530139",
+            "amount": "1"
+        },
+        {
+            "appid": 730,
+            "contextid": "2",
+            "assetid": "30171700997",
+            "classid": "4614639460",
+            "instanceid": "188530139",
+            "amount": "1"
+        },
+        {
+            "appid": 730,
+            "contextid": "2",
+            "assetid": "30171700972",
+            "classid": "4614639460",
+            "instanceid": "188530139",
+            "amount": "1"
+        },
+        {
+            "appid": 730,
+            "contextid": "2",
+            "assetid": "30171700950",
+            "classid": "4614639460",
+            "instanceid": "188530139",
+            "amount": "1"
+        },
+        {
+            "appid": 730,
+            "contextid": "2",
+            "assetid": "30171700937",
+            "classid": "4614639460",
+            "instanceid": "188530139",
+            "amount": "1"
+        },
+        {
+            "appid": 730,
+            "contextid": "2",
+            "assetid": "30171700924",
+            "classid": "4614639460",
+            "instanceid": "188530139",
+            "amount": "1"
+        },
+        {
+            "appid": 730,
+            "contextid": "2",
+            "assetid": "30171700907",
+            "classid": "4614639460",
+            "instanceid": "188530139",
+            "amount": "1"
+        }
+    ],
+    "descriptions": [
+        {
+            "appid": 730,
+            "classid": "4141779073",
+            "instanceid": "519977179",
+            "currency": 0,
+            "background_color": "",
+            "icon_url": "-9a81dlWLwJ2UUGcVs_nsVtzdOEdtWwKGZZLQHTxDZ7I56KU0Zwwo4NUX4oFJZEHLbXA6Q1NL4kmrAlOA0_FVPCi2t_fUkRxNztDu4W1OQhm1uDbeDJM7dCJgoGZkbnyYuiEwTwGsZYk3euUpt6k2FK2qks9N2v1I4OVIwE4YV6FrAXrw-btm9bi63zVXqmU",
+            "descriptions": [
+                {
+                    "type": "html",
+                    "value": "Se puede describir al líder de «los Profesionales» como fanfarrón, chistoso y totalmente indiferente al sufrimiento de los demás. Él diría que es un tipo cualquiera, un tipo al que le gusta pasarlo bien durante el fin de semana con los recaudadores de impuestos locales, armados. Le quita importancia a la gravedad de cualquier situación complicada en la que se ve involucrado, incluso si es el único superviviente, acribillado con balas, con solo unos segundos de margen para reventar la caja fuerte.\n\nEsta máscara blanca de hockey y la camisa de flores estaban de moda durante su fase de vicio. \n\n<i>Empecé a peinarme para atrás y a usar gafas de sol.</i>",
+                    "name": "description"
+                },
+                {
+                    "type": "html",
+                    "value": " ",
+                    "name": "blank"
+                },
+                {
+                    "type": "html",
+                    "value": "Agentes de Broken Fang",
+                    "color": "9da1a9",
+                    "name": "itemset_name"
+                },
+                {
+                    "type": "html",
+                    "value": " ",
+                    "name": "blank"
+                }
+            ],
+            "tradable": 1,
+            "actions": [
+                {
+                    "link": "steam://rungame/730/76561202255233023/+csgo_econ_action_preview%20S%owner_steamid%A%assetid%D16582746894140933436",
+                    "name": "Inspeccionar en el juego..."
+                }
+            ],
+            "name": "Sr. Bloody «Miami» Darryl | Los Profesionales",
+            "name_color": "D2D2D2",
+            "type": "Agente maestro",
+            "market_name": "Sr. Bloody «Miami» Darryl | Los Profesionales",
+            "market_hash_name": "Sir Bloody Miami Darryl | The Professionals",
+            "market_actions": [
+                {
+                    "link": "steam://rungame/730/76561202255233023/+csgo_econ_action_preview%20M%listingid%A%assetid%D16582746894140933436",
+                    "name": "Inspeccionar en el juego..."
+                }
+            ],
+            "commodity": 0,
+            "market_tradable_restriction": 7,
+            "market_marketable_restriction": 7,
+            "marketable": 1,
+            "tags": [
+                {
+                    "category": "Type",
+                    "internal_name": "Type_CustomPlayer",
+                    "localized_category_name": "Tipo",
+                    "localized_tag_name": "Agente"
+                },
+                {
+                    "category": "ItemSet",
+                    "internal_name": "set_op10_characters",
+                    "localized_category_name": "Colección",
+                    "localized_tag_name": "Agentes de Broken Fang"
+                },
+                {
+                    "category": "Quality",
+                    "internal_name": "normal",
+                    "localized_category_name": "Categoría",
+                    "localized_tag_name": "Normal"
+                },
+                {
+                    "category": "Rarity",
+                    "internal_name": "Rarity_Ancient_Character",
+                    "localized_category_name": "Calidad",
+                    "localized_tag_name": "maestro",
+                    "color": "eb4b4b"
+                }
+            ]
+        },
+        {
+            "appid": 730,
+            "classid": "3608087501",
+            "instanceid": "6284032517",
+            "currency": 0,
+            "background_color": "",
+            "icon_url": "-9a81dlWLwJ2UUGcVs_nsVtzdOEdtWwKGZZLQHTxDZ7I56KU0Zwwo4NUX4oFJZEHLbXH5ApeO4YmlhxYQknCRvCo04DEVlxkKgposr-kLAtl7PLFTjdN_tGJk5KOkvnLP7LWnn8fsZxy2OqU9tqg2lDl-kFsZWnzIIWUewY3Zg7X-wC4l-bqg8C77s7Ln2wj5Hf3Ceh02w",
+            "descriptions": [
+                {
+                    "type": "html",
+                    "value": "Estado: Recién fabricado",
+                    "name": "exterior_wear"
+                },
+                {
+                    "type": "html",
+                    "value": " ",
+                    "name": "blank"
+                },
+                {
+                    "type": "html",
+                    "value": "Tan cara como potente, la Desert Eagle es una emblemática pistola difícil de dominar pero sorprendentemente precisa a larga distancia. Se ha aplicado un patrón verde con una representación de Jörmungandr, la Serpiente de Midgard.\n\n<i>Que despierten los dioses.</i>",
+                    "name": "description"
+                },
+                {
+                    "type": "html",
+                    "value": " ",
+                    "name": "blank"
+                },
+                {
+                    "type": "html",
+                    "value": "Colección Nórdica",
+                    "color": "9da1a9",
+                    "name": "itemset_name"
+                },
+                {
+                    "type": "html",
+                    "value": " ",
+                    "name": "blank"
+                },
+                {
+                    "type": "html",
+                    "value": "<br><div id=\"sticker_info\" class=\"sticker_info\" style=\"border: 2px solid rgb(102, 102, 102); border-radius: 6px; width=100; margin:4px; padding:8px;\"><center><img width=64 height=48 src=\"https://steamcdn-a.akamaihd.net/apps/730/icons/econ/stickers/antwerp2022/sig_vini.ace0ea530ec36ccdda8a6571769b49bb6bddbedc.png\" title=\"Pegatina: VINI | Amberes 2022\"><img width=64 height=48 src=\"https://steamcdn-a.akamaihd.net/apps/730/icons/econ/stickers/antwerp2022/mibr.c267c554fc66a23139d708d80eb0d39c9c72f4d4.png\" title=\"Pegatina: MIBR | Amberes 2022\"><img width=64 height=48 src=\"https://steamcdn-a.akamaihd.net/apps/730/icons/econ/stickers/antwerp2022/mibr.c267c554fc66a23139d708d80eb0d39c9c72f4d4.png\" title=\"Pegatina: MIBR | Amberes 2022\"><img width=64 height=48 src=\"https://steamcdn-a.akamaihd.net/apps/730/icons/econ/stickers/antwerp2022/mibr.c267c554fc66a23139d708d80eb0d39c9c72f4d4.png\" title=\"Pegatina: MIBR | Amberes 2022\"><br>Pegatina: VINI | Amberes 2022, MIBR | Amberes 2022, MIBR | Amberes 2022, MIBR | Amberes 2022</center></div>",
+                    "name": "sticker_info"
+                }
+            ],
+            "tradable": 1,
+            "actions": [
+                {
+                    "link": "steam://rungame/730/76561202255233023/+csgo_econ_action_preview%20S%owner_steamid%A%assetid%D11595894167165505197",
+                    "name": "Inspeccionar en el juego..."
+                }
+            ],
+            "name": "Desert Eagle | Jörmungandr esmeralda",
+            "name_color": "D2D2D2",
+            "type": "Pistola de tipo restringido",
+            "market_name": "Desert Eagle | Jörmungandr esmeralda (Recién fabricado)",
+            "market_hash_name": "Desert Eagle | Emerald Jörmungandr (Factory New)",
+            "market_actions": [
+                {
+                    "link": "steam://rungame/730/76561202255233023/+csgo_econ_action_preview%20M%listingid%A%assetid%D11595894167165505197",
+                    "name": "Inspeccionar en el juego..."
+                }
+            ],
+            "commodity": 0,
+            "market_tradable_restriction": 7,
+            "market_marketable_restriction": 7,
+            "marketable": 1,
+            "tags": [
+                {
+                    "category": "Type",
+                    "internal_name": "CSGO_Type_Pistol",
+                    "localized_category_name": "Tipo",
+                    "localized_tag_name": "Pistola"
+                },
+                {
+                    "category": "Weapon",
+                    "internal_name": "weapon_deagle",
+                    "localized_category_name": "Arma",
+                    "localized_tag_name": "Desert Eagle"
+                },
+                {
+                    "category": "ItemSet",
+                    "internal_name": "set_norse",
+                    "localized_category_name": "Colección",
+                    "localized_tag_name": "Colección Nórdica"
+                },
+                {
+                    "category": "Quality",
+                    "internal_name": "normal",
+                    "localized_category_name": "Categoría",
+                    "localized_tag_name": "Normal"
+                },
+                {
+                    "category": "Rarity",
+                    "internal_name": "Rarity_Mythical_Weapon",
+                    "localized_category_name": "Calidad",
+                    "localized_tag_name": "de tipo restringido",
+                    "color": "8847ff"
+                },
+                {
+                    "category": "Exterior",
+                    "internal_name": "WearCategory0",
+                    "localized_category_name": "Exterior",
+                    "localized_tag_name": "Recién fabricado"
+                },
+                {
+                    "category": "Tournament",
+                    "internal_name": "Tournament19",
+                    "localized_category_name": "Torneo",
+                    "localized_tag_name": "PGL Amberes 2022"
+                },
+                {
+                    "category": "TournamentTeam",
+                    "internal_name": "Team113",
+                    "localized_category_name": "Equipo",
+                    "localized_tag_name": "Imperial Esports"
+                },
+                {
+                    "category": "TournamentTeam",
+                    "internal_name": "Team80",
+                    "localized_category_name": "Equipo",
+                    "localized_tag_name": "MIBR"
+                },
+                {
+                    "category": "ProPlayer",
+                    "internal_name": "vini",
+                    "localized_category_name": "Jugador profesional",
+                    "localized_tag_name": "VINI (Vinicius Figueiredo)"
+                }
+            ]
+        },
+        {
+            "appid": 730,
+            "classid": "4141779060",
+            "instanceid": "480085569",
+            "currency": 0,
+            "background_color": "",
+            "icon_url": "-9a81dlWLwJ2UUGcVs_nsVtzdOEdtWwKGZZLQHTxDZ7I56KU0Zwwo4NUX4oFJZEHLbXH5ApeO4YmlhxYQknCRvCo04DEVlxkKgpou-6kejhz2v_Nfz5H_uO3mb-Gw_alIITTmn5U-8h-gez--YXygED68hdkMm_1IoCcI1A_aQ6E81nvk-nogcO_tZ-cwHdjuHEqt3vYzRSziQYMMLLcIJ2naA",
+            "descriptions": [
+                {
+                    "type": "html",
+                    "value": "Estado: Recién fabricado",
+                    "name": "exterior_wear"
+                },
+                {
+                    "type": "html",
+                    "value": " ",
+                    "name": "blank"
+                },
+                {
+                    "type": "html",
+                    "value": "El M4A1 con silenciador tiene un cargador más pequeño que su homólogo no silenciado, pero proporciona disparos menos audibles con menor retroceso y mayor precisión. Se han aplicado varias capas de pintura azul metálico sobre una capa base azul cromo.\n\n<i>¿El azul te deprime?</i>",
+                    "name": "description"
+                },
+                {
+                    "type": "html",
+                    "value": " ",
+                    "name": "blank"
+                },
+                {
+                    "type": "html",
+                    "value": "Colección Control",
+                    "color": "9da1a9",
+                    "name": "itemset_name"
+                },
+                {
+                    "type": "html",
+                    "value": " ",
+                    "name": "blank"
+                }
+            ],
+            "tradable": 1,
+            "actions": [
+                {
+                    "link": "steam://rungame/730/76561202255233023/+csgo_econ_action_preview%20S%owner_steamid%A%assetid%D12260605972473542028",
+                    "name": "Inspeccionar en el juego..."
+                }
+            ],
+            "name": "M4A1-S | Fósforo azul",
+            "name_color": "D2D2D2",
+            "type": "Rifle de tipo clasificado",
+            "market_name": "M4A1-S | Fósforo azul (Recién fabricado)",
+            "market_hash_name": "M4A1-S | Blue Phosphor (Factory New)",
+            "market_actions": [
+                {
+                    "link": "steam://rungame/730/76561202255233023/+csgo_econ_action_preview%20M%listingid%A%assetid%D12260605972473542028",
+                    "name": "Inspeccionar en el juego..."
+                }
+            ],
+            "commodity": 0,
+            "market_tradable_restriction": 7,
+            "market_marketable_restriction": 7,
+            "marketable": 1,
+            "tags": [
+                {
+                    "category": "Type",
+                    "internal_name": "CSGO_Type_Rifle",
+                    "localized_category_name": "Tipo",
+                    "localized_tag_name": "Rifle"
+                },
+                {
+                    "category": "Weapon",
+                    "internal_name": "weapon_m4a1_silencer",
+                    "localized_category_name": "Arma",
+                    "localized_tag_name": "M4A1-S"
+                },
+                {
+                    "category": "ItemSet",
+                    "internal_name": "set_op10_ct",
+                    "localized_category_name": "Colección",
+                    "localized_tag_name": "Colección Control"
+                },
+                {
+                    "category": "Quality",
+                    "internal_name": "normal",
+                    "localized_category_name": "Categoría",
+                    "localized_tag_name": "Normal"
+                },
+                {
+                    "category": "Rarity",
+                    "internal_name": "Rarity_Legendary_Weapon",
+                    "localized_category_name": "Calidad",
+                    "localized_tag_name": "de tipo clasificado",
+                    "color": "d32ce6"
+                },
+                {
+                    "category": "Exterior",
+                    "internal_name": "WearCategory0",
+                    "localized_category_name": "Exterior",
+                    "localized_tag_name": "Recién fabricado"
+                }
+            ]
+        },
+        {
+            "appid": 730,
+            "classid": "6216439265",
+            "instanceid": "519977179",
+            "currency": 0,
+            "background_color": "",
+            "icon_url": "-9a81dlWLwJ2UUGcVs_nsVtzdOEdtWwKGZZLQHTxDZ7I56KU0Zwwo4NUX4oFJZEHLbXH5ApeO4YmlhxYQknCRvCo04DEVlxkKgpou-6kejhz2v_Nfz5H_uO3lb-NlvPxDLaFlzpC18l4jeHVu42n2Aey-kdrZ2j3LYDHJgJoN1qB_lDtxezpgJPo75XKmHZn6Cgj4X3D30vgjv5IMS8",
+            "descriptions": [
+                {
+                    "type": "html",
+                    "value": "Estado: Recién fabricado",
+                    "name": "exterior_wear"
+                },
+                {
+                    "type": "html",
+                    "value": " ",
+                    "name": "blank"
+                },
+                {
+                    "type": "html",
+                    "value": "El M4A1 con silenciador tiene un cargador más pequeño que su homólogo no silenciado, pero proporciona disparos menos audibles con menor retroceso y mayor precisión. Se ha pintado aerografiando trazados transparentes desteñidos sobre una capa base de cromo.\n\n<i>Esto no es solo un arma, es un tema de conversación. —Imogen (traficante de armas en prácticas)</i>",
+                    "name": "description"
+                },
+                {
+                    "type": "html",
+                    "value": " ",
+                    "name": "blank"
+                },
+                {
+                    "type": "html",
+                    "value": "Colección del Deporte",
+                    "color": "9da1a9",
+                    "name": "itemset_name"
+                },
+                {
+                    "type": "html",
+                    "value": " ",
+                    "name": "blank"
+                }
+            ],
+            "tradable": 1,
+            "actions": [
+                {
+                    "link": "steam://rungame/730/76561202255233023/+csgo_econ_action_preview%20S%owner_steamid%A%assetid%D3208401318747126240",
+                    "name": "Inspeccionar en el juego..."
+                }
+            ],
+            "name": "M4A1-S | Desteñido",
+            "name_color": "D2D2D2",
+            "type": "Rifle de aspecto encubierto",
+            "market_name": "M4A1-S | Desteñido (Recién fabricado)",
+            "market_hash_name": "M4A1-S | Fade (Factory New)",
+            "market_actions": [
+                {
+                    "link": "steam://rungame/730/76561202255233023/+csgo_econ_action_preview%20M%listingid%A%assetid%D3208401318747126240",
+                    "name": "Inspeccionar en el juego..."
+                }
+            ],
+            "commodity": 0,
+            "market_tradable_restriction": 7,
+            "market_marketable_restriction": 7,
+            "marketable": 1,
+            "tags": [
+                {
+                    "category": "Type",
+                    "internal_name": "CSGO_Type_Rifle",
+                    "localized_category_name": "Tipo",
+                    "localized_tag_name": "Rifle"
+                },
+                {
+                    "category": "Weapon",
+                    "internal_name": "weapon_m4a1_silencer",
+                    "localized_category_name": "Arma",
+                    "localized_tag_name": "M4A1-S"
+                },
+                {
+                    "category": "ItemSet",
+                    "internal_name": "set_realism_camo",
+                    "localized_category_name": "Colección",
+                    "localized_tag_name": "Colección del Deporte"
+                },
+                {
+                    "category": "Quality",
+                    "internal_name": "normal",
+                    "localized_category_name": "Categoría",
+                    "localized_tag_name": "Normal"
+                },
+                {
+                    "category": "Rarity",
+                    "internal_name": "Rarity_Ancient_Weapon",
+                    "localized_category_name": "Calidad",
+                    "localized_tag_name": "de aspecto encubierto",
+                    "color": "eb4b4b"
+                },
+                {
+                    "category": "Exterior",
+                    "internal_name": "WearCategory0",
+                    "localized_category_name": "Exterior",
+                    "localized_tag_name": "Recién fabricado"
+                }
+            ]
+        },
+        {
+            "appid": 730,
+            "classid": "6216351253",
+            "instanceid": "519977179",
+            "currency": 0,
+            "background_color": "",
+            "icon_url": "-9a81dlWLwJ2UUGcVs_nsVtzdOEdtWwKGZZLQHTxDZ7I56KU0Zwwo4NUX4oFJZEHLbXH5ApeO4YmlhxYQknCRvCo04DEVlxkKgposr-kLAtl7PLZTjlH7du6kb-IluTxDLPQhG9U5sB1tbv--InxgUG55URpYT-iI4eSegA9N13Y81DvlLjvhpDpvJqYzHMxvXJ25CrYnBO_gk5SLrs4W42nI18",
+            "descriptions": [
+                {
+                    "type": "html",
+                    "value": "Estado: Algo desgastado",
+                    "name": "exterior_wear"
+                },
+                {
+                    "type": "html",
+                    "value": " ",
+                    "name": "blank"
+                },
+                {
+                    "type": "html",
+                    "value": "Tan cara como potente, la Desert Eagle es una emblemática pistola difícil de dominar pero sorprendentemente precisa a larga distancia. Se ha cementado el color mediante la aplicación de carbón vegetal a altas temperaturas.\n\n<i>Un poco de color no le hace daño a nadie</i>",
+                    "name": "description"
+                },
+                {
+                    "type": "html",
+                    "value": " ",
+                    "name": "blank"
+                },
+                {
+                    "type": "html",
+                    "value": "Artículo de edición limitada",
+                    "color": "9da1a9",
+                    "name": "itemset_name"
+                },
+                {
+                    "type": "html",
+                    "value": " ",
+                    "name": "blank"
+                }
+            ],
+            "tradable": 1,
+            "actions": [
+                {
+                    "link": "steam://rungame/730/76561202255233023/+csgo_econ_action_preview%20S%owner_steamid%A%assetid%D10098970930583085705",
+                    "name": "Inspeccionar en el juego..."
+                }
+            ],
+            "name": "Desert Eagle | Tratamiento térmico",
+            "name_color": "D2D2D2",
+            "type": "Pistola de tipo clasificado",
+            "market_name": "Desert Eagle | Tratamiento térmico (Algo desgastado)",
+            "market_hash_name": "Desert Eagle | Heat Treated (Field-Tested)",
+            "market_actions": [
+                {
+                    "link": "steam://rungame/730/76561202255233023/+csgo_econ_action_preview%20M%listingid%A%assetid%D10098970930583085705",
+                    "name": "Inspeccionar en el juego..."
+                }
+            ],
+            "commodity": 0,
+            "market_tradable_restriction": 7,
+            "market_marketable_restriction": 7,
+            "marketable": 1,
+            "tags": [
+                {
+                    "category": "Type",
+                    "internal_name": "CSGO_Type_Pistol",
+                    "localized_category_name": "Tipo",
+                    "localized_tag_name": "Pistola"
+                },
+                {
+                    "category": "Weapon",
+                    "internal_name": "weapon_deagle",
+                    "localized_category_name": "Arma",
+                    "localized_tag_name": "Desert Eagle"
+                },
+                {
+                    "category": "ItemSet",
+                    "internal_name": "set_xpshop_wpn_01",
+                    "localized_category_name": "Colección",
+                    "localized_tag_name": "Artículo de edición limitada"
+                },
+                {
+                    "category": "Quality",
+                    "internal_name": "normal",
+                    "localized_category_name": "Categoría",
+                    "localized_tag_name": "Normal"
+                },
+                {
+                    "category": "Rarity",
+                    "internal_name": "Rarity_Legendary_Weapon",
+                    "localized_category_name": "Calidad",
+                    "localized_tag_name": "de tipo clasificado",
+                    "color": "d32ce6"
+                },
+                {
+                    "category": "Exterior",
+                    "internal_name": "WearCategory2",
+                    "localized_category_name": "Exterior",
+                    "localized_tag_name": "Algo desgastado"
+                }
+            ]
+        },
+        {
+            "appid": 730,
+            "classid": "6216347861",
+            "instanceid": "519977179",
+            "currency": 0,
+            "background_color": "",
+            "icon_url": "-9a81dlWLwJ2UUGcVs_nsVtzdOEdtWwKGZZLQHTxDZ7I56KU0Zwwo4NUX4oFJZEHLbXH5ApeO4YmlhxYQknCRvCo04DEVlxkKgposr-kLAtl7PLZTjlH7du6kb-IluTxDLPQhG9U5sB1tbv--YXygED6qkBsN2r7Jo6SJ1c9YVHYqFC4l-7rg56-tJnAnCBkuHUl4HyLl0e0iAYMMLKNrDxETA",
+            "descriptions": [
+                {
+                    "type": "html",
+                    "value": "Estado: Casi nuevo",
+                    "name": "exterior_wear"
+                },
+                {
+                    "type": "html",
+                    "value": " ",
+                    "name": "blank"
+                },
+                {
+                    "type": "html",
+                    "value": "Tan cara como potente, la Desert Eagle es una emblemática pistola difícil de dominar pero sorprendentemente precisa a larga distancia. Se ha cementado el color mediante la aplicación de carbón vegetal a altas temperaturas.\n\n<i>Un poco de color no le hace daño a nadie</i>",
+                    "name": "description"
+                },
+                {
+                    "type": "html",
+                    "value": " ",
+                    "name": "blank"
+                },
+                {
+                    "type": "html",
+                    "value": "Artículo de edición limitada",
+                    "color": "9da1a9",
+                    "name": "itemset_name"
+                },
+                {
+                    "type": "html",
+                    "value": " ",
+                    "name": "blank"
+                }
+            ],
+            "tradable": 1,
+            "actions": [
+                {
+                    "link": "steam://rungame/730/76561202255233023/+csgo_econ_action_preview%20S%owner_steamid%A%assetid%D7846652543829994569",
+                    "name": "Inspeccionar en el juego..."
+                }
+            ],
+            "name": "Desert Eagle | Tratamiento térmico",
+            "name_color": "D2D2D2",
+            "type": "Pistola de tipo clasificado",
+            "market_name": "Desert Eagle | Tratamiento térmico (Casi nuevo)",
+            "market_hash_name": "Desert Eagle | Heat Treated (Minimal Wear)",
+            "market_actions": [
+                {
+                    "link": "steam://rungame/730/76561202255233023/+csgo_econ_action_preview%20M%listingid%A%assetid%D7846652543829994569",
+                    "name": "Inspeccionar en el juego..."
+                }
+            ],
+            "commodity": 0,
+            "market_tradable_restriction": 7,
+            "market_marketable_restriction": 7,
+            "marketable": 1,
+            "tags": [
+                {
+                    "category": "Type",
+                    "internal_name": "CSGO_Type_Pistol",
+                    "localized_category_name": "Tipo",
+                    "localized_tag_name": "Pistola"
+                },
+                {
+                    "category": "Weapon",
+                    "internal_name": "weapon_deagle",
+                    "localized_category_name": "Arma",
+                    "localized_tag_name": "Desert Eagle"
+                },
+                {
+                    "category": "ItemSet",
+                    "internal_name": "set_xpshop_wpn_01",
+                    "localized_category_name": "Colección",
+                    "localized_tag_name": "Artículo de edición limitada"
+                },
+                {
+                    "category": "Quality",
+                    "internal_name": "normal",
+                    "localized_category_name": "Categoría",
+                    "localized_tag_name": "Normal"
+                },
+                {
+                    "category": "Rarity",
+                    "internal_name": "Rarity_Legendary_Weapon",
+                    "localized_category_name": "Calidad",
+                    "localized_tag_name": "de tipo clasificado",
+                    "color": "d32ce6"
+                },
+                {
+                    "category": "Exterior",
+                    "internal_name": "WearCategory1",
+                    "localized_category_name": "Exterior",
+                    "localized_tag_name": "Casi nuevo"
+                }
+            ]
+        },
+        {
+            "appid": 730,
+            "classid": "2736659020",
+            "instanceid": "188530139",
+            "currency": 0,
+            "background_color": "",
+            "icon_url": "-9a81dlWLwJ2UUGcVs_nsVtzdOEdtWwKGZZLQHTxDZ7I56KU0Zwwo4NUX4oFJZEHLbXH5ApeO4YmlhxYQknCRvCo04DAX1R3LjtQurWzLhRfwP_BcjZ9_NC3nYS0h-LmI7fUqWZU7Mxkh6fF89v32Qfm_xBsZTj3IdKcJwFoaA3XqVS9yOm90JO4uJTNyXUx63Ml-z-DyJQzRVLD",
+            "descriptions": [
+                {
+                    "type": "html",
+                    "value": "Estado: Algo desgastado",
+                    "name": "exterior_wear"
+                },
+                {
+                    "type": "html",
+                    "value": " ",
+                    "name": "blank"
+                },
+                {
+                    "type": "html",
+                    "value": "Estos guantes de conducir protegen de las adversidades climatológicas sin perder el sentido del tacto. Este par de guantes de franela y cuero tiene una tonalidad imperial.",
+                    "name": "description"
+                },
+                {
+                    "type": "html",
+                    "value": " ",
+                    "name": "blank"
+                }
+            ],
+            "tradable": 1,
+            "actions": [
+                {
+                    "link": "steam://rungame/730/76561202255233023/+csgo_econ_action_preview%20S%owner_steamid%A%assetid%D13848303175816768341",
+                    "name": "Inspeccionar en el juego..."
+                }
+            ],
+            "name": "Guantes de conductor ★ | Tartán imperial",
+            "name_color": "8650AC",
+            "type": "Guantes ★ de aspecto extraordinario",
+            "market_name": "Guantes de conductor ★ | Tartán imperial (Algo desgastado)",
+            "market_hash_name": "★ Driver Gloves | Imperial Plaid (Field-Tested)",
+            "market_actions": [
+                {
+                    "link": "steam://rungame/730/76561202255233023/+csgo_econ_action_preview%20M%listingid%A%assetid%D13848303175816768341",
+                    "name": "Inspeccionar en el juego..."
+                }
+            ],
+            "commodity": 0,
+            "market_tradable_restriction": 7,
+            "market_marketable_restriction": 7,
+            "marketable": 1,
+            "tags": [
+                {
+                    "category": "Type",
+                    "internal_name": "Type_Hands",
+                    "localized_category_name": "Tipo",
+                    "localized_tag_name": "Guantes"
+                },
+                {
+                    "category": "Quality",
+                    "internal_name": "unusual",
+                    "localized_category_name": "Categoría",
+                    "localized_tag_name": "★",
+                    "color": "8650AC"
+                },
+                {
+                    "category": "Rarity",
+                    "internal_name": "Rarity_Ancient",
+                    "localized_category_name": "Calidad",
+                    "localized_tag_name": "de aspecto extraordinario",
+                    "color": "eb4b4b"
+                },
+                {
+                    "category": "Exterior",
+                    "internal_name": "WearCategory2",
+                    "localized_category_name": "Exterior",
+                    "localized_tag_name": "Algo desgastado"
+                }
+            ]
+        },
+        {
+            "appid": 730,
+            "classid": "4141803960",
+            "instanceid": "188530139",
+            "currency": 0,
+            "background_color": "",
+            "icon_url": "-9a81dlWLwJ2UUGcVs_nsVtzdOEdtWwKGZZLQHTxDZ7I56KU0Zwwo4NUX4oFJZEHLbXH5ApeO4YmlhxYQknCRvCo04DAX1R3LjtQurWzLhRfwP_BcjZ9_8i_gIODkvPLMbfQlWBu_814nuz--InxgUG55RE-ZjugI9KXdg43Zl_Z-QDrk-rpgsTv6ZuYwXJjuykgs3bcmxfkgk5SLrs4C8pyj20",
+            "descriptions": [
+                {
+                    "type": "html",
+                    "value": "Estado: Algo desgastado",
+                    "name": "exterior_wear"
+                },
+                {
+                    "type": "html",
+                    "value": " ",
+                    "name": "blank"
+                },
+                {
+                    "type": "html",
+                    "value": "Estos guantes de conducir protegen de las adversidades climatológicas sin perder el sentido del tacto. ",
+                    "name": "description"
+                },
+                {
+                    "type": "html",
+                    "value": " ",
+                    "name": "blank"
+                }
+            ],
+            "tradable": 1,
+            "actions": [
+                {
+                    "link": "steam://rungame/730/76561202255233023/+csgo_econ_action_preview%20S%owner_steamid%A%assetid%D16465551740315561841",
+                    "name": "Inspeccionar en el juego..."
+                }
+            ],
+            "name": "Guantes de conductor ★ | De punta en blanco",
+            "name_color": "8650AC",
+            "type": "Guantes ★ de aspecto extraordinario",
+            "market_name": "Guantes de conductor ★ | De punta en blanco (Algo desgastado)",
+            "market_hash_name": "★ Driver Gloves | Black Tie (Field-Tested)",
+            "market_actions": [
+                {
+                    "link": "steam://rungame/730/76561202255233023/+csgo_econ_action_preview%20M%listingid%A%assetid%D16465551740315561841",
+                    "name": "Inspeccionar en el juego..."
+                }
+            ],
+            "commodity": 0,
+            "market_tradable_restriction": 7,
+            "market_marketable_restriction": 7,
+            "marketable": 1,
+            "tags": [
+                {
+                    "category": "Type",
+                    "internal_name": "Type_Hands",
+                    "localized_category_name": "Tipo",
+                    "localized_tag_name": "Guantes"
+                },
+                {
+                    "category": "Quality",
+                    "internal_name": "unusual",
+                    "localized_category_name": "Categoría",
+                    "localized_tag_name": "★",
+                    "color": "8650AC"
+                },
+                {
+                    "category": "Rarity",
+                    "internal_name": "Rarity_Ancient",
+                    "localized_category_name": "Calidad",
+                    "localized_tag_name": "de aspecto extraordinario",
+                    "color": "eb4b4b"
+                },
+                {
+                    "category": "Exterior",
+                    "internal_name": "WearCategory2",
+                    "localized_category_name": "Exterior",
+                    "localized_tag_name": "Algo desgastado"
+                }
+            ]
+        },
+        {
+            "appid": 730,
+            "classid": "2736553692",
+            "instanceid": "188530139",
+            "currency": 0,
+            "background_color": "",
+            "icon_url": "-9a81dlWLwJ2UUGcVs_nsVtzdOEdtWwKGZZLQHTxDZ7I56KU0Zwwo4NUX4oFJZEHLbXH5ApeO4YmlhxYQknCRvCo04DAX1R3LjtQurWzLhRfwP_BcjZ9_NC3nYS0h-LmI7fUqWdY781lxLGR8I6n3FHn80Y_amDzItSce1Q_YlrRqFPol7juhJS-vsnKzndnvSQ8pSGKx74A7sQ",
+            "descriptions": [
+                {
+                    "type": "html",
+                    "value": "Estado: Casi nuevo",
+                    "name": "exterior_wear"
+                },
+                {
+                    "type": "html",
+                    "value": " ",
+                    "name": "blank"
+                },
+                {
+                    "type": "html",
+                    "value": "Estos guantes de conducir protegen de las adversidades climatológicas sin perder el sentido del tacto. Este par de guantes de franela y cuero tiene una tonalidad imperial.",
+                    "name": "description"
+                },
+                {
+                    "type": "html",
+                    "value": " ",
+                    "name": "blank"
+                }
+            ],
+            "tradable": 1,
+            "actions": [
+                {
+                    "link": "steam://rungame/730/76561202255233023/+csgo_econ_action_preview%20S%owner_steamid%A%assetid%D5046118727325583829",
+                    "name": "Inspeccionar en el juego..."
+                }
+            ],
+            "name": "Guantes de conductor ★ | Tartán imperial",
+            "name_color": "8650AC",
+            "type": "Guantes ★ de aspecto extraordinario",
+            "market_name": "Guantes de conductor ★ | Tartán imperial (Casi nuevo)",
+            "market_hash_name": "★ Driver Gloves | Imperial Plaid (Minimal Wear)",
+            "market_actions": [
+                {
+                    "link": "steam://rungame/730/76561202255233023/+csgo_econ_action_preview%20M%listingid%A%assetid%D5046118727325583829",
+                    "name": "Inspeccionar en el juego..."
+                }
+            ],
+            "commodity": 0,
+            "market_tradable_restriction": 7,
+            "market_marketable_restriction": 7,
+            "marketable": 1,
+            "tags": [
+                {
+                    "category": "Type",
+                    "internal_name": "Type_Hands",
+                    "localized_category_name": "Tipo",
+                    "localized_tag_name": "Guantes"
+                },
+                {
+                    "category": "Quality",
+                    "internal_name": "unusual",
+                    "localized_category_name": "Categoría",
+                    "localized_tag_name": "★",
+                    "color": "8650AC"
+                },
+                {
+                    "category": "Rarity",
+                    "internal_name": "Rarity_Ancient",
+                    "localized_category_name": "Calidad",
+                    "localized_tag_name": "de aspecto extraordinario",
+                    "color": "eb4b4b"
+                },
+                {
+                    "category": "Exterior",
+                    "internal_name": "WearCategory1",
+                    "localized_category_name": "Exterior",
+                    "localized_tag_name": "Casi nuevo"
+                }
+            ]
+        },
+        {
+            "appid": 730,
+            "classid": "992317711",
+            "instanceid": "6664714152",
+            "currency": 0,
+            "background_color": "",
+            "icon_url": "-9a81dlWLwJ2UUGcVs_nsVtzdOEdtWwKGZZLQHTxDZ7I56KU0Zwwo4NUX4oFJZEHLbXH5ApeO4YmlhxYQknCRvCo04DEVlxkKgpou-6kejhz2v_Nfz5H_uO-jb-ClPbmJqjummJW4NE_0uiV99zwjA3j-EpoZW3zJ9KUJ1c6Y1rZrgXqwebphpPv7s-cm3Y36D5iuyjUCbMLPg",
+            "descriptions": [
+                {
+                    "type": "html",
+                    "value": "Estado: Casi nuevo",
+                    "name": "exterior_wear"
+                },
+                {
+                    "type": "html",
+                    "value": " ",
+                    "name": "blank"
+                },
+                {
+                    "value": "Etiqueta de nombre: ''༺❀少年༒你也怀疑自己不是主角了吗❀༻''",
+                    "color": "b0c3d9",
+                    "name": "nametag"
+                },
+                {
+                    "type": "html",
+                    "value": " ",
+                    "name": "blank"
+                },
+                {
+                    "type": "html",
+                    "value": "El M4A1 con silenciador tiene un cargador más pequeño que su homólogo no silenciado, pero proporciona disparos menos audibles con menor retroceso y mayor precisión. Se le ha aplicado un adhesivo hidrográfico de plumas y cera derretida alrededor del sol.\n\n<i>La traición de Turner es mi fracaso... Tengo que hacerlo bien —Sebastien Hennequet (francotirador)</i>",
+                    "name": "description"
+                },
+                {
+                    "type": "html",
+                    "value": " ",
+                    "name": "blank"
+                },
+                {
+                    "type": "html",
+                    "value": "Colección de Monstruos y Dioses",
+                    "color": "9da1a9",
+                    "name": "itemset_name"
+                },
+                {
+                    "type": "html",
+                    "value": " ",
+                    "name": "blank"
+                },
+                {
+                    "type": "html",
+                    "value": "<br><div id=\"sticker_info\" class=\"sticker_info\" style=\"border: 2px solid rgb(102, 102, 102); border-radius: 6px; width=100; margin:4px; padding:8px;\"><center><img width=64 height=48 src=\"https://steamcdn-a.akamaihd.net/apps/730/icons/econ/stickers/columbus2016/liq_holo.24d24011fc164eeb3bf86316ee6ce74ec5cf3d91.png\" title=\"Pegatina: Team Liquid (holográfica) | MLG Columbus 2016\"><img width=64 height=48 src=\"https://steamcdn-a.akamaihd.net/apps/730/icons/econ/stickers/columbus2016/liq_holo.24d24011fc164eeb3bf86316ee6ce74ec5cf3d91.png\" title=\"Pegatina: Team Liquid (holográfica) | MLG Columbus 2016\"><img width=64 height=48 src=\"https://steamcdn-a.akamaihd.net/apps/730/icons/econ/stickers/columbus2016/liq_holo.24d24011fc164eeb3bf86316ee6ce74ec5cf3d91.png\" title=\"Pegatina: Team Liquid (holográfica) | MLG Columbus 2016\"><img width=64 height=48 src=\"https://steamcdn-a.akamaihd.net/apps/730/icons/econ/stickers/columbus2016/liq_holo.24d24011fc164eeb3bf86316ee6ce74ec5cf3d91.png\" title=\"Pegatina: Team Liquid (holográfica) | MLG Columbus 2016\"><br>Pegatina: Team Liquid (holográfica) | MLG Columbus 2016, Team Liquid (holográfica) | MLG Columbus 2016, Team Liquid (holográfica) | MLG Columbus 2016, Team Liquid (holográfica) | MLG Columbus 2016</center></div>",
+                    "name": "sticker_info"
+                }
+            ],
+            "tradable": 1,
+            "actions": [
+                {
+                    "link": "steam://rungame/730/76561202255233023/+csgo_econ_action_preview%20S%owner_steamid%A%assetid%D14025909110549370632",
+                    "name": "Inspeccionar en el juego..."
+                }
+            ],
+            "name": "M4A1-S | Caída de Ícaro",
+            "name_color": "D2D2D2",
+            "type": "Rifle de tipo restringido",
+            "market_name": "M4A1-S | Caída de Ícaro (Casi nuevo)",
+            "market_hash_name": "M4A1-S | Icarus Fell (Minimal Wear)",
+            "market_actions": [
+                {
+                    "link": "steam://rungame/730/76561202255233023/+csgo_econ_action_preview%20M%listingid%A%assetid%D14025909110549370632",
+                    "name": "Inspeccionar en el juego..."
+                }
+            ],
+            "commodity": 0,
+            "market_tradable_restriction": 7,
+            "market_marketable_restriction": 7,
+            "marketable": 1,
+            "tags": [
+                {
+                    "category": "Type",
+                    "internal_name": "CSGO_Type_Rifle",
+                    "localized_category_name": "Tipo",
+                    "localized_tag_name": "Rifle"
+                },
+                {
+                    "category": "Weapon",
+                    "internal_name": "weapon_m4a1_silencer",
+                    "localized_category_name": "Arma",
+                    "localized_tag_name": "M4A1-S"
+                },
+                {
+                    "category": "ItemSet",
+                    "internal_name": "set_gods_and_monsters",
+                    "localized_category_name": "Colección",
+                    "localized_tag_name": "Colección de Monstruos y Dioses"
+                },
+                {
+                    "category": "Quality",
+                    "internal_name": "normal",
+                    "localized_category_name": "Categoría",
+                    "localized_tag_name": "Normal"
+                },
+                {
+                    "category": "Rarity",
+                    "internal_name": "Rarity_Mythical_Weapon",
+                    "localized_category_name": "Calidad",
+                    "localized_tag_name": "de tipo restringido",
+                    "color": "8847ff"
+                },
+                {
+                    "category": "Exterior",
+                    "internal_name": "WearCategory1",
+                    "localized_category_name": "Exterior",
+                    "localized_tag_name": "Casi nuevo"
+                },
+                {
+                    "category": "Tournament",
+                    "internal_name": "Tournament9",
+                    "localized_category_name": "Torneo",
+                    "localized_tag_name": "MLG Columbus 2016"
+                },
+                {
+                    "category": "TournamentTeam",
+                    "internal_name": "Team48",
+                    "localized_category_name": "Equipo",
+                    "localized_tag_name": "Team Liquid"
+                }
+            ]
+        },
+        {
+            "appid": 730,
+            "classid": "4578734409",
+            "instanceid": "480085569",
+            "currency": 0,
+            "background_color": "",
+            "icon_url": "-9a81dlWLwJ2UUGcVs_nsVtzdOEdtWwKGZZLQHTxDZ7I56KU0Zwwo4NUX4oFJZEHLbXH5ApeO4YmlhxYQknCRvCo04DEVlxkKgpopamie19f0Ob3Yi5FvISJh4OEhef9PLXummJW4NE_jLDEo4mm0VC38kVrYWGhItTAJwY5ZwzV-Vi_wbjojJ_o7cjJzicwvz5iuyhOglTucA",
+            "descriptions": [
+                {
+                    "type": "html",
+                    "value": "Estado: Recién fabricado",
+                    "name": "exterior_wear"
+                },
+                {
+                    "type": "html",
+                    "value": " ",
+                    "name": "blank"
+                },
+                {
+                    "type": "html",
+                    "value": "El SSG08 de cerrojo es un rifle de francotirador que no causa mucho daño pero es bastante rentable, considerándose una sabia elección para los enfrentamientos a larga distancia durante las primeras rondas. Se ha personalizado con el dibujo de un escorpión emperador entre unas corrientes de arena aplicado a esta SSG 08.\n\n<i>Eso va a picar...</i>",
+                    "name": "description"
+                },
+                {
+                    "type": "html",
+                    "value": " ",
+                    "name": "blank"
+                },
+                {
+                    "type": "html",
+                    "value": "Colección Dust 2 2021",
+                    "color": "9da1a9",
+                    "name": "itemset_name"
+                },
+                {
+                    "type": "html",
+                    "value": " ",
+                    "name": "blank"
+                }
+            ],
+            "tradable": 1,
+            "actions": [
+                {
+                    "link": "steam://rungame/730/76561202255233023/+csgo_econ_action_preview%20S%owner_steamid%A%assetid%D38879746550429320",
+                    "name": "Inspeccionar en el juego..."
+                }
+            ],
+            "name": "SSG 08 | Golpe letal",
+            "name_color": "D2D2D2",
+            "type": "Rifle de francotirador de tipo clasificado",
+            "market_name": "SSG 08 | Golpe letal (Recién fabricado)",
+            "market_hash_name": "SSG 08 | Death Strike (Factory New)",
+            "market_actions": [
+                {
+                    "link": "steam://rungame/730/76561202255233023/+csgo_econ_action_preview%20M%listingid%A%assetid%D38879746550429320",
+                    "name": "Inspeccionar en el juego..."
+                }
+            ],
+            "commodity": 0,
+            "market_tradable_restriction": 7,
+            "market_marketable_restriction": 7,
+            "marketable": 1,
+            "tags": [
+                {
+                    "category": "Type",
+                    "internal_name": "CSGO_Type_SniperRifle",
+                    "localized_category_name": "Tipo",
+                    "localized_tag_name": "Rifle de francotirador"
+                },
+                {
+                    "category": "Weapon",
+                    "internal_name": "weapon_ssg08",
+                    "localized_category_name": "Arma",
+                    "localized_tag_name": "SSG 08"
+                },
+                {
+                    "category": "ItemSet",
+                    "internal_name": "set_dust_2_2021",
+                    "localized_category_name": "Colección",
+                    "localized_tag_name": "Colección Dust 2 2021"
+                },
+                {
+                    "category": "Quality",
+                    "internal_name": "normal",
+                    "localized_category_name": "Categoría",
+                    "localized_tag_name": "Normal"
+                },
+                {
+                    "category": "Rarity",
+                    "internal_name": "Rarity_Legendary_Weapon",
+                    "localized_category_name": "Calidad",
+                    "localized_tag_name": "de tipo clasificado",
+                    "color": "d32ce6"
+                },
+                {
+                    "category": "Exterior",
+                    "internal_name": "WearCategory0",
+                    "localized_category_name": "Exterior",
+                    "localized_tag_name": "Recién fabricado"
+                }
+            ]
+        },
+        {
+            "appid": 730,
+            "classid": "992179309",
+            "instanceid": "302028390",
+            "currency": 0,
+            "background_color": "",
+            "icon_url": "-9a81dlWLwJ2UUGcVs_nsVtzdOEdtWwKGZZLQHTxDZ7I56KU0Zwwo4NUX4oFJZEHLbXH5ApeO4YmlhxYQknCRvCo04DEVlxkKgpou6r8FAZh7OPJfzlN_t2JmYWPnuL5fe6BxzME6Z0ojrDE8dqh0A3nrRVpNT_3cNTBegM6NF6F8lLsle67hsWi_MOeKK_uM6I",
+            "descriptions": [
+                {
+                    "type": "html",
+                    "value": "Estado: Algo desgastado",
+                    "name": "exterior_wear"
+                },
+                {
+                    "type": "html",
+                    "value": " ",
+                    "name": "blank"
+                },
+                {
+                    "type": "html",
+                    "value": "Fabricado en Suiza, el innovador subfusil MP9 es el arma ergonómica de polímero favorita de las empresas de seguridad privada. Se ha aerografiado con dibujos de espíritus.\n\n<i> El mundo está en llamas, pero nos queda la esperanza</i>",
+                    "name": "description"
+                },
+                {
+                    "type": "html",
+                    "value": " ",
+                    "name": "blank"
+                },
+                {
+                    "type": "html",
+                    "value": "Colección de Monstruos y Dioses",
+                    "color": "9da1a9",
+                    "name": "itemset_name"
+                },
+                {
+                    "type": "html",
+                    "value": " ",
+                    "name": "blank"
+                }
+            ],
+            "tradable": 1,
+            "actions": [
+                {
+                    "link": "steam://rungame/730/76561202255233023/+csgo_econ_action_preview%20S%owner_steamid%A%assetid%D9251135712665534488",
+                    "name": "Inspeccionar en el juego..."
+                }
+            ],
+            "name": "MP9 | La caja de Pandora",
+            "name_color": "D2D2D2",
+            "type": "Subfusil de grado militar",
+            "market_name": "MP9 | La caja de Pandora (Algo desgastado)",
+            "market_hash_name": "MP9 | Pandora's Box (Field-Tested)",
+            "market_actions": [
+                {
+                    "link": "steam://rungame/730/76561202255233023/+csgo_econ_action_preview%20M%listingid%A%assetid%D9251135712665534488",
+                    "name": "Inspeccionar en el juego..."
+                }
+            ],
+            "commodity": 0,
+            "market_tradable_restriction": 7,
+            "market_marketable_restriction": 7,
+            "marketable": 1,
+            "tags": [
+                {
+                    "category": "Type",
+                    "internal_name": "CSGO_Type_SMG",
+                    "localized_category_name": "Tipo",
+                    "localized_tag_name": "Subfusil"
+                },
+                {
+                    "category": "Weapon",
+                    "internal_name": "weapon_mp9",
+                    "localized_category_name": "Arma",
+                    "localized_tag_name": "MP9"
+                },
+                {
+                    "category": "ItemSet",
+                    "internal_name": "set_gods_and_monsters",
+                    "localized_category_name": "Colección",
+                    "localized_tag_name": "Colección de Monstruos y Dioses"
+                },
+                {
+                    "category": "Quality",
+                    "internal_name": "normal",
+                    "localized_category_name": "Categoría",
+                    "localized_tag_name": "Normal"
+                },
+                {
+                    "category": "Rarity",
+                    "internal_name": "Rarity_Rare_Weapon",
+                    "localized_category_name": "Calidad",
+                    "localized_tag_name": "de grado militar",
+                    "color": "4b69ff"
+                },
+                {
+                    "category": "Exterior",
+                    "internal_name": "WearCategory2",
+                    "localized_category_name": "Exterior",
+                    "localized_tag_name": "Algo desgastado"
+                }
+            ]
+        },
+        {
+            "appid": 730,
+            "classid": "6216400367",
+            "instanceid": "519977179",
+            "currency": 0,
+            "background_color": "",
+            "icon_url": "-9a81dlWLwJ2UUGcVs_nsVtzdOEdtWwKGZZLQHTxDZ7I56KU0Zwwo4NUX4oFJZEHLbXH5ApeO4YmlhxYQknCRvCo04DEVlxkKgposLOzLhRlxfbGTjxT09-3h4W0n_bmN77fk29u7sxnj_rE44n7t1mxrxopPnfzcdORcAI7NAmD_VjslL3pjMfq6JifznVqvnIr533UlxK-hk5JOrZnm7XAHrMphSvb",
+            "descriptions": [
+                {
+                    "type": "html",
+                    "value": "Estado: Algo desgastado",
+                    "name": "exterior_wear"
+                },
+                {
+                    "type": "html",
+                    "value": " ",
+                    "name": "blank"
+                },
+                {
+                    "type": "html",
+                    "value": "Muy precisa y perforante, la cara Five-seveN es lenta de recargar, pero lo compensa con un generoso cargador de 20 balas y un bajo retroceso. Se ha cementado el color mediante la aplicación de carbón vegetal a altas temperaturas.\n\n<i>Un poco de color no le hace daño a nadie</i>",
+                    "name": "description"
+                },
+                {
+                    "type": "html",
+                    "value": " ",
+                    "name": "blank"
+                },
+                {
+                    "type": "html",
+                    "value": "Colección del Deporte",
+                    "color": "9da1a9",
+                    "name": "itemset_name"
+                },
+                {
+                    "type": "html",
+                    "value": " ",
+                    "name": "blank"
+                }
+            ],
+            "tradable": 1,
+            "actions": [
+                {
+                    "link": "steam://rungame/730/76561202255233023/+csgo_econ_action_preview%20S%owner_steamid%A%assetid%D16619661610887865369",
+                    "name": "Inspeccionar en el juego..."
+                }
+            ],
+            "name": "Five-seveN | Tratamiento térmico",
+            "name_color": "D2D2D2",
+            "type": "Pistola de tipo restringido",
+            "market_name": "Five-seveN | Tratamiento térmico (Algo desgastado)",
+            "market_hash_name": "Five-SeveN | Heat Treated (Field-Tested)",
+            "market_actions": [
+                {
+                    "link": "steam://rungame/730/76561202255233023/+csgo_econ_action_preview%20M%listingid%A%assetid%D16619661610887865369",
+                    "name": "Inspeccionar en el juego..."
+                }
+            ],
+            "commodity": 0,
+            "market_tradable_restriction": 7,
+            "market_marketable_restriction": 7,
+            "marketable": 1,
+            "tags": [
+                {
+                    "category": "Type",
+                    "internal_name": "CSGO_Type_Pistol",
+                    "localized_category_name": "Tipo",
+                    "localized_tag_name": "Pistola"
+                },
+                {
+                    "category": "Weapon",
+                    "internal_name": "weapon_fiveseven",
+                    "localized_category_name": "Arma",
+                    "localized_tag_name": "Five-seveN"
+                },
+                {
+                    "category": "ItemSet",
+                    "internal_name": "set_realism_camo",
+                    "localized_category_name": "Colección",
+                    "localized_tag_name": "Colección del Deporte"
+                },
+                {
+                    "category": "Quality",
+                    "internal_name": "normal",
+                    "localized_category_name": "Categoría",
+                    "localized_tag_name": "Normal"
+                },
+                {
+                    "category": "Rarity",
+                    "internal_name": "Rarity_Mythical_Weapon",
+                    "localized_category_name": "Calidad",
+                    "localized_tag_name": "de tipo restringido",
+                    "color": "8847ff"
+                },
+                {
+                    "category": "Exterior",
+                    "internal_name": "WearCategory2",
+                    "localized_category_name": "Exterior",
+                    "localized_tag_name": "Algo desgastado"
+                }
+            ]
+        },
+        {
+            "appid": 730,
+            "classid": "3608087501",
+            "instanceid": "6286519992",
+            "currency": 0,
+            "background_color": "",
+            "icon_url": "-9a81dlWLwJ2UUGcVs_nsVtzdOEdtWwKGZZLQHTxDZ7I56KU0Zwwo4NUX4oFJZEHLbXH5ApeO4YmlhxYQknCRvCo04DEVlxkKgposr-kLAtl7PLFTjdN_tGJk5KOkvnLP7LWnn8fsZxy2OqU9tqg2lDl-kFsZWnzIIWUewY3Zg7X-wC4l-bqg8C77s7Ln2wj5Hf3Ceh02w",
+            "descriptions": [
+                {
+                    "type": "html",
+                    "value": "Estado: Recién fabricado",
+                    "name": "exterior_wear"
+                },
+                {
+                    "type": "html",
+                    "value": " ",
+                    "name": "blank"
+                },
+                {
+                    "type": "html",
+                    "value": "Tan cara como potente, la Desert Eagle es una emblemática pistola difícil de dominar pero sorprendentemente precisa a larga distancia. Se ha aplicado un patrón verde con una representación de Jörmungandr, la Serpiente de Midgard.\n\n<i>Que despierten los dioses.</i>",
+                    "name": "description"
+                },
+                {
+                    "type": "html",
+                    "value": " ",
+                    "name": "blank"
+                },
+                {
+                    "type": "html",
+                    "value": "Colección Nórdica",
+                    "color": "9da1a9",
+                    "name": "itemset_name"
+                },
+                {
+                    "type": "html",
+                    "value": " ",
+                    "name": "blank"
+                },
+                {
+                    "type": "html",
+                    "value": "<br><div id=\"sticker_info\" class=\"sticker_info\" style=\"border: 2px solid rgb(102, 102, 102); border-radius: 6px; width=100; margin:4px; padding:8px;\"><center><img width=64 height=48 src=\"https://steamcdn-a.akamaihd.net/apps/730/icons/econ/stickers/atlanta2017/optc.3f3e4ff62f6d279407ac35081add1163a5947077.png\" title=\"Pegatina: OpTic Gaming | Atlanta 2017\"><img width=64 height=48 src=\"https://steamcdn-a.akamaihd.net/apps/730/icons/econ/stickers/atlanta2017/optc.3f3e4ff62f6d279407ac35081add1163a5947077.png\" title=\"Pegatina: OpTic Gaming | Atlanta 2017\"><br>Pegatina: OpTic Gaming | Atlanta 2017, OpTic Gaming | Atlanta 2017</center></div>",
+                    "name": "sticker_info"
+                }
+            ],
+            "tradable": 1,
+            "actions": [
+                {
+                    "link": "steam://rungame/730/76561202255233023/+csgo_econ_action_preview%20S%owner_steamid%A%assetid%D7657256863998338629",
+                    "name": "Inspeccionar en el juego..."
+                }
+            ],
+            "name": "Desert Eagle | Jörmungandr esmeralda",
+            "name_color": "D2D2D2",
+            "type": "Pistola de tipo restringido",
+            "market_name": "Desert Eagle | Jörmungandr esmeralda (Recién fabricado)",
+            "market_hash_name": "Desert Eagle | Emerald Jörmungandr (Factory New)",
+            "market_actions": [
+                {
+                    "link": "steam://rungame/730/76561202255233023/+csgo_econ_action_preview%20M%listingid%A%assetid%D7657256863998338629",
+                    "name": "Inspeccionar en el juego..."
+                }
+            ],
+            "commodity": 0,
+            "market_tradable_restriction": 7,
+            "market_marketable_restriction": 7,
+            "marketable": 1,
+            "tags": [
+                {
+                    "category": "Type",
+                    "internal_name": "CSGO_Type_Pistol",
+                    "localized_category_name": "Tipo",
+                    "localized_tag_name": "Pistola"
+                },
+                {
+                    "category": "Weapon",
+                    "internal_name": "weapon_deagle",
+                    "localized_category_name": "Arma",
+                    "localized_tag_name": "Desert Eagle"
+                },
+                {
+                    "category": "ItemSet",
+                    "internal_name": "set_norse",
+                    "localized_category_name": "Colección",
+                    "localized_tag_name": "Colección Nórdica"
+                },
+                {
+                    "category": "Quality",
+                    "internal_name": "normal",
+                    "localized_category_name": "Categoría",
+                    "localized_tag_name": "Normal"
+                },
+                {
+                    "category": "Rarity",
+                    "internal_name": "Rarity_Mythical_Weapon",
+                    "localized_category_name": "Calidad",
+                    "localized_tag_name": "de tipo restringido",
+                    "color": "8847ff"
+                },
+                {
+                    "category": "Exterior",
+                    "internal_name": "WearCategory0",
+                    "localized_category_name": "Exterior",
+                    "localized_tag_name": "Recién fabricado"
+                },
+                {
+                    "category": "Tournament",
+                    "internal_name": "Tournament11",
+                    "localized_category_name": "Torneo",
+                    "localized_tag_name": "ELEAGUE Atlanta 2017"
+                },
+                {
+                    "category": "TournamentTeam",
+                    "internal_name": "Team66",
+                    "localized_category_name": "Equipo",
+                    "localized_tag_name": "OpTic Gaming"
+                }
+            ]
+        },
+        {
+            "appid": 730,
+            "classid": "1989284146",
+            "instanceid": "302028390",
+            "currency": 0,
+            "background_color": "",
+            "icon_url": "IzMF03bi9WpSBq-S-ekoE33L-iLqGFHVaU25ZzQNQcXdB2ozio1RrlIWFK3UfvMYB8UsvjiMXojflsZalyxSh31CIyHz2GZ-KuFpPsrTzBG0pO-CI3r-Zj3FYSfdTgw8RLRYM2qIqmalsO6cFj6fSb55RA0HKPcA92EdaJyNNkBp14AVu2u_0UdyEhk6f9BKZAarxm1OMOsmnCBHbuCRec0",
+            "descriptions": [
+                {
+                    "type": "html",
+                    "value": "Esto es un contenedor precintado de un patrón de grafiti. Al abrirlo obtendrás cargas suficientes para hacer el grafiti <b>50</b> veces en el mundo del juego.",
+                    "name": "description"
+                },
+                {
+                    "type": "html",
+                    "value": " ",
+                    "name": "blank"
+                },
+                {
+                    "type": "html",
+                    "value": "",
+                    "color": "00a000",
+                    "name": "attribute"
+                }
+            ],
+            "tradable": 1,
+            "actions": [
+                {
+                    "link": "steam://rungame/730/76561202255233023/+csgo_econ_action_preview%20S%owner_steamid%A%assetid%D14853121895368509864",
+                    "name": "Inspeccionar en el juego..."
+                }
+            ],
+            "name": "Grafiti precintado | Ninja (verde billete)",
+            "name_color": "D2D2D2",
+            "type": "Grafiti de grado básico",
+            "market_name": "Grafiti precintado | Ninja (verde billete)",
+            "market_hash_name": "Sealed Graffiti | Ninja (Cash Green)",
+            "market_actions": [
+                {
+                    "link": "steam://rungame/730/76561202255233023/+csgo_econ_action_preview%20M%listingid%A%assetid%D14853121895368509864",
+                    "name": "Inspeccionar en el juego..."
+                }
+            ],
+            "commodity": 1,
+            "market_tradable_restriction": 7,
+            "market_marketable_restriction": 7,
+            "marketable": 1,
+            "tags": [
+                {
+                    "category": "Type",
+                    "internal_name": "CSGO_Type_Spray",
+                    "localized_category_name": "Tipo",
+                    "localized_tag_name": "Grafiti"
+                },
+                {
+                    "category": "Quality",
+                    "internal_name": "normal",
+                    "localized_category_name": "Categoría",
+                    "localized_tag_name": "Normal"
+                },
+                {
+                    "category": "Rarity",
+                    "internal_name": "Rarity_Common",
+                    "localized_category_name": "Calidad",
+                    "localized_tag_name": "de grado básico",
+                    "color": "b0c3d9"
+                },
+                {
+                    "category": "SprayColorCategory",
+                    "internal_name": "Tint10",
+                    "localized_category_name": "Color del grafiti",
+                    "localized_tag_name": "verde billete"
+                }
+            ]
+        },
+        {
+            "appid": 730,
+            "classid": "4141795097",
+            "instanceid": "6289243274",
+            "currency": 0,
+            "background_color": "",
+            "icon_url": "-9a81dlWLwJ2UUGcVs_nsVtzdOEdtWwKGZZLQHTxDZ7I56KU0Zwwo4NUX4oFJZEHLbXH5ApeO4YmlhxYQknCRvCo04DEVlxkKgpot621FAZh7PLfYQJE7dizq4yCkP_gfezXxj0IvJBy2rrH9NSh2VXs80VsYWGnd9SWcAFoaFCEqVa7wu3oh5Gi_MOeScxOzqI",
+            "descriptions": [
+                {
+                    "type": "html",
+                    "value": "Estado: Recién fabricado",
+                    "name": "exterior_wear"
+                },
+                {
+                    "type": "html",
+                    "value": " ",
+                    "name": "blank"
+                },
+                {
+                    "type": "html",
+                    "value": "Alto riesgo y alta recompensa, el infame AWP es reconocible por su característico sonido y su política de «un tiro, una muerte». Se ha pintado aerografiando trazados transparentes desteñidos sobre una capa base de cromo.\n\n<i>Esto no es solo un arma, es un tema de conversación. —Imogen (traficante de armas en prácticas)</i>",
+                    "name": "description"
+                },
+                {
+                    "type": "html",
+                    "value": " ",
+                    "name": "blank"
+                },
+                {
+                    "type": "html",
+                    "value": "Colección Control",
+                    "color": "9da1a9",
+                    "name": "itemset_name"
+                },
+                {
+                    "type": "html",
+                    "value": " ",
+                    "name": "blank"
+                },
+                {
+                    "type": "html",
+                    "value": "<br><div id=\"sticker_info\" class=\"sticker_info\" style=\"border: 2px solid rgb(102, 102, 102); border-radius: 6px; width=100; margin:4px; padding:8px;\"><center><img width=64 height=48 src=\"https://steamcdn-a.akamaihd.net/apps/730/icons/econ/stickers/berlin2019/sig_kennys_foil.20152dc4701c94c847c742cea23d15de8db4ab7c.png\" title=\"Pegatina: kennyS (reflectante) | Berlín 2019\"><br>Pegatina: kennyS (reflectante) | Berlín 2019</center></div>",
+                    "name": "sticker_info"
+                }
+            ],
+            "tradable": 1,
+            "actions": [
+                {
+                    "link": "steam://rungame/730/76561202255233023/+csgo_econ_action_preview%20S%owner_steamid%A%assetid%D5360425025412068577",
+                    "name": "Inspeccionar en el juego..."
+                }
+            ],
+            "name": "AWP | Desteñido",
+            "name_color": "D2D2D2",
+            "type": "Rifle de francotirador de aspecto encubierto",
+            "market_name": "AWP | Desteñido (Recién fabricado)",
+            "market_hash_name": "AWP | Fade (Factory New)",
+            "market_actions": [
+                {
+                    "link": "steam://rungame/730/76561202255233023/+csgo_econ_action_preview%20M%listingid%A%assetid%D5360425025412068577",
+                    "name": "Inspeccionar en el juego..."
+                }
+            ],
+            "commodity": 0,
+            "market_tradable_restriction": 7,
+            "market_marketable_restriction": 7,
+            "marketable": 1,
+            "tags": [
+                {
+                    "category": "Type",
+                    "internal_name": "CSGO_Type_SniperRifle",
+                    "localized_category_name": "Tipo",
+                    "localized_tag_name": "Rifle de francotirador"
+                },
+                {
+                    "category": "Weapon",
+                    "internal_name": "weapon_awp",
+                    "localized_category_name": "Arma",
+                    "localized_tag_name": "AWP"
+                },
+                {
+                    "category": "ItemSet",
+                    "internal_name": "set_op10_ct",
+                    "localized_category_name": "Colección",
+                    "localized_tag_name": "Colección Control"
+                },
+                {
+                    "category": "Quality",
+                    "internal_name": "normal",
+                    "localized_category_name": "Categoría",
+                    "localized_tag_name": "Normal"
+                },
+                {
+                    "category": "Rarity",
+                    "internal_name": "Rarity_Ancient_Weapon",
+                    "localized_category_name": "Calidad",
+                    "localized_tag_name": "de aspecto encubierto",
+                    "color": "eb4b4b"
+                },
+                {
+                    "category": "Exterior",
+                    "internal_name": "WearCategory0",
+                    "localized_category_name": "Exterior",
+                    "localized_tag_name": "Recién fabricado"
+                },
+                {
+                    "category": "Tournament",
+                    "internal_name": "Tournament16",
+                    "localized_category_name": "Torneo",
+                    "localized_tag_name": "StarLadder Berlín 2019"
+                },
+                {
+                    "category": "TournamentTeam",
+                    "internal_name": "Team59",
+                    "localized_category_name": "Equipo",
+                    "localized_tag_name": "G2 Esports"
+                },
+                {
+                    "category": "ProPlayer",
+                    "internal_name": "kennys",
+                    "localized_category_name": "Jugador profesional",
+                    "localized_tag_name": "kennyS (Kenny Schrub)"
+                }
+            ]
+        },
+        {
+            "appid": 730,
+            "classid": "782801761",
+            "instanceid": "143865972",
+            "currency": 0,
+            "background_color": "",
+            "icon_url": "-9a81dlWLwJ2UUGcVs_nsVtzdOEdtWwKGZZLQHTxDZ7I56KU0Zwwo4NUX4oFJZEHLbXO9B9WLbU5oA9OA0TfU-ik2creWlx5LDsH5_ShLV85g6ueI2wa7di1lYbbx_WsZbjXkG1Xv50g07jHp4qgile2_kNsfSmtc3GibXeh",
+            "descriptions": [
+                {
+                    "type": "html",
+                    "value": "Este kit reemplazará toda la música del juego y se puede compartir con cualquier compañero de partida. También incluye un himno que escucharán todos los presentes cuando seas nombrado Jugador Más Valioso de la ronda.\n\nEl kit reemplaza la siguiente música:\n- Menú principal\n- Inicio y fin de ronda\n- Objetivo del mapa\n- Advertencia de diez segundos\n- Cámara de muerte",
+                    "name": "description"
+                },
+                {
+                    "type": "html",
+                    "value": " ",
+                    "name": "blank"
+                },
+                {
+                    "type": "html",
+                    "value": "Una multitud de artistas electrónicos nos ofrecen ritmos brutales en este estimulante lote musical del emblemático Hotline Miami.",
+                    "name": "description"
+                },
+                {
+                    "type": "html",
+                    "value": " ",
+                    "name": "blank"
+                }
+            ],
+            "tradable": 1,
+            "name": "Kit de música | Varios artistas, Hotline Miami",
+            "name_color": "D2D2D2",
+            "type": "Kit de música de grado alto",
+            "market_name": "Kit de música | Varios artistas, Hotline Miami",
+            "market_hash_name": "Music Kit | Various Artists, Hotline Miami",
+            "commodity": 1,
+            "market_tradable_restriction": 7,
+            "market_marketable_restriction": 7,
+            "marketable": 1,
+            "tags": [
+                {
+                    "category": "Type",
+                    "internal_name": "CSGO_Type_MusicKit",
+                    "localized_category_name": "Tipo",
+                    "localized_tag_name": "Kit de música"
+                },
+                {
+                    "category": "Quality",
+                    "internal_name": "normal",
+                    "localized_category_name": "Categoría",
+                    "localized_tag_name": "Normal"
+                },
+                {
+                    "category": "Rarity",
+                    "internal_name": "Rarity_Rare",
+                    "localized_category_name": "Calidad",
+                    "localized_tag_name": "de grado alto",
+                    "color": "4b69ff"
+                }
+            ]
+        },
+        {
+            "appid": 730,
+            "classid": "2076467957",
+            "instanceid": "188530170",
+            "currency": 0,
+            "background_color": "",
+            "icon_url": "-9a81dlWLwJ2UUGcVs_nsVtzdOEdtWwKGZZLQHTxDZ7I56KU0Zwwo4NUX4oFJZEHLbXO9B9WLbU5oA9OA07VRva52MDHW2Ikd0oBs7n2KF41i6aeJmwQtNjvwNTewvGjMOiFwzJTupdwjruRo9302Qa35QMyNN37aweL",
+            "descriptions": [
+                {
+                    "type": "html",
+                    "value": "Este artículo cuenta con el dispositivo StatTrak™, el cual registra ciertas estadísticas cuando lo equipa su propietario.",
+                    "color": "99ccff",
+                    "name": "stattrak_type"
+                },
+                {
+                    "type": "html",
+                    "value": " ",
+                    "name": "blank"
+                },
+                {
+                    "type": "html",
+                    "value": "Este artículo registra las veces en las que se es Jugador Más Valioso en competitivo oficial.",
+                    "color": "CF6A32",
+                    "name": "stattrak_score"
+                },
+                {
+                    "type": "html",
+                    "value": " ",
+                    "name": "blank"
+                },
+                {
+                    "type": "html",
+                    "value": "Este kit reemplazará toda la música del juego y se puede compartir con cualquier compañero de partida. También incluye un himno que escucharán todos los presentes cuando seas nombrado Jugador Más Valioso de la ronda.\n\nEl kit reemplaza la siguiente música:\n- Menú principal\n- Inicio y fin de ronda\n- Objetivo del mapa\n- Advertencia de diez segundos\n- Cámara de muerte",
+                    "name": "description"
+                },
+                {
+                    "type": "html",
+                    "value": " ",
+                    "name": "blank"
+                },
+                {
+                    "type": "html",
+                    "value": "Beartooth vuelve para la segunda ronda. Este nuevo kit de música llega con más fuerza y es mucho más agresivo. Además le hemos dado un toque más heavy al himno de Jugador Más Valioso, para que tus oponentes se sientan realmente mal cuando los aplastes.",
+                    "name": "description"
+                },
+                {
+                    "type": "html",
+                    "value": " ",
+                    "name": "blank"
+                }
+            ],
+            "tradable": 1,
+            "name": "Kit de música StatTrak™ | Beartooth, Aggressive",
+            "name_color": "CF6A32",
+            "type": "Kit de música StatTrak™ de grado alto",
+            "market_name": "Kit de música StatTrak™ | Beartooth, Aggressive",
+            "market_hash_name": "StatTrak™ Music Kit | Beartooth, Aggressive",
+            "commodity": 1,
+            "market_tradable_restriction": 7,
+            "market_marketable_restriction": 7,
+            "marketable": 1,
+            "tags": [
+                {
+                    "category": "Type",
+                    "internal_name": "CSGO_Type_MusicKit",
+                    "localized_category_name": "Tipo",
+                    "localized_tag_name": "Kit de música"
+                },
+                {
+                    "category": "Quality",
+                    "internal_name": "strange",
+                    "localized_category_name": "Categoría",
+                    "localized_tag_name": "StatTrak™",
+                    "color": "CF6A32"
+                },
+                {
+                    "category": "Rarity",
+                    "internal_name": "Rarity_Rare",
+                    "localized_category_name": "Calidad",
+                    "localized_tag_name": "de grado alto",
+                    "color": "4b69ff"
+                }
+            ]
+        },
+        {
+            "appid": 730,
+            "classid": "3608085066",
+            "instanceid": "6276979965",
+            "currency": 0,
+            "background_color": "",
+            "icon_url": "-9a81dlWLwJ2UUGcVs_nsVtzdOEdtWwKGZZLQHTxDZ7I56KU0Zwwo4NUX4oFJZEHLbXH5ApeO4YmlhxYQknCRvCo04DEVlxkKgpos7asPwJf0v33dDBH_t26kL-HnvD8J_XQlDMD7Jwi3OuUo9rwig3t8kQ4amn2LYOQelM2ZgnX_gW5kujqhsO9ot2Xnih6j5U8",
+            "descriptions": [
+                {
+                    "type": "html",
+                    "value": "Estado: Recién fabricado",
+                    "name": "exterior_wear"
+                },
+                {
+                    "type": "html",
+                    "value": " ",
+                    "name": "blank"
+                },
+                {
+                    "type": "html",
+                    "value": "Disparar dos Berettas a la vez disminuirá la precisión y aumentará los tiempos de recarga. El lado positivo es que podrás disparar dos Berettas a la vez. Se ha pintado con una base de cromo y decorado con un efecto de pintura anodizada esmeralda transparente.\n\n<i>¿A esto ha quedado reducido el gran Sebastien Hennequet? ¿Una profesora de escuela gruñona? Qué te ha pasado... —El Maestro y El Iconoclasta, segunda parte</i>",
+                    "name": "description"
+                },
+                {
+                    "type": "html",
+                    "value": " ",
+                    "name": "blank"
+                },
+                {
+                    "type": "html",
+                    "value": "Colección Canals",
+                    "color": "9da1a9",
+                    "name": "itemset_name"
+                },
+                {
+                    "type": "html",
+                    "value": " ",
+                    "name": "blank"
+                },
+                {
+                    "type": "html",
+                    "value": "<br><div id=\"sticker_info\" class=\"sticker_info\" style=\"border: 2px solid rgb(102, 102, 102); border-radius: 6px; width=100; margin:4px; padding:8px;\"><center><img width=64 height=48 src=\"https://steamcdn-a.akamaihd.net/apps/730/icons/econ/stickers/antwerp2022/mibr_holo.3677166c83f3cd3b61b4c09f9426914ec5289279.png\" title=\"Pegatina: MIBR (holográfica) | Amberes 2022\"><img width=64 height=48 src=\"https://steamcdn-a.akamaihd.net/apps/730/icons/econ/stickers/antwerp2022/mibr_holo.3677166c83f3cd3b61b4c09f9426914ec5289279.png\" title=\"Pegatina: MIBR (holográfica) | Amberes 2022\"><br>Pegatina: MIBR (holográfica) | Amberes 2022, MIBR (holográfica) | Amberes 2022</center></div>",
+                    "name": "sticker_info"
+                }
+            ],
+            "tradable": 1,
+            "actions": [
+                {
+                    "link": "steam://rungame/730/76561202255233023/+csgo_econ_action_preview%20S%owner_steamid%A%assetid%D16313843559490930904",
+                    "name": "Inspeccionar en el juego..."
+                }
+            ],
+            "name": "Berettas dobles | Esmeralda",
+            "name_color": "D2D2D2",
+            "type": "Pistola de grado militar",
+            "market_name": "Berettas dobles | Esmeralda (Recién fabricado)",
+            "market_hash_name": "Dual Berettas | Emerald (Factory New)",
+            "market_actions": [
+                {
+                    "link": "steam://rungame/730/76561202255233023/+csgo_econ_action_preview%20M%listingid%A%assetid%D16313843559490930904",
+                    "name": "Inspeccionar en el juego..."
+                }
+            ],
+            "commodity": 0,
+            "market_tradable_restriction": 7,
+            "market_marketable_restriction": 7,
+            "marketable": 1,
+            "tags": [
+                {
+                    "category": "Type",
+                    "internal_name": "CSGO_Type_Pistol",
+                    "localized_category_name": "Tipo",
+                    "localized_tag_name": "Pistola"
+                },
+                {
+                    "category": "Weapon",
+                    "internal_name": "weapon_elite",
+                    "localized_category_name": "Arma",
+                    "localized_tag_name": "Berettas dobles"
+                },
+                {
+                    "category": "ItemSet",
+                    "internal_name": "set_canals",
+                    "localized_category_name": "Colección",
+                    "localized_tag_name": "Colección Canals"
+                },
+                {
+                    "category": "Quality",
+                    "internal_name": "normal",
+                    "localized_category_name": "Categoría",
+                    "localized_tag_name": "Normal"
+                },
+                {
+                    "category": "Rarity",
+                    "internal_name": "Rarity_Rare_Weapon",
+                    "localized_category_name": "Calidad",
+                    "localized_tag_name": "de grado militar",
+                    "color": "4b69ff"
+                },
+                {
+                    "category": "Exterior",
+                    "internal_name": "WearCategory0",
+                    "localized_category_name": "Exterior",
+                    "localized_tag_name": "Recién fabricado"
+                },
+                {
+                    "category": "Tournament",
+                    "internal_name": "Tournament19",
+                    "localized_category_name": "Torneo",
+                    "localized_tag_name": "PGL Amberes 2022"
+                },
+                {
+                    "category": "TournamentTeam",
+                    "internal_name": "Team80",
+                    "localized_category_name": "Equipo",
+                    "localized_tag_name": "MIBR"
+                }
+            ]
+        },
+        {
+            "appid": 730,
+            "classid": "6216346470",
+            "instanceid": "519977179",
+            "currency": 0,
+            "background_color": "",
+            "icon_url": "-9a81dlWLwJ2UUGcVs_nsVtzdOEdtWwKGZZLQHTxDZ7I56KU0Zwwo4NUX4oFJZEHLbXH5ApeO4YmlhxYQknCRvCo04DEVlxkKgposr-kLAtl7PLZTjlH7du6kb-IluTxDLPQhG9U5sB1tbv-_Yn0nk36qERvZDj1J46VdgM8MFjQqwK_xermgMDqtJjBwXsx7nQg4C3em0G10gYMMLLXoW9Nig",
+            "descriptions": [
+                {
+                    "type": "html",
+                    "value": "Estado: Deplorable",
+                    "name": "exterior_wear"
+                },
+                {
+                    "type": "html",
+                    "value": " ",
+                    "name": "blank"
+                },
+                {
+                    "type": "html",
+                    "value": "Tan cara como potente, la Desert Eagle es una emblemática pistola difícil de dominar pero sorprendentemente precisa a larga distancia. Se ha cementado el color mediante la aplicación de carbón vegetal a altas temperaturas.\n\n<i>Un poco de color no le hace daño a nadie</i>",
+                    "name": "description"
+                },
+                {
+                    "type": "html",
+                    "value": " ",
+                    "name": "blank"
+                },
+                {
+                    "type": "html",
+                    "value": "Artículo de edición limitada",
+                    "color": "9da1a9",
+                    "name": "itemset_name"
+                },
+                {
+                    "type": "html",
+                    "value": " ",
+                    "name": "blank"
+                }
+            ],
+            "tradable": 1,
+            "actions": [
+                {
+                    "link": "steam://rungame/730/76561202255233023/+csgo_econ_action_preview%20S%owner_steamid%A%assetid%D5216449163920974349",
+                    "name": "Inspeccionar en el juego..."
+                }
+            ],
+            "name": "Desert Eagle | Tratamiento térmico",
+            "name_color": "D2D2D2",
+            "type": "Pistola de tipo clasificado",
+            "market_name": "Desert Eagle | Tratamiento térmico (Deplorable)",
+            "market_hash_name": "Desert Eagle | Heat Treated (Battle-Scarred)",
+            "market_actions": [
+                {
+                    "link": "steam://rungame/730/76561202255233023/+csgo_econ_action_preview%20M%listingid%A%assetid%D5216449163920974349",
+                    "name": "Inspeccionar en el juego..."
+                }
+            ],
+            "commodity": 0,
+            "market_tradable_restriction": 7,
+            "market_marketable_restriction": 7,
+            "marketable": 1,
+            "tags": [
+                {
+                    "category": "Type",
+                    "internal_name": "CSGO_Type_Pistol",
+                    "localized_category_name": "Tipo",
+                    "localized_tag_name": "Pistola"
+                },
+                {
+                    "category": "Weapon",
+                    "internal_name": "weapon_deagle",
+                    "localized_category_name": "Arma",
+                    "localized_tag_name": "Desert Eagle"
+                },
+                {
+                    "category": "ItemSet",
+                    "internal_name": "set_xpshop_wpn_01",
+                    "localized_category_name": "Colección",
+                    "localized_tag_name": "Artículo de edición limitada"
+                },
+                {
+                    "category": "Quality",
+                    "internal_name": "normal",
+                    "localized_category_name": "Categoría",
+                    "localized_tag_name": "Normal"
+                },
+                {
+                    "category": "Rarity",
+                    "internal_name": "Rarity_Legendary_Weapon",
+                    "localized_category_name": "Calidad",
+                    "localized_tag_name": "de tipo clasificado",
+                    "color": "d32ce6"
+                },
+                {
+                    "category": "Exterior",
+                    "internal_name": "WearCategory4",
+                    "localized_category_name": "Exterior",
+                    "localized_tag_name": "Deplorable"
+                }
+            ]
+        },
+        {
+            "appid": 730,
+            "classid": "3608119512",
+            "instanceid": "188530139",
+            "currency": 0,
+            "background_color": "",
+            "icon_url": "-9a81dlWLwJ2UUGcVs_nsVtzdOEdtWwKGZZLQHTxDZ7I56KU0Zwwo4NUX4oFJZEHLbXH5ApeO4YmlhxYQknCRvCo04DEVlxkKgpovbSsLQJfwPjNfThW49KJlZG0mP74Nr_um25V4dB8xOzH8N6kiVfiqUJqNj-lLIPBd1VraVyG-1jqyL3s0ZbttZzLnCA3vyY8pSGKKtrDBRI",
+            "descriptions": [
+                {
+                    "type": "html",
+                    "value": "Estado: Bastante desgastado",
+                    "name": "exterior_wear"
+                },
+                {
+                    "type": "html",
+                    "value": " ",
+                    "name": "blank"
+                },
+                {
+                    "type": "html",
+                    "value": "Se ha encintado el puñal de este cuchillo afilado esqueletizado para mejorar su agarre. El agujero permite introducir un dedo para mayor estabilidad y seguridad. Se ha cementado el color mediante la aplicación de carbón vegetal a altas temperaturas.\n\n<i>Un poco de color no le hace daño a nadie</i>",
+                    "name": "description"
+                },
+                {
+                    "type": "html",
+                    "value": " ",
+                    "name": "blank"
+                }
+            ],
+            "tradable": 1,
+            "actions": [
+                {
+                    "link": "steam://rungame/730/76561202255233023/+csgo_econ_action_preview%20S%owner_steamid%A%assetid%D16476048007746738629",
+                    "name": "Inspeccionar en el juego..."
+                }
+            ],
+            "name": "Cuchillo esqueletizado ★ | Acero templado",
+            "name_color": "8650AC",
+            "type": "Cuchillo ★ de aspecto encubierto",
+            "market_name": "Cuchillo esqueletizado ★ | Acero templado (Bastante desgastado)",
+            "market_hash_name": "★ Skeleton Knife | Case Hardened (Well-Worn)",
+            "market_actions": [
+                {
+                    "link": "steam://rungame/730/76561202255233023/+csgo_econ_action_preview%20M%listingid%A%assetid%D16476048007746738629",
+                    "name": "Inspeccionar en el juego..."
+                }
+            ],
+            "commodity": 0,
+            "market_tradable_restriction": 7,
+            "market_marketable_restriction": 7,
+            "marketable": 1,
+            "tags": [
+                {
+                    "category": "Type",
+                    "internal_name": "CSGO_Type_Knife",
+                    "localized_category_name": "Tipo",
+                    "localized_tag_name": "Cuchillo"
+                },
+                {
+                    "category": "Weapon",
+                    "internal_name": "weapon_knife_skeleton",
+                    "localized_category_name": "Arma",
+                    "localized_tag_name": "Cuchillo esqueletizado"
+                },
+                {
+                    "category": "ItemSet",
+                    "internal_name": "set_community_23",
+                    "localized_category_name": "Colección",
+                    "localized_tag_name": "Colección Shattered Web"
+                },
+                {
+                    "category": "Quality",
+                    "internal_name": "unusual",
+                    "localized_category_name": "Categoría",
+                    "localized_tag_name": "★",
+                    "color": "8650AC"
+                },
+                {
+                    "category": "Rarity",
+                    "internal_name": "Rarity_Ancient_Weapon",
+                    "localized_category_name": "Calidad",
+                    "localized_tag_name": "de aspecto encubierto",
+                    "color": "eb4b4b"
+                },
+                {
+                    "category": "Exterior",
+                    "internal_name": "WearCategory3",
+                    "localized_category_name": "Exterior",
+                    "localized_tag_name": "Bastante desgastado"
+                }
+            ]
+        },
+        {
+            "appid": 730,
+            "classid": "6216346711",
+            "instanceid": "519977179",
+            "currency": 0,
+            "background_color": "",
+            "icon_url": "-9a81dlWLwJ2UUGcVs_nsVtzdOEdtWwKGZZLQHTxDZ7I56KU0Zwwo4NUX4oFJZEHLbXH5ApeO4YmlhxYQknCRvCo04DEVlxkKgposr-kLAtl7PLZTjlH7du6kb-IluTxDLPQhG9U5sB1tbv--InxgUG55URpYT-iI4eSegA9N13Y81DvlLjvhpDpvJqYzHMxvXJ25CrYnBO_gk5SLrs4W42nI18",
+            "descriptions": [
+                {
+                    "type": "html",
+                    "value": "Estado: Bastante desgastado",
+                    "name": "exterior_wear"
+                },
+                {
+                    "type": "html",
+                    "value": " ",
+                    "name": "blank"
+                },
+                {
+                    "type": "html",
+                    "value": "Tan cara como potente, la Desert Eagle es una emblemática pistola difícil de dominar pero sorprendentemente precisa a larga distancia. Se ha cementado el color mediante la aplicación de carbón vegetal a altas temperaturas.\n\n<i>Un poco de color no le hace daño a nadie</i>",
+                    "name": "description"
+                },
+                {
+                    "type": "html",
+                    "value": " ",
+                    "name": "blank"
+                },
+                {
+                    "type": "html",
+                    "value": "Artículo de edición limitada",
+                    "color": "9da1a9",
+                    "name": "itemset_name"
+                },
+                {
+                    "type": "html",
+                    "value": " ",
+                    "name": "blank"
+                }
+            ],
+            "tradable": 1,
+            "actions": [
+                {
+                    "link": "steam://rungame/730/76561202255233023/+csgo_econ_action_preview%20S%owner_steamid%A%assetid%D14729834891401816769",
+                    "name": "Inspeccionar en el juego..."
+                }
+            ],
+            "name": "Desert Eagle | Tratamiento térmico",
+            "name_color": "D2D2D2",
+            "type": "Pistola de tipo clasificado",
+            "market_name": "Desert Eagle | Tratamiento térmico (Bastante desgastado)",
+            "market_hash_name": "Desert Eagle | Heat Treated (Well-Worn)",
+            "market_actions": [
+                {
+                    "link": "steam://rungame/730/76561202255233023/+csgo_econ_action_preview%20M%listingid%A%assetid%D14729834891401816769",
+                    "name": "Inspeccionar en el juego..."
+                }
+            ],
+            "commodity": 0,
+            "market_tradable_restriction": 7,
+            "market_marketable_restriction": 7,
+            "marketable": 1,
+            "tags": [
+                {
+                    "category": "Type",
+                    "internal_name": "CSGO_Type_Pistol",
+                    "localized_category_name": "Tipo",
+                    "localized_tag_name": "Pistola"
+                },
+                {
+                    "category": "Weapon",
+                    "internal_name": "weapon_deagle",
+                    "localized_category_name": "Arma",
+                    "localized_tag_name": "Desert Eagle"
+                },
+                {
+                    "category": "ItemSet",
+                    "internal_name": "set_xpshop_wpn_01",
+                    "localized_category_name": "Colección",
+                    "localized_tag_name": "Artículo de edición limitada"
+                },
+                {
+                    "category": "Quality",
+                    "internal_name": "normal",
+                    "localized_category_name": "Categoría",
+                    "localized_tag_name": "Normal"
+                },
+                {
+                    "category": "Rarity",
+                    "internal_name": "Rarity_Legendary_Weapon",
+                    "localized_category_name": "Calidad",
+                    "localized_tag_name": "de tipo clasificado",
+                    "color": "d32ce6"
+                },
+                {
+                    "category": "Exterior",
+                    "internal_name": "WearCategory3",
+                    "localized_category_name": "Exterior",
+                    "localized_tag_name": "Bastante desgastado"
+                }
+            ]
+        },
+        {
+            "appid": 730,
+            "classid": "6216351623",
+            "instanceid": "519977179",
+            "currency": 0,
+            "background_color": "",
+            "icon_url": "-9a81dlWLwJ2UUGcVs_nsVtzdOEdtWwKGZZLQHTxDZ7I56KU0Zwwo4NUX4oFJZEHLbXH5ApeO4YmlhxYQknCRvCo04DEVlxkKgposLOzLhRlxfbGTjxT09-3h4W0n_bmN77fk29u7sxnj_rE44n7t1i9rBsofWz7JdLAew9oNFiB-FC3lerqgsS_usibyicyuyIk5S2Ly0a3hxpLaOJxxavJ-7yoj2I",
+            "descriptions": [
+                {
+                    "type": "html",
+                    "value": "Estado: Casi nuevo",
+                    "name": "exterior_wear"
+                },
+                {
+                    "type": "html",
+                    "value": " ",
+                    "name": "blank"
+                },
+                {
+                    "type": "html",
+                    "value": "Muy precisa y perforante, la cara Five-seveN es lenta de recargar, pero lo compensa con un generoso cargador de 20 balas y un bajo retroceso. Se ha cementado el color mediante la aplicación de carbón vegetal a altas temperaturas.\n\n<i>Un poco de color no le hace daño a nadie</i>",
+                    "name": "description"
+                },
+                {
+                    "type": "html",
+                    "value": " ",
+                    "name": "blank"
+                },
+                {
+                    "type": "html",
+                    "value": "Colección del Deporte",
+                    "color": "9da1a9",
+                    "name": "itemset_name"
+                },
+                {
+                    "type": "html",
+                    "value": " ",
+                    "name": "blank"
+                }
+            ],
+            "tradable": 1,
+            "actions": [
+                {
+                    "link": "steam://rungame/730/76561202255233023/+csgo_econ_action_preview%20S%owner_steamid%A%assetid%D12587033210684616409",
+                    "name": "Inspeccionar en el juego..."
+                }
+            ],
+            "name": "Five-seveN | Tratamiento térmico",
+            "name_color": "D2D2D2",
+            "type": "Pistola de tipo restringido",
+            "market_name": "Five-seveN | Tratamiento térmico (Casi nuevo)",
+            "market_hash_name": "Five-SeveN | Heat Treated (Minimal Wear)",
+            "market_actions": [
+                {
+                    "link": "steam://rungame/730/76561202255233023/+csgo_econ_action_preview%20M%listingid%A%assetid%D12587033210684616409",
+                    "name": "Inspeccionar en el juego..."
+                }
+            ],
+            "commodity": 0,
+            "market_tradable_restriction": 7,
+            "market_marketable_restriction": 7,
+            "marketable": 1,
+            "tags": [
+                {
+                    "category": "Type",
+                    "internal_name": "CSGO_Type_Pistol",
+                    "localized_category_name": "Tipo",
+                    "localized_tag_name": "Pistola"
+                },
+                {
+                    "category": "Weapon",
+                    "internal_name": "weapon_fiveseven",
+                    "localized_category_name": "Arma",
+                    "localized_tag_name": "Five-seveN"
+                },
+                {
+                    "category": "ItemSet",
+                    "internal_name": "set_realism_camo",
+                    "localized_category_name": "Colección",
+                    "localized_tag_name": "Colección del Deporte"
+                },
+                {
+                    "category": "Quality",
+                    "internal_name": "normal",
+                    "localized_category_name": "Categoría",
+                    "localized_tag_name": "Normal"
+                },
+                {
+                    "category": "Rarity",
+                    "internal_name": "Rarity_Mythical_Weapon",
+                    "localized_category_name": "Calidad",
+                    "localized_tag_name": "de tipo restringido",
+                    "color": "8847ff"
+                },
+                {
+                    "category": "Exterior",
+                    "internal_name": "WearCategory1",
+                    "localized_category_name": "Exterior",
+                    "localized_tag_name": "Casi nuevo"
+                }
+            ]
+        },
+        {
+            "appid": 730,
+            "classid": "6610970132",
+            "instanceid": "565664004",
+            "currency": 0,
+            "background_color": "",
+            "icon_url": "-9a81dlWLwJ2UUGcVs_nsVtzdOEdtWwKGZZLQHTxDZ7I56KU0Zwwo4NUX4oFJZEHLbXT8wlSJ48glghYTV_fSffix93WXlRxNztEs7u2JAlfgszLfjRM09mx2oPZz6ekY-mCwz4C7MYoj7zCrNSjilbk8xJvazyhJICWdwJtaF-B81OggbC4f-Bihgs",
+            "descriptions": [
+                {
+                    "type": "html",
+                    "value": "Esta es una medalla conmemorativa otorgada por tu participación activa en la primera temporada del modo Premier.",
+                    "name": "description"
+                },
+                {
+                    "type": "html",
+                    "value": " ",
+                    "name": "blank"
+                },
+                {
+                    "type": "html",
+                    "value": "",
+                    "name": "attribute"
+                }
+            ],
+            "tradable": 0,
+            "actions": [
+                {
+                    "link": "steam://rungame/730/76561202255233023/+csgo_econ_action_preview%20S%owner_steamid%A%assetid%D11683366840621675736",
+                    "name": "Inspeccionar en el juego..."
+                }
+            ],
+            "name": "Medalla de la primera temporada del modo Premier",
+            "name_color": "D2D2D2",
+            "type": "Coleccionable de aspecto extraordinario",
+            "market_name": "Medalla de la primera temporada del modo Premier",
+            "market_hash_name": "Premier Season One Medal",
+            "market_actions": [
+                {
+                    "link": "steam://rungame/730/76561202255233023/+csgo_econ_action_preview%20M%listingid%A%assetid%D11683366840621675736",
+                    "name": "Inspeccionar en el juego..."
+                }
+            ],
+            "commodity": 0,
+            "market_tradable_restriction": 7,
+            "market_marketable_restriction": 7,
+            "marketable": 0,
+            "tags": [
+                {
+                    "category": "Type",
+                    "internal_name": "CSGO_Type_Collectible",
+                    "localized_category_name": "Tipo",
+                    "localized_tag_name": "Coleccionable"
+                },
+                {
+                    "category": "Quality",
+                    "internal_name": "normal",
+                    "localized_category_name": "Categoría",
+                    "localized_tag_name": "Normal"
+                },
+                {
+                    "category": "Rarity",
+                    "internal_name": "Rarity_Ancient",
+                    "localized_category_name": "Calidad",
+                    "localized_tag_name": "de aspecto extraordinario",
+                    "color": "eb4b4b"
+                }
+            ]
+        },
+        {
+            "appid": 730,
+            "classid": "2077639777",
+            "instanceid": "188530139",
+            "currency": 0,
+            "background_color": "",
+            "icon_url": "-9a81dlWLwJ2UUGcVs_nsVtzdOEdtWwKGZZLQHTxDZ7I56KU0Zwwo4NUX4oFJZEHLbXH5ApeO4YmlhxYQknCRvCo04DAQ1JmMR1osbaqPQJz7ODYfi9W9eOmgZKbm_LLPr7Vn35cppYj3LmVpo-hi1fn-BdkYWH0ddfHdAY4MlHY-1i-lea60Za-vsjAwHZ9-n51Whc_j2Y",
+            "descriptions": [
+                {
+                    "type": "html",
+                    "value": "Estado: Algo desgastado",
+                    "name": "exterior_wear"
+                },
+                {
+                    "type": "html",
+                    "value": " ",
+                    "name": "blank"
+                },
+                {
+                    "type": "html",
+                    "value": "El tejido sintético hace estos guantes deportivos más duraderos y atractivos. Se ha aplicado una impresión de un patrón sutil en las palmas de estos guantes negros y morados.\n\n<i>Indispensables para expertos en demoliciones a los que les sudan las manos.</i>",
+                    "name": "description"
+                },
+                {
+                    "type": "html",
+                    "value": " ",
+                    "name": "blank"
+                }
+            ],
+            "tradable": 1,
+            "actions": [
+                {
+                    "link": "steam://rungame/730/76561202255233023/+csgo_econ_action_preview%20S%owner_steamid%A%assetid%D4823193546780740536",
+                    "name": "Inspeccionar en el juego..."
+                }
+            ],
+            "name": "Guantes de deporte ★ | Caja de Pandora",
+            "name_color": "8650AC",
+            "type": "Guantes ★ de aspecto extraordinario",
+            "market_name": "Guantes de deporte ★ | Caja de Pandora (Algo desgastado)",
+            "market_hash_name": "★ Sport Gloves | Pandora's Box (Field-Tested)",
+            "market_actions": [
+                {
+                    "link": "steam://rungame/730/76561202255233023/+csgo_econ_action_preview%20M%listingid%A%assetid%D4823193546780740536",
+                    "name": "Inspeccionar en el juego..."
+                }
+            ],
+            "commodity": 0,
+            "market_tradable_restriction": 7,
+            "market_marketable_restriction": 7,
+            "marketable": 1,
+            "tags": [
+                {
+                    "category": "Type",
+                    "internal_name": "Type_Hands",
+                    "localized_category_name": "Tipo",
+                    "localized_tag_name": "Guantes"
+                },
+                {
+                    "category": "Quality",
+                    "internal_name": "unusual",
+                    "localized_category_name": "Categoría",
+                    "localized_tag_name": "★",
+                    "color": "8650AC"
+                },
+                {
+                    "category": "Rarity",
+                    "internal_name": "Rarity_Ancient",
+                    "localized_category_name": "Calidad",
+                    "localized_tag_name": "de aspecto extraordinario",
+                    "color": "eb4b4b"
+                },
+                {
+                    "category": "Exterior",
+                    "internal_name": "WearCategory2",
+                    "localized_category_name": "Exterior",
+                    "localized_tag_name": "Algo desgastado"
+                }
+            ]
+        },
+        {
+            "appid": 730,
+            "classid": "6216347320",
+            "instanceid": "519977179",
+            "currency": 0,
+            "background_color": "",
+            "icon_url": "-9a81dlWLwJ2UUGcVs_nsVtzdOEdtWwKGZZLQHTxDZ7I56KU0Zwwo4NUX4oFJZEHLbXH5ApeO4YmlhxYQknCRvCo04DEVlxkKgposr-kLAtl7PLZTjlH7du6kb-IluTxDLPQhG9U5sB1tbv--YXygED6qkBsN2r7Jo6SJ1c9YVHYqFC4l-7rg56-tJnAnCBkuHUl4HyLl0e0iAYMMLKNrDxETA",
+            "descriptions": [
+                {
+                    "type": "html",
+                    "value": "Estado: Recién fabricado",
+                    "name": "exterior_wear"
+                },
+                {
+                    "type": "html",
+                    "value": " ",
+                    "name": "blank"
+                },
+                {
+                    "type": "html",
+                    "value": "Tan cara como potente, la Desert Eagle es una emblemática pistola difícil de dominar pero sorprendentemente precisa a larga distancia. Se ha cementado el color mediante la aplicación de carbón vegetal a altas temperaturas.\n\n<i>Un poco de color no le hace daño a nadie</i>",
+                    "name": "description"
+                },
+                {
+                    "type": "html",
+                    "value": " ",
+                    "name": "blank"
+                },
+                {
+                    "type": "html",
+                    "value": "Artículo de edición limitada",
+                    "color": "9da1a9",
+                    "name": "itemset_name"
+                },
+                {
+                    "type": "html",
+                    "value": " ",
+                    "name": "blank"
+                }
+            ],
+            "tradable": 1,
+            "actions": [
+                {
+                    "link": "steam://rungame/730/76561202255233023/+csgo_econ_action_preview%20S%owner_steamid%A%assetid%D16487341831456992897",
+                    "name": "Inspeccionar en el juego..."
+                }
+            ],
+            "name": "Desert Eagle | Tratamiento térmico",
+            "name_color": "D2D2D2",
+            "type": "Pistola de tipo clasificado",
+            "market_name": "Desert Eagle | Tratamiento térmico (Recién fabricado)",
+            "market_hash_name": "Desert Eagle | Heat Treated (Factory New)",
+            "market_actions": [
+                {
+                    "link": "steam://rungame/730/76561202255233023/+csgo_econ_action_preview%20M%listingid%A%assetid%D16487341831456992897",
+                    "name": "Inspeccionar en el juego..."
+                }
+            ],
+            "commodity": 0,
+            "market_tradable_restriction": 7,
+            "market_marketable_restriction": 7,
+            "marketable": 1,
+            "tags": [
+                {
+                    "category": "Type",
+                    "internal_name": "CSGO_Type_Pistol",
+                    "localized_category_name": "Tipo",
+                    "localized_tag_name": "Pistola"
+                },
+                {
+                    "category": "Weapon",
+                    "internal_name": "weapon_deagle",
+                    "localized_category_name": "Arma",
+                    "localized_tag_name": "Desert Eagle"
+                },
+                {
+                    "category": "ItemSet",
+                    "internal_name": "set_xpshop_wpn_01",
+                    "localized_category_name": "Colección",
+                    "localized_tag_name": "Artículo de edición limitada"
+                },
+                {
+                    "category": "Quality",
+                    "internal_name": "normal",
+                    "localized_category_name": "Categoría",
+                    "localized_tag_name": "Normal"
+                },
+                {
+                    "category": "Rarity",
+                    "internal_name": "Rarity_Legendary_Weapon",
+                    "localized_category_name": "Calidad",
+                    "localized_tag_name": "de tipo clasificado",
+                    "color": "d32ce6"
+                },
+                {
+                    "category": "Exterior",
+                    "internal_name": "WearCategory0",
+                    "localized_category_name": "Exterior",
+                    "localized_tag_name": "Recién fabricado"
+                }
+            ]
+        },
+        {
+            "appid": 730,
+            "classid": "6216351623",
+            "instanceid": "6574017693",
+            "currency": 0,
+            "background_color": "",
+            "icon_url": "-9a81dlWLwJ2UUGcVs_nsVtzdOEdtWwKGZZLQHTxDZ7I56KU0Zwwo4NUX4oFJZEHLbXH5ApeO4YmlhxYQknCRvCo04DEVlxkKgposLOzLhRlxfbGTjxT09-3h4W0n_bmN77fk29u7sxnj_rE44n7t1i9rBsofWz7JdLAew9oNFiB-FC3lerqgsS_usibyicyuyIk5S2Ly0a3hxpLaOJxxavJ-7yoj2I",
+            "descriptions": [
+                {
+                    "type": "html",
+                    "value": "Estado: Casi nuevo",
+                    "name": "exterior_wear"
+                },
+                {
+                    "type": "html",
+                    "value": " ",
+                    "name": "blank"
+                },
+                {
+                    "value": "Etiqueta de nombre: ''TIER1-MW''",
+                    "color": "b0c3d9",
+                    "name": "nametag"
+                },
+                {
+                    "type": "html",
+                    "value": " ",
+                    "name": "blank"
+                },
+                {
+                    "type": "html",
+                    "value": "Muy precisa y perforante, la cara Five-seveN es lenta de recargar, pero lo compensa con un generoso cargador de 20 balas y un bajo retroceso. Se ha cementado el color mediante la aplicación de carbón vegetal a altas temperaturas.\n\n<i>Un poco de color no le hace daño a nadie</i>",
+                    "name": "description"
+                },
+                {
+                    "type": "html",
+                    "value": " ",
+                    "name": "blank"
+                },
+                {
+                    "type": "html",
+                    "value": "Colección del Deporte",
+                    "color": "9da1a9",
+                    "name": "itemset_name"
+                },
+                {
+                    "type": "html",
+                    "value": " ",
+                    "name": "blank"
+                },
+                {
+                    "type": "html",
+                    "value": "<br><div id=\"sticker_info\" class=\"sticker_info\" style=\"border: 2px solid rgb(102, 102, 102); border-radius: 6px; width=100; margin:4px; padding:8px;\"><center><img width=64 height=48 src=\"https://steamcdn-a.akamaihd.net/apps/730/icons/econ/stickers/csgo10/cbbl_holo.a2758f8c2beb91f6a4d4ca0b6c69ab21cd4def7d.png\" title=\"Pegatina: Cobblestone (holográfica)\"><br>Pegatina: Cobblestone (holográfica)</center></div>",
+                    "name": "sticker_info"
+                }
+            ],
+            "tradable": 1,
+            "actions": [
+                {
+                    "link": "steam://rungame/730/76561202255233023/+csgo_econ_action_preview%20S%owner_steamid%A%assetid%D13872928280542094385",
+                    "name": "Inspeccionar en el juego..."
+                }
+            ],
+            "name": "Five-seveN | Tratamiento térmico",
+            "name_color": "D2D2D2",
+            "type": "Pistola de tipo restringido",
+            "market_name": "Five-seveN | Tratamiento térmico (Casi nuevo)",
+            "market_hash_name": "Five-SeveN | Heat Treated (Minimal Wear)",
+            "market_actions": [
+                {
+                    "link": "steam://rungame/730/76561202255233023/+csgo_econ_action_preview%20M%listingid%A%assetid%D13872928280542094385",
+                    "name": "Inspeccionar en el juego..."
+                }
+            ],
+            "commodity": 0,
+            "market_tradable_restriction": 7,
+            "market_marketable_restriction": 7,
+            "marketable": 1,
+            "tags": [
+                {
+                    "category": "Type",
+                    "internal_name": "CSGO_Type_Pistol",
+                    "localized_category_name": "Tipo",
+                    "localized_tag_name": "Pistola"
+                },
+                {
+                    "category": "Weapon",
+                    "internal_name": "weapon_fiveseven",
+                    "localized_category_name": "Arma",
+                    "localized_tag_name": "Five-seveN"
+                },
+                {
+                    "category": "ItemSet",
+                    "internal_name": "set_realism_camo",
+                    "localized_category_name": "Colección",
+                    "localized_tag_name": "Colección del Deporte"
+                },
+                {
+                    "category": "Quality",
+                    "internal_name": "normal",
+                    "localized_category_name": "Categoría",
+                    "localized_tag_name": "Normal"
+                },
+                {
+                    "category": "Rarity",
+                    "internal_name": "Rarity_Mythical_Weapon",
+                    "localized_category_name": "Calidad",
+                    "localized_tag_name": "de tipo restringido",
+                    "color": "8847ff"
+                },
+                {
+                    "category": "Exterior",
+                    "internal_name": "WearCategory1",
+                    "localized_category_name": "Exterior",
+                    "localized_tag_name": "Casi nuevo"
+                }
+            ]
+        },
+        {
+            "appid": 730,
+            "classid": "6409281019",
+            "instanceid": "6360294237",
+            "currency": 0,
+            "background_color": "",
+            "icon_url": "-9a81dlWLwJ2UUGcVs_nsVtzdOEdtWwKGZZLQHTxDZ7I56KU0Zwwo4NUX4oFJZEHLbXQ9Q1LO5kNoBhSQl-fV_OSx8bQWFh5GlYH5O6aLAhs173JJjgStNi3ldLTwKWjN-vVkjhV7MZ33b-Z9o-n31fk_kVpZT_3ctPGbEZgNviz8R8k",
+            "descriptions": [
+                {
+                    "type": "html",
+                    "value": "Este artículo conmemora: Major Championship de CS2 Perfect World Shanghái 2024.",
+                    "color": "ffd700",
+                    "name": "attribute"
+                },
+                {
+                    "type": "html",
+                    "value": " ",
+                    "name": "blank"
+                },
+                {
+                    "type": "html",
+                    "value": "Moneda conmemorativa del Major Championship de CS2 Perfect World Shanghái 2024 que registra tu progreso a lo largo del evento, proporciona acceso completo al Desafío Pick'Em de Shanghái 2024, iconos para el chat de Steam.tv, desafíos de moneda y oportunidades ilimitadas para obtener grafitis en el juego durante todo el evento.\n\nPuedes subir de nivel tu moneda de Shanghái 2024 completando desafíos de moneda. Obtendrás una ficha regalo cada vez que la moneda suba de nivel.",
+                    "name": "description"
+                },
+                {
+                    "type": "html",
+                    "value": " ",
+                    "name": "blank"
+                },
+                {
+                    "type": "html",
+                    "value": "",
+                    "name": "attribute"
+                }
+            ],
+            "tradable": 0,
+            "name": "Moneda de oro de Shanghái 2024",
+            "name_color": "D2D2D2",
+            "type": "Coleccionable de aspecto extraordinario",
+            "market_name": "Moneda de oro de Shanghái 2024",
+            "market_hash_name": "Shanghai 2024 Gold Coin",
+            "commodity": 1,
+            "market_tradable_restriction": 7,
+            "market_marketable_restriction": 7,
+            "marketable": 0,
+            "tags": [
+                {
+                    "category": "Type",
+                    "internal_name": "CSGO_Type_Collectible",
+                    "localized_category_name": "Tipo",
+                    "localized_tag_name": "Coleccionable"
+                },
+                {
+                    "category": "Quality",
+                    "internal_name": "normal",
+                    "localized_category_name": "Categoría",
+                    "localized_tag_name": "Normal"
+                },
+                {
+                    "category": "Rarity",
+                    "internal_name": "Rarity_Ancient",
+                    "localized_category_name": "Calidad",
+                    "localized_tag_name": "de aspecto extraordinario",
+                    "color": "eb4b4b"
+                },
+                {
+                    "category": "Tournament",
+                    "internal_name": "Tournament23",
+                    "localized_category_name": "Torneo",
+                    "localized_tag_name": "Perfect World Shanghái 2024"
+                }
+            ]
+        },
+        {
+            "appid": 730,
+            "classid": "5672009126",
+            "instanceid": "6356516925",
+            "currency": 0,
+            "background_color": "",
+            "icon_url": "-9a81dlWLwJ2UUGcVs_nsVtzdOEdtWwKGZZLQHTxDZ7I56KU0Zwwo4NUX4oFJZEHLbXQ9Q1LO5kNoBhSQl-fVOG_wcbQVmJ5IABWuoX3e1U07P_efW8M6ovvldPawPSsar-Jwm0HuMEijuiWot_w2gLi-kdka276dYDAJA43N0aQpAbPDMGEPg",
+            "descriptions": [
+                {
+                    "type": "html",
+                    "value": "Otorgada por un servicio y logros excepcionales en 2024.",
+                    "name": "description"
+                },
+                {
+                    "type": "html",
+                    "value": " ",
+                    "name": "blank"
+                },
+                {
+                    "type": "html",
+                    "value": "Fecha de expedición: 27 nov 2024 GMT",
+                    "color": "99ccff",
+                    "name": "attr: issue date"
+                },
+                {
+                    "type": "html",
+                    "value": " ",
+                    "name": "blank"
+                },
+                {
+                    "type": "html",
+                    "value": "",
+                    "name": "attribute"
+                }
+            ],
+            "tradable": 0,
+            "actions": [
+                {
+                    "link": "steam://rungame/730/76561202255233023/+csgo_econ_action_preview%20S%owner_steamid%A%assetid%D7362801212533397073",
+                    "name": "Inspeccionar en el juego..."
+                }
+            ],
+            "name": "Medalla de Servicio de 2024",
+            "name_color": "D2D2D2",
+            "type": "Coleccionable de aspecto extraordinario",
+            "market_name": "Medalla de Servicio de 2024",
+            "market_hash_name": "2024 Service Medal",
+            "market_actions": [
+                {
+                    "link": "steam://rungame/730/76561202255233023/+csgo_econ_action_preview%20M%listingid%A%assetid%D7362801212533397073",
+                    "name": "Inspeccionar en el juego..."
+                }
+            ],
+            "commodity": 0,
+            "market_tradable_restriction": 7,
+            "market_marketable_restriction": 7,
+            "marketable": 0,
+            "tags": [
+                {
+                    "category": "Type",
+                    "internal_name": "CSGO_Type_Collectible",
+                    "localized_category_name": "Tipo",
+                    "localized_tag_name": "Coleccionable"
+                },
+                {
+                    "category": "Quality",
+                    "internal_name": "normal",
+                    "localized_category_name": "Categoría",
+                    "localized_tag_name": "Normal"
+                },
+                {
+                    "category": "Rarity",
+                    "internal_name": "Rarity_Ancient",
+                    "localized_category_name": "Calidad",
+                    "localized_tag_name": "de aspecto extraordinario",
+                    "color": "eb4b4b"
+                }
+            ]
+        },
+        {
+            "appid": 730,
+            "classid": "6276299434",
+            "instanceid": "6276337632",
+            "currency": 0,
+            "background_color": "",
+            "icon_url": "-9a81dlWLwJ2UUGcVs_nsVtzdOEdtWwKGZZLQHTxDZ7I56KU0Zwwo4NUX4oFJZEHLbXQ9Q1LO5kNoBhSQl-fV-Oh6N_aUFZxKDsF5ujxFABv3_eGdz4Tv4nuxYbclKSkZ7qJxD5Tv5Un0-jHpNSkiw3h_BZra2_0co7Acxh-Pw9t-5DFTQ",
+            "descriptions": [
+                {
+                    "type": "html",
+                    "value": "Este artículo conmemora: Major Championship de CS2 PGL Copenhague 2024.",
+                    "color": "ffd700",
+                    "name": "attribute"
+                },
+                {
+                    "type": "html",
+                    "value": " ",
+                    "name": "blank"
+                },
+                {
+                    "type": "html",
+                    "value": "Esta es una moneda conmemorativa del Major Championship de CS2 PGL Copenhague 2024 que registra tu progreso a lo largo del evento, proporciona acceso completo al Desafío Pick'Em de Copenhague 2024, iconos para el chat de Steam.tv, desafíos de moneda y oportunidades ilimitadas para obtener grafitis en el juego durante todo el evento.\n\nPuedes subir de nivel tu moneda de Copenhague 2024 completando desafíos de moneda. Obtendrás una ficha regalo cada vez que la moneda suba de nivel.",
+                    "name": "description"
+                },
+                {
+                    "type": "html",
+                    "value": " ",
+                    "name": "blank"
+                },
+                {
+                    "type": "html",
+                    "value": "",
+                    "name": "attribute"
+                }
+            ],
+            "tradable": 0,
+            "name": "Moneda de oro de Copenhague 2024",
+            "name_color": "D2D2D2",
+            "type": "Coleccionable de aspecto extraordinario",
+            "market_name": "Moneda de oro de Copenhague 2024",
+            "market_hash_name": "Copenhagen 2024 Gold Coin",
+            "commodity": 1,
+            "market_tradable_restriction": 7,
+            "market_marketable_restriction": 7,
+            "marketable": 0,
+            "tags": [
+                {
+                    "category": "Type",
+                    "internal_name": "CSGO_Type_Collectible",
+                    "localized_category_name": "Tipo",
+                    "localized_tag_name": "Coleccionable"
+                },
+                {
+                    "category": "Quality",
+                    "internal_name": "normal",
+                    "localized_category_name": "Categoría",
+                    "localized_tag_name": "Normal"
+                },
+                {
+                    "category": "Rarity",
+                    "internal_name": "Rarity_Ancient",
+                    "localized_category_name": "Calidad",
+                    "localized_tag_name": "de aspecto extraordinario",
+                    "color": "eb4b4b"
+                },
+                {
+                    "category": "Tournament",
+                    "internal_name": "Tournament22",
+                    "localized_category_name": "Torneo",
+                    "localized_tag_name": "PGL Copenhague 2024"
+                }
+            ]
+        },
+        {
+            "appid": 730,
+            "classid": "5537026493",
+            "instanceid": "0",
+            "currency": 0,
+            "background_color": "",
+            "icon_url": "-9a81dlWLwJ2UUGcVs_nsVtzdOEdtWwKGZZLQHTxDZ7I56KU0Zwwo4NUX4oFJZEHLbXO9B9WLbU5oA9OA1rRS_Ko6J-CHVwmdwZV4b_xegJkivWaKTsbv921wtaNz6fyZO-Gxz0EvpUj2b-SpNS7mFqzxFR2Pic",
+            "descriptions": [
+                {
+                    "type": "html",
+                    "value": "Este kit reemplazará toda la música del juego y se puede compartir con cualquier compañero de partida. También incluye un himno que escucharán todos los presentes cuando seas nombrado Jugador Más Valioso de la ronda.\n\nEl kit reemplaza la siguiente música:\n- Menú principal\n- Inicio y fin de ronda\n- Objetivo del mapa\n- Advertencia de diez segundos\n- Cámara de muerte",
+                    "name": "description"
+                },
+                {
+                    "type": "html",
+                    "value": " ",
+                    "name": "blank"
+                },
+                {
+                    "type": "html",
+                    "value": "Kit de música por defecto de CS:GO, presentada con el lanzamiento de CS:GO en 2012.",
+                    "name": "description"
+                },
+                {
+                    "type": "html",
+                    "value": " ",
+                    "name": "blank"
+                },
+                {
+                    "type": "html",
+                    "value": "",
+                    "name": "attribute"
+                }
+            ],
+            "tradable": 0,
+            "name": "Kit de música | Valve, CS:GO",
+            "name_color": "D2D2D2",
+            "type": "Kit de música de grado alto",
+            "market_name": "Kit de música | Valve, CS:GO",
+            "market_hash_name": "Music Kit | Valve, CS:GO",
+            "commodity": 1,
+            "market_tradable_restriction": 7,
+            "market_marketable_restriction": 7,
+            "marketable": 0,
+            "tags": [
+                {
+                    "category": "Type",
+                    "internal_name": "CSGO_Type_MusicKit",
+                    "localized_category_name": "Tipo",
+                    "localized_tag_name": "Kit de música"
+                },
+                {
+                    "category": "Quality",
+                    "internal_name": "normal",
+                    "localized_category_name": "Categoría",
+                    "localized_tag_name": "Normal"
+                },
+                {
+                    "category": "Rarity",
+                    "internal_name": "Rarity_Rare",
+                    "localized_category_name": "Calidad",
+                    "localized_tag_name": "de grado alto",
+                    "color": "4b69ff"
+                }
+            ]
+        },
+        {
+            "appid": 730,
+            "classid": "5537026494",
+            "instanceid": "0",
+            "currency": 0,
+            "background_color": "",
+            "icon_url": "-9a81dlWLwJ2UUGcVs_nsVtzdOEdtWwKGZZLQHTxDZ7I56KU0Zwwo4NUX4oFJZEHLbXQ9Q1LO5kNoBhSQl-fROuk2fDQQFp7a1FU4-rxLVc1h_LOcGQQvovux9fbwKKsMumAxz0CvMYk2b2To9Tz3gD6ux07ellOukQ",
+            "descriptions": [
+                {
+                    "type": "html",
+                    "value": "Esta insignia conmemora haber formado parte lealmente de la comunidad de Counter‑Strike: Global Offensive antes del lanzamiento de Counter‑Strike 2.\n\n<i>Las leyendas nunca mueren.</i>",
+                    "name": "description"
+                },
+                {
+                    "type": "html",
+                    "value": " ",
+                    "name": "blank"
+                },
+                {
+                    "type": "html",
+                    "value": "",
+                    "name": "attribute"
+                }
+            ],
+            "tradable": 0,
+            "actions": [
+                {
+                    "link": "steam://rungame/730/76561202255233023/+csgo_econ_action_preview%20S%owner_steamid%A%assetid%D9865885208039583652",
+                    "name": "Inspeccionar en el juego..."
+                }
+            ],
+            "name": "Insignia de Global Offensive",
+            "name_color": "D2D2D2",
+            "type": "Coleccionable de aspecto extraordinario",
+            "market_name": "Insignia de Global Offensive",
+            "market_hash_name": "Global Offensive Badge",
+            "market_actions": [
+                {
+                    "link": "steam://rungame/730/76561202255233023/+csgo_econ_action_preview%20M%listingid%A%assetid%D9865885208039583652",
+                    "name": "Inspeccionar en el juego..."
+                }
+            ],
+            "commodity": 0,
+            "market_tradable_restriction": 7,
+            "market_marketable_restriction": 7,
+            "marketable": 0,
+            "tags": [
+                {
+                    "category": "Type",
+                    "internal_name": "CSGO_Type_Collectible",
+                    "localized_category_name": "Tipo",
+                    "localized_tag_name": "Coleccionable"
+                },
+                {
+                    "category": "Quality",
+                    "internal_name": "normal",
+                    "localized_category_name": "Categoría",
+                    "localized_tag_name": "Normal"
+                },
+                {
+                    "category": "Rarity",
+                    "internal_name": "Rarity_Ancient",
+                    "localized_category_name": "Calidad",
+                    "localized_tag_name": "de aspecto extraordinario",
+                    "color": "eb4b4b"
+                }
+            ]
+        },
+        {
+            "appid": 730,
+            "classid": "5137072796",
+            "instanceid": "5598608734",
+            "currency": 0,
+            "background_color": "",
+            "icon_url": "-9a81dlWLwJ2UUGcVs_nsVtzdOEdtWwKGZZLQHTxDZ7I56KU0Zwwo4NUX4oFJZEHLbXQ9Q1LO5kNoBhSQl-fVOG_wcbQVmJ5IABWuoX3e1Uz7P_efW8MvN-0ktiPwK_yMO3Uwj8JsMQgi7-Y89ii3Vfh-Us6ZGH1JY6TdVU3ZkaQpAZlwjxjYg",
+            "descriptions": [
+                {
+                    "type": "html",
+                    "value": "Otorgada por un servicio y logros excepcionales en 2023.",
+                    "name": "description"
+                },
+                {
+                    "type": "html",
+                    "value": " ",
+                    "name": "blank"
+                },
+                {
+                    "type": "html",
+                    "value": "Fecha de expedición: 30 oct 2023 GMT",
+                    "color": "99ccff",
+                    "name": "attr: issue date"
+                },
+                {
+                    "type": "html",
+                    "value": " ",
+                    "name": "blank"
+                },
+                {
+                    "type": "html",
+                    "value": "",
+                    "name": "attribute"
+                }
+            ],
+            "tradable": 0,
+            "actions": [
+                {
+                    "link": "steam://rungame/730/76561202255233023/+csgo_econ_action_preview%20S%owner_steamid%A%assetid%D5630529775782647832",
+                    "name": "Inspeccionar en el juego..."
+                }
+            ],
+            "name": "Medalla de Servicio de 2023",
+            "name_color": "D2D2D2",
+            "type": "Coleccionable de aspecto extraordinario",
+            "market_name": "Medalla de Servicio de 2023",
+            "market_hash_name": "2023 Service Medal",
+            "market_actions": [
+                {
+                    "link": "steam://rungame/730/76561202255233023/+csgo_econ_action_preview%20M%listingid%A%assetid%D5630529775782647832",
+                    "name": "Inspeccionar en el juego..."
+                }
+            ],
+            "commodity": 0,
+            "market_tradable_restriction": 7,
+            "market_marketable_restriction": 7,
+            "marketable": 0,
+            "tags": [
+                {
+                    "category": "Type",
+                    "internal_name": "CSGO_Type_Collectible",
+                    "localized_category_name": "Tipo",
+                    "localized_tag_name": "Coleccionable"
+                },
+                {
+                    "category": "Quality",
+                    "internal_name": "normal",
+                    "localized_category_name": "Categoría",
+                    "localized_tag_name": "Normal"
+                },
+                {
+                    "category": "Rarity",
+                    "internal_name": "Rarity_Ancient",
+                    "localized_category_name": "Calidad",
+                    "localized_tag_name": "de aspecto extraordinario",
+                    "color": "eb4b4b"
+                }
+            ]
+        },
+        {
+            "appid": 730,
+            "classid": "4614639254",
+            "instanceid": "188530139",
+            "currency": 0,
+            "background_color": "",
+            "icon_url": "-9a81dlWLwJ2UUGcVs_nsVtzdOEdtWwKGZZLQHTxDZ7I56KU0Zwwo4NUX4oFJZEHLbXQ9QVcJY8gulROWEPTTOz_h52CHFthNw1ovrWpJEk3g6ScJT9BtYvmxtnZlaCjMeqHzz8JuJx0j7-Wp9vz3QXs8kI-NmynOsbLJRmM74K8",
+            "descriptions": [
+                {
+                    "type": "html",
+                    "value": "Este artículo conmemora: Campeonato de CS:GO PGL Estocolmo 2021.",
+                    "color": "ffd700",
+                    "name": "attribute"
+                },
+                {
+                    "type": "html",
+                    "value": " ",
+                    "name": "blank"
+                },
+                {
+                    "type": "html",
+                    "value": "Esta pegatina puede aplicarse a cualquier arma que poseas y rasparse para que su aspecto parezca más desgastado. Puedes raspar la misma pegatina varias veces, haciendo que en cada una de ellas parezca más desgastada hasta llegar al punto en que sea eliminada del arma.",
+                    "name": "description"
+                },
+                {
+                    "type": "html",
+                    "value": " ",
+                    "name": "blank"
+                },
+                {
+                    "type": "html",
+                    "value": "",
+                    "color": "00a000",
+                    "name": "attribute"
+                }
+            ],
+            "tradable": 1,
+            "actions": [
+                {
+                    "link": "steam://rungame/730/76561202255233023/+csgo_econ_action_preview%20S%owner_steamid%A%assetid%D903059019807455817",
+                    "name": "Inspeccionar en el juego..."
+                }
+            ],
+            "name": "Pegatina | FURIA (holográfica) | Estocolmo 2021",
+            "name_color": "D2D2D2",
+            "type": "Pegatina singular",
+            "market_name": "Pegatina | FURIA (holográfica) | Estocolmo 2021",
+            "market_hash_name": "Sticker | FURIA (Holo) | Stockholm 2021",
+            "market_actions": [
+                {
+                    "link": "steam://rungame/730/76561202255233023/+csgo_econ_action_preview%20M%listingid%A%assetid%D903059019807455817",
+                    "name": "Inspeccionar en el juego..."
+                }
+            ],
+            "commodity": 1,
+            "market_tradable_restriction": 7,
+            "market_marketable_restriction": 7,
+            "marketable": 1,
+            "tags": [
+                {
+                    "category": "Type",
+                    "internal_name": "CSGO_Tool_Sticker",
+                    "localized_category_name": "Tipo",
+                    "localized_tag_name": "Pegatina"
+                },
+                {
+                    "category": "Quality",
+                    "internal_name": "normal",
+                    "localized_category_name": "Categoría",
+                    "localized_tag_name": "Normal"
+                },
+                {
+                    "category": "Rarity",
+                    "internal_name": "Rarity_Mythical",
+                    "localized_category_name": "Calidad",
+                    "localized_tag_name": "singular",
+                    "color": "8847ff"
+                },
+                {
+                    "category": "StickerCategory",
+                    "internal_name": "TeamLogo",
+                    "localized_category_name": "Tipo de pegatina",
+                    "localized_tag_name": "Logo de equipo"
+                },
+                {
+                    "category": "Tournament",
+                    "internal_name": "Tournament18",
+                    "localized_category_name": "Torneo",
+                    "localized_tag_name": "PGL Estocolmo 2021"
+                },
+                {
+                    "category": "TournamentTeam",
+                    "internal_name": "Team85",
+                    "localized_category_name": "Equipo",
+                    "localized_tag_name": "FURIA"
+                },
+                {
+                    "category": "StickerCapsule",
+                    "internal_name": "crate_sticker_pack_stockh2021_legends_collection",
+                    "localized_category_name": "Colección de pegatinas",
+                    "localized_tag_name": "Pegatinas de leyendas de Estocolmo 2021"
+                }
+            ]
+        },
+        {
+            "appid": 730,
+            "classid": "4614639460",
+            "instanceid": "188530139",
+            "currency": 0,
+            "background_color": "",
+            "icon_url": "-9a81dlWLwJ2UUGcVs_nsVtzdOEdtWwKGZZLQHTxDZ7I56KU0Zwwo4NUX4oFJZEHLbXQ9QVcJY8gulROWEPTTOz_h52CHFB7MB5ovrWpJEk4gPeRd20WvY7hktCIxfOkY72Awj0GsJx32eySoIrxjFfhr0Q5YDuiOsbLJVDjqodn",
+            "descriptions": [
+                {
+                    "type": "html",
+                    "value": "Este artículo conmemora: Campeonato de CS:GO PGL Estocolmo 2021.",
+                    "color": "ffd700",
+                    "name": "attribute"
+                },
+                {
+                    "type": "html",
+                    "value": " ",
+                    "name": "blank"
+                },
+                {
+                    "type": "html",
+                    "value": "Esta pegatina puede aplicarse a cualquier arma que poseas y rasparse para que su aspecto parezca más desgastado. Puedes raspar la misma pegatina varias veces, haciendo que en cada una de ellas parezca más desgastada hasta llegar al punto en que sea eliminada del arma.",
+                    "name": "description"
+                },
+                {
+                    "type": "html",
+                    "value": " ",
+                    "name": "blank"
+                },
+                {
+                    "type": "html",
+                    "value": "",
+                    "color": "00a000",
+                    "name": "attribute"
+                }
+            ],
+            "tradable": 1,
+            "actions": [
+                {
+                    "link": "steam://rungame/730/76561202255233023/+csgo_econ_action_preview%20S%owner_steamid%A%assetid%D5063217102116173005",
+                    "name": "Inspeccionar en el juego..."
+                }
+            ],
+            "name": "Pegatina | MOUZ (holográfica) | Estocolmo 2021",
+            "name_color": "D2D2D2",
+            "type": "Pegatina singular",
+            "market_name": "Pegatina | MOUZ (holográfica) | Estocolmo 2021",
+            "market_hash_name": "Sticker | MOUZ (Holo) | Stockholm 2021",
+            "market_actions": [
+                {
+                    "link": "steam://rungame/730/76561202255233023/+csgo_econ_action_preview%20M%listingid%A%assetid%D5063217102116173005",
+                    "name": "Inspeccionar en el juego..."
+                }
+            ],
+            "commodity": 1,
+            "market_tradable_restriction": 7,
+            "market_marketable_restriction": 7,
+            "marketable": 1,
+            "tags": [
+                {
+                    "category": "Type",
+                    "internal_name": "CSGO_Tool_Sticker",
+                    "localized_category_name": "Tipo",
+                    "localized_tag_name": "Pegatina"
+                },
+                {
+                    "category": "Quality",
+                    "internal_name": "normal",
+                    "localized_category_name": "Categoría",
+                    "localized_tag_name": "Normal"
+                },
+                {
+                    "category": "Rarity",
+                    "internal_name": "Rarity_Mythical",
+                    "localized_category_name": "Calidad",
+                    "localized_tag_name": "singular",
+                    "color": "8847ff"
+                },
+                {
+                    "category": "StickerCategory",
+                    "internal_name": "TeamLogo",
+                    "localized_category_name": "Tipo de pegatina",
+                    "localized_tag_name": "Logo de equipo"
+                },
+                {
+                    "category": "Tournament",
+                    "internal_name": "Tournament18",
+                    "localized_category_name": "Torneo",
+                    "localized_tag_name": "PGL Estocolmo 2021"
+                },
+                {
+                    "category": "TournamentTeam",
+                    "internal_name": "Team106",
+                    "localized_category_name": "Equipo",
+                    "localized_tag_name": "MOUZ"
+                },
+                {
+                    "category": "StickerCapsule",
+                    "internal_name": "crate_sticker_pack_stockh2021_challengers_collection",
+                    "localized_category_name": "Colección de pegatinas",
+                    "localized_tag_name": "Pegatinas de aspirantes de Estocolmo 2021"
+                }
+            ]
+        },
+        {
+            "appid": 730,
+            "classid": "6276298784",
+            "instanceid": "6276302549",
+            "currency": 0,
+            "background_color": "",
+            "icon_url": "-9a81dlWLwJ2UUGcVs_nsVtzdOEdtWwKGZZLQHTxDZ7I56KU0Zwwo4NUX4oFJZEHLbXQ9Q1LO5kNoBhSQl-fReisxNvsQ1R3LgFaiej1eVRf1PzEdXNG6Y_vx9XZwPSiMLmGzm9SvJYnjO-Q9t_xjAGx-0Y6ZG6iJIXGcwI9fxiOrXmkq7IY",
+            "descriptions": [
+                {
+                    "type": "html",
+                    "value": "Este artículo conmemora: Campeonato de CS:GO BLAST.tv de París 2023.",
+                    "color": "ffd700",
+                    "name": "attribute"
+                },
+                {
+                    "type": "html",
+                    "value": " ",
+                    "name": "blank"
+                },
+                {
+                    "type": "html",
+                    "value": "Esta es una moneda conmemorativa del Major Championship de CS:GO BLAST.tv de París 2023 que registra tu progreso a lo largo del evento, proporciona acceso completo al Desafío Pick'Em de París 2023, iconos para el chat de Steam.tv, desafíos de moneda y oportunidades ilimitadas para obtener grafitis en el juego durante todo el evento.\n\nPuedes subir de nivel tu moneda de París 2023 completando desafíos de moneda. Obtendrás una ficha regalo cada vez que la moneda suba de nivel.",
+                    "name": "description"
+                },
+                {
+                    "type": "html",
+                    "value": " ",
+                    "name": "blank"
+                },
+                {
+                    "type": "html",
+                    "value": "",
+                    "name": "attribute"
+                }
+            ],
+            "tradable": 0,
+            "name": "Moneda de oro de París 2023",
+            "name_color": "D2D2D2",
+            "type": "Coleccionable de aspecto extraordinario",
+            "market_name": "Moneda de oro de París 2023",
+            "market_hash_name": "Paris 2023 Gold Coin",
+            "commodity": 1,
+            "market_tradable_restriction": 7,
+            "market_marketable_restriction": 7,
+            "marketable": 0,
+            "tags": [
+                {
+                    "category": "Type",
+                    "internal_name": "CSGO_Type_Collectible",
+                    "localized_category_name": "Tipo",
+                    "localized_tag_name": "Coleccionable"
+                },
+                {
+                    "category": "Quality",
+                    "internal_name": "normal",
+                    "localized_category_name": "Categoría",
+                    "localized_tag_name": "Normal"
+                },
+                {
+                    "category": "Rarity",
+                    "internal_name": "Rarity_Ancient",
+                    "localized_category_name": "Calidad",
+                    "localized_tag_name": "de aspecto extraordinario",
+                    "color": "eb4b4b"
+                },
+                {
+                    "category": "Tournament",
+                    "internal_name": "Tournament21",
+                    "localized_category_name": "Torneo",
+                    "localized_tag_name": "BLAST.tv París 2023"
+                }
+            ]
+        }
+    ],
+    "more_items": 1,
+    "last_assetid": "30171700907",
+    "total_inventory_count": 595,
+    "success": 1,
+    "rwgrsn": -2
+}

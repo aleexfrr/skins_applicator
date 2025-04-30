@@ -1,0 +1,9 @@
+# Ignorar carpeta de configuración del IDE JetBrains
+.idea/
+
+# Ignorar entorno virtual de Python
+.venv/
+
+# También puedes ignorar otros entornos virtuales comunes si usas distintos nombres
+venv/
+env/
