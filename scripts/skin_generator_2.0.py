@@ -52,7 +52,7 @@ def create_3d_model(skin_name):
     bpy.ops.object.delete(use_global=False)
 
     weapon_name = skin_name.split("_")[0].lower()
-    model_filename = f"weapon_{weapon_name}.obj"
+    model_filename = f"{weapon_name}.obj"
     model_path = os.path.join(WEAPONS_FOLDER, model_filename)
 
     if not os.path.exists(model_path):
@@ -156,7 +156,8 @@ def export_model_to_glb(obj, filename):
 
 def generate_skin_model(skin_name):
     # Usar .tga en lugar de .png
-    texture_path = os.path.join(ASSETS_FOLDER, skin_name + ".png")
+    # texture_path = os.path.join(ASSETS_FOLDER, skin_name + ".png")
+    texture_path = os.path.join(ASSETS_FOLDER, "skin.png")
     model_path = os.path.join(MODELS_FOLDER, skin_name + ".glb")
 
     if not os.path.exists(texture_path):
