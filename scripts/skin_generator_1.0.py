@@ -51,22 +51,21 @@ def create_3d_model(skin_name):
     bpy.ops.object.delete(use_global=False)
 
     weapon_name = skin_name.split("_")[0].lower()
-    model_filename = f"weapon_{weapon_name}.obj"
-    #model_filename = "weapon_deagle.obj"  # Cambia esto al nombre del modelo que necesites
+    model_filename = f"{weapon_name}.obj"
     model_path = os.path.join(WEAPONS_FOLDER, model_filename)
 
     if not os.path.exists(model_path):
-        print(f"Advertencia: No se encontró el modelo {model_path}. Usando cubo como modelo de respaldo.")
+        print(f"⚠️ Modelo no encontrado: {model_path}. Usando cubo como respaldo.")
         bpy.ops.mesh.primitive_cube_add(size=2)
         obj = bpy.context.active_object
         obj.name = "SkinModel"
     else:
         try:
-            print(f"Importando archivo OBJ desde: {model_path}")
+            print(f"📦 Importando modelo OBJ: {model_path}")
             obj = import_obj(model_path)
             obj.name = "SkinModel"
         except Exception as e:
-            print(f"Error al importar el archivo OBJ: {e}")
+            print(f"❌ Error al importar el OBJ: {e}")
             return None
 
     return obj
@@ -83,7 +82,7 @@ def scale_uvs_to_texture(obj, img):
         # Normalizar las coordenadas UV (en caso de que no estén dentro del rango [0, 1])
         uv.uv[0] = (uv.uv[0] % 1.0)  # Normalizar el valor en el eje X
         uv.uv[1] = (uv.uv[1] % 1.0)  # Normalizar el valor en el eje Y
-        
+
         # Escalar las coordenadas UV en función del tamaño de la textura
         uv.uv[0] *= width  # Escalar en el eje X
         uv.uv[1] *= height  # Escalar en el eje Y
@@ -107,7 +106,7 @@ def apply_texture_to_model(obj, texture_path):
     # Asegurarse de que el objeto tiene coordenadas UV
     if not obj.data.uv_layers:
         print("El objeto no tiene coordenadas UV. Creando un 'unwrap'.")
-        
+
         # Cambiar al modo de edición antes de hacer un 'unwrap'
         bpy.context.view_layer.objects.active = obj
         bpy.ops.object.mode_set(mode='EDIT')  # Cambiar a modo de edición
@@ -169,8 +168,7 @@ def generate_skin_model(skin_name):
 
     apply_texture_to_model(obj, texture_path)
     export_model_to_glb(obj, model_path)
-    print(f"Modelo 3D generado y exportado a: {model_path}")
-
+    print(f"✅ Modelo 3D generado y exportado a: {model_path}")
 
 def get_skin_data_by_classid(classid):
     with open("data/skins_data.json", "r", encoding="utf-8") as f:
