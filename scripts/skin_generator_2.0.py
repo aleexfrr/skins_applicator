@@ -12,7 +12,7 @@ def main(weapon_name):
     WEAPONS_FOLDER = os.path.join(BASE_DIR, "assets/weapons")
 
     model_path = os.path.join(WEAPONS_FOLDER, f"{weapon_name}.obj")
-    texture_path = os.path.join(ASSETS_FOLDER, f"{weapon_name}.tga")
+    texture_path = os.path.join(ASSETS_FOLDER, "awp_gungnir.png")
     export_path = os.path.join(MODELS_FOLDER, f"{weapon_name}.glb")
 
     # === LIMPIA LA ESCENA ===
