@@ -1,11 +1,11 @@
-import os, sys, bpy, json, re
+import os, sys, bpy, re
 
 # === CONFIGURACIÓN DE RUTAS ===
 BASE_DIR = os.getcwd()
 ASSETS_FOLDER = os.path.join(BASE_DIR, "assets/images")
 MODELS_FOLDER = os.path.join(BASE_DIR, "models")
 WEAPONS_FOLDER = os.path.join(BASE_DIR, "assets/weapons")
-SKINS_DATA_FILE = os.path.join(BASE_DIR, "data/skins_data.json")
+
 
 # === FUNCIONES AUXILIARES ===
 def sanitize_filename(name):
@@ -14,28 +14,22 @@ def sanitize_filename(name):
     name = re.sub(r'_+', '_', name)
     return name
 
-def get_skin_data_by_classid(classid):
-    with open(SKINS_DATA_FILE, "r", encoding="utf-8") as f:
-        data = json.load(f)
-    for skin in data["descriptions"]:
-        if skin["classid"] == str(classid):
-            return skin
-    return None
 
 # === SCRIPT PRINCIPAL ===
-def main(classid):
-    skin = get_skin_data_by_classid(classid)
-    if not skin:
-        print("❌ No se encontró la skin con ese classid.")
+def main(input_name):
+    # Separar nombre del arma y skin
+    if "_" not in input_name:
+        print("❌ Formato inválido. Usa: nombrearma_skin")
         return
 
-    print(f"🎯 Generando modelo para: {skin['market_name']}")
+    weapon_name, skin_name = input_name.split("_", 1)
 
-    weapon_name = skin["name"].split("|")[0].strip().lower().replace(" ", "_")
-    texture_path = os.path.join(ASSETS_FOLDER, f"{weapon_name}.tga")
+    print(f"🎯 Generando modelo para: {weapon_name} con skin {skin_name}")
 
     model_path = os.path.join(WEAPONS_FOLDER, f"{weapon_name}.obj")
-    export_path = os.path.join(MODELS_FOLDER, f"{sanitize_filename(skin['market_name'])}.glb")
+    texture_path = os.path.join(ASSETS_FOLDER, f"{input_name}.png")
+    export_filename = f"{weapon_name}_{skin_name}.glb"
+    export_path = os.path.join(MODELS_FOLDER, sanitize_filename(export_filename))
 
     # === LIMPIA LA ESCENA ===
     bpy.ops.object.select_all(action='SELECT')
@@ -75,6 +69,8 @@ def main(classid):
     bsdf_node.location = (0, 0)
     output_node.location = (400, 0)
 
+    if not os.path.exists(texture_path):
+        raise FileNotFoundError(f"Textura no encontrada: {texture_path}")
     tex_node.image = bpy.data.images.load(texture_path)
 
     links.new(tex_node.outputs['Color'], bsdf_node.inputs['Base Color'])
@@ -98,13 +94,14 @@ def main(classid):
 
     print(f"✅ Modelo exportado correctamente a: {export_path}")
 
+
 if __name__ == "__main__":
     if "--" in sys.argv:
         args_index = sys.argv.index("--") + 1
         if len(sys.argv) > args_index:
-            classid = sys.argv[args_index]
-            main(classid)
+            input_name = sys.argv[args_index]
+            main(input_name)
         else:
-            print("Error: no se proporcionó el classid después de '--'.")
+            print("Error: no se proporcionó el nombre del arma y skin después de '--'.")
     else:
-        print("Error: debes pasar el classid después de '--'.")
+        print("Error: debes pasar el nombre y skin con el formato 'arma_skin' después de '--'.")

@@ -1,43 +1,59 @@
-import os
-import sys
-import bpy
+import os, sys, bpy, json, re
 
-print("Iniciando el generador de skins...")
+# === CONFIGURACIÓN DE RUTAS ===
+BASE_DIR = os.getcwd()
+ASSETS_FOLDER = os.path.join(BASE_DIR, "assets/images")
+MODELS_FOLDER = os.path.join(BASE_DIR, "models")
+WEAPONS_FOLDER = os.path.join(BASE_DIR, "assets/weapons")
+SKINS_DATA_FILE = os.path.join(BASE_DIR, "data/skins_data.json")
 
-def main(weapon_name):
-    # === CONFIGURACIÓN DE RUTAS ===
-    BASE_DIR = os.getcwd()
-    ASSETS_FOLDER = os.path.join(BASE_DIR, "assets/images")
-    MODELS_FOLDER = os.path.join(BASE_DIR, "models")
-    WEAPONS_FOLDER = os.path.join(BASE_DIR, "assets/weapons")
+# === FUNCIONES AUXILIARES ===
+def sanitize_filename(name):
+    name = name.replace(" ", "_")
+    name = re.sub(r'[<>:"/\\|?*]', '_', name)
+    name = re.sub(r'_+', '_', name)
+    return name
+
+def get_skin_data_by_classid(classid):
+    with open(SKINS_DATA_FILE, "r", encoding="utf-8") as f:
+        data = json.load(f)
+    for skin in data["descriptions"]:
+        if skin["classid"] == str(classid):
+            return skin
+    return None
+
+# === SCRIPT PRINCIPAL ===
+def main(classid):
+    skin = get_skin_data_by_classid(classid)
+    if not skin:
+        print("❌ No se encontró la skin con ese classid.")
+        return
+
+    print(f"🎯 Generando modelo para: {skin['market_name']}")
+
+    weapon_name = skin["name"].split("|")[0].strip().lower().replace(" ", "_")
+    texture_path = os.path.join(ASSETS_FOLDER, f"{weapon_name}.tga")
 
     model_path = os.path.join(WEAPONS_FOLDER, f"{weapon_name}.obj")
-    texture_path = os.path.join(ASSETS_FOLDER, "awp_gungnir.png")
-    export_path = os.path.join(MODELS_FOLDER, f"{weapon_name}.glb")
+    export_path = os.path.join(MODELS_FOLDER, f"{sanitize_filename(skin['market_name'])}.glb")
 
     # === LIMPIA LA ESCENA ===
     bpy.ops.object.select_all(action='SELECT')
     bpy.ops.object.delete(use_global=False)
 
     # === IMPORTAR MODELO ===
-    if model_path.lower().endswith(".obj"):
-        bpy.ops.import_scene.obj(filepath=model_path)
-    elif model_path.lower().endswith(".fbx"):
-        bpy.ops.import_scene.fbx(filepath=model_path)
-    elif model_path.lower().endswith((".glb", ".gltf")):
-        bpy.ops.import_scene.gltf(filepath=model_path)
-    else:
-        raise ValueError("Formato de modelo no soportado")
+    if not os.path.exists(model_path):
+        raise FileNotFoundError(f"Modelo no encontrado: {model_path}")
+    bpy.ops.import_scene.obj(filepath=model_path)
 
     # === OBTENER OBJETO IMPORTADO ===
     imported_objects = bpy.context.selected_objects
     if not imported_objects:
         raise RuntimeError("No se ha importado ningún objeto")
-
     obj = imported_objects[0]
     bpy.context.view_layer.objects.active = obj
 
-    # === USAR O CREAR MATERIAL ===
+    # === MATERIALES ===
     if obj.data.materials:
         material = obj.data.materials[0]
         material.use_nodes = True
@@ -59,13 +75,12 @@ def main(weapon_name):
     bsdf_node.location = (0, 0)
     output_node.location = (400, 0)
 
-    image = bpy.data.images.load(texture_path)
-    tex_node.image = image
+    tex_node.image = bpy.data.images.load(texture_path)
 
     links.new(tex_node.outputs['Color'], bsdf_node.inputs['Base Color'])
     links.new(bsdf_node.outputs['BSDF'], output_node.inputs['Surface'])
 
-    # === UVs ===
+    # === UV MAP ===
     if not obj.data.uv_layers:
         bpy.ops.object.mode_set(mode='EDIT')
         bpy.ops.mesh.select_all(action='SELECT')
@@ -87,9 +102,9 @@ if __name__ == "__main__":
     if "--" in sys.argv:
         args_index = sys.argv.index("--") + 1
         if len(sys.argv) > args_index:
-            weapon_name = sys.argv[args_index]
-            main(weapon_name)
+            classid = sys.argv[args_index]
+            main(classid)
         else:
-            print("Error: no se proporcionó el nombre del arma después de '--'.")
+            print("Error: no se proporcionó el classid después de '--'.")
     else:
-        print("Error: debes pasar el nombre del arma después de '--'.")
+        print("Error: debes pasar el classid después de '--'.")
