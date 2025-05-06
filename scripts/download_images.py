@@ -59,4 +59,5 @@ def main(classid):
 
 if __name__ == "__main__":
     # Llamar a la función principal con un classid de ejemplo
-    main(6216439265)
+    main(6216439265) # M4A1-S - FADE
+    # main(6216347861) # Desert Eagle - Heat Treated
