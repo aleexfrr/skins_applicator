@@ -6,7 +6,6 @@ ASSETS_FOLDER = os.path.join(BASE_DIR, "assets/images")
 MODELS_FOLDER = os.path.join(BASE_DIR, "models")
 WEAPONS_FOLDER = os.path.join(BASE_DIR, "assets/weapons")
 
-
 # === FUNCIONES AUXILIARES ===
 def sanitize_filename(name):
     name = name.replace(" ", "_")
@@ -14,17 +13,14 @@ def sanitize_filename(name):
     name = re.sub(r'_+', '_', name)
     return name
 
-
 # === SCRIPT PRINCIPAL ===
-def main(input_name):
-    # Separar nombre del arma y skin
+def main(input_name, float_value=0.0):
     if "_" not in input_name:
         print("❌ Formato inválido. Usa: nombrearma_skin")
         return
 
     weapon_name, skin_name = input_name.split("_", 1)
-
-    print(f"🎯 Generando modelo para: {weapon_name} con skin {skin_name}")
+    print(f"🎯 Generando modelo para: {weapon_name} con skin {skin_name} (float: {float_value})")
 
     model_path = os.path.join(WEAPONS_FOLDER, f"{weapon_name}.obj")
     texture_path = os.path.join(ASSETS_FOLDER, f"{input_name}.png")
@@ -40,7 +36,6 @@ def main(input_name):
         raise FileNotFoundError(f"Modelo no encontrado: {model_path}")
     bpy.ops.import_scene.obj(filepath=model_path)
 
-    # === OBTENER OBJETO IMPORTADO ===
     imported_objects = bpy.context.selected_objects
     if not imported_objects:
         raise RuntimeError("No se ha importado ningún objeto")
@@ -61,20 +56,35 @@ def main(input_name):
     links = material.node_tree.links
     nodes.clear()
 
+    # === TEXTURA ORIGINAL ===
     tex_node = nodes.new(type='ShaderNodeTexImage')
-    bsdf_node = nodes.new(type='ShaderNodeBsdfPrincipled')
-    output_node = nodes.new(type='ShaderNodeOutputMaterial')
-
-    tex_node.location = (-400, 0)
-    bsdf_node.location = (0, 0)
-    output_node.location = (400, 0)
-
-    if not os.path.exists(texture_path):
-        raise FileNotFoundError(f"Textura no encontrada: {texture_path}")
+    tex_node.location = (-600, 0)
     tex_node.image = bpy.data.images.load(texture_path)
 
-    links.new(tex_node.outputs['Color'], bsdf_node.inputs['Base Color'])
-    links.new(bsdf_node.outputs['BSDF'], output_node.inputs['Surface'])
+    # === NODO DE DESGASTE ===
+    wear_color_node = nodes.new(type='ShaderNodeRGB')
+    wear_color_node.outputs[0].default_value = (0.2, 0.2, 0.2, 1)  # Gris para desgaste
+    wear_color_node.location = (-600, -200)
+
+    # === MEZCLA DE DESGASTE Y TEXTURA ===
+    mix_node = nodes.new(type='ShaderNodeMixRGB')
+    mix_node.blend_type = 'MIX'
+    mix_node.location = (-300, 0)
+    mix_node.inputs['Fac'].default_value = float_value  # El float controla la mezcla
+
+    # === BSDF ===
+    bsdf_node = nodes.new(type='ShaderNodeBsdfPrincipled')
+    bsdf_node.location = (0, 0)
+
+    # === SALIDA ===
+    output_node = nodes.new(type='ShaderNodeOutputMaterial')
+    output_node.location = (300, 0)
+
+    # === CONEXIONES ===
+    links.new(wear_color_node.outputs['Color'], mix_node.inputs['Color1'])  # Desgaste
+    links.new(tex_node.outputs['Color'], mix_node.inputs['Color2'])  # Textura original
+    links.new(mix_node.outputs['Color'], bsdf_node.inputs['Base Color'])  # Color final al BSDF
+    links.new(bsdf_node.outputs['BSDF'], output_node.inputs['Surface'])  # BSDF al output
 
     # === UV MAP ===
     if not obj.data.uv_layers:
@@ -94,13 +104,15 @@ def main(input_name):
 
     print(f"✅ Modelo exportado correctamente a: {export_path}")
 
-
+# === ARGUMENTOS ===
 if __name__ == "__main__":
     if "--" in sys.argv:
         args_index = sys.argv.index("--") + 1
-        if len(sys.argv) > args_index:
-            input_name = sys.argv[args_index]
-            main(input_name)
+        args = sys.argv[args_index:]
+        if len(args) >= 1:
+            input_name = args[0]
+            float_value = float(args[1]) if len(args) > 1 else 0.0
+            main(input_name, float_value)
         else:
             print("Error: no se proporcionó el nombre del arma y skin después de '--'.")
     else:
