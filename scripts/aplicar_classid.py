@@ -13,10 +13,15 @@ weapon_aliases = {
     "desert eagle": ["deagle", "deserteagle", "desert_eagle", "deag"],
     "m4a1-s": ["m4a1s", "m4a1_s", "m4a1-s"],
     "ak-47": ["ak", "ak47", "ak_47", "ak-47"],
+    "galil ar": ["galilar", "galil", "galil-ar", "galil_ar"],
+    "usp-s": ["usp", "usp-s", "usp_s"],
+    "ump-45" : ["ump", "ump45", "ump_45", "ump-45"],
 }
 
 skin_aliases = {
-    "dragon lore": ["dragon"],
+    "dragon lore": ["dragon", "dragonlore", "dragon_lore"],
+    "crime scene": ["crime", "crime_scene", "crimescene"],
+    "phoenix blacklight": ["phoenix", "blacklight", "phoenix_blacklight"],
 }
 
 # === FUNCIONES AUXILIARES ===
