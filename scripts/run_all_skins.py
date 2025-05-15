@@ -1,45 +1,73 @@
 import os
 import json
 import subprocess
+import re
 
 # Configuración rutas
 BASE_DIR = os.getcwd()
 SKINS_DATA_FILE = os.path.join(BASE_DIR, "data/skins_data.json")
-BLENDER_PATH = "blender"  # Si Blender no está en PATH, pon aquí la ruta completa
+BLENDER_PATH = "blender"  # Cambia si Blender no está en PATH
 
-SCRIPT_TO_RUN = os.path.join(BASE_DIR, "scripts/aplicar_classid.py")
+SCRIPT_TO_RUN = os.path.join(BASE_DIR, "scripts/aplicar_textura.py")
+
+PREFIXES = ["StatTrak™", "Souvenir"]
+
+def to_kebab_case(text):
+    return re.sub(r"[^\w]+", "-", text.strip().lower())
+
+def to_snake_case(text):
+    return re.sub(r"[^\w]+", "_", text.strip().lower())
+
+def sanitize_name(full_name):
+    # Quitar prefijos como StatTrak™ o Souvenir
+    for prefix in PREFIXES:
+        full_name = full_name.replace(prefix, "")
+
+    # Eliminar el wear (por ejemplo "(Factory New)")
+    full_name = re.sub(r"\s*\(.*?\)", "", full_name)
+
+    # Separar por "|"
+    if "|" not in full_name:
+        return None
+
+    weapon_name, skin_name = map(str.strip, full_name.split("|", 1))
+
+    # Normalizar formatos
+    weapon_kebab = to_kebab_case(weapon_name)
+    skin_snake = to_snake_case(skin_name)
+
+    return f"{weapon_kebab}_{skin_snake}"
 
 def main():
-    # Cargar JSON de skins
     with open(SKINS_DATA_FILE, "r", encoding="utf-8") as f:
         data = json.load(f)
 
-    # Extraer todos los classid únicos (como strings)
-    classids = set()
+    skin_names = set()
     for skin in data.get("descriptions", []):
-        classids.add(str(skin.get("classid", "")))
+        market_name = skin.get("market_hash_name", "")
+        if market_name:
+            normalized_name = sanitize_name(market_name)
+            if normalized_name:
+                skin_names.add(normalized_name)
 
-    print(f"Se encontraron {len(classids)} classids.")
+    print(f"Se encontraron {len(skin_names)} skins.")
 
-    # Ejecutar Blender por cada classid
-    for classid in classids:
-        print(f"\nEjecutando Blender para classid: {classid}")
+    for skin_name in skin_names:
+        print(f"\nEjecutando Blender para skin: {skin_name}")
         command = [
             BLENDER_PATH,
             "-b",
             "-P", SCRIPT_TO_RUN,
             "--",
-            classid
+            skin_name
         ]
-        # Llamar al proceso y esperar a que termine
         result = subprocess.run(command, capture_output=True, text=True, encoding="utf-8")
         if result.returncode != 0:
-            print(f"Error ejecutando Blender para classid {classid}:")
+            print(f"❌ Error ejecutando Blender para skin {skin_name}:")
             print(result.stderr)
         else:
-            print(f"Ejecutado correctamente para classid {classid}")
+            print(f"✅ Ejecutado correctamente para skin {skin_name}")
             print(result.stdout)
-            print(result.stderr)
 
 if __name__ == "__main__":
     main()
