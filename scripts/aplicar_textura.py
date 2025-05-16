@@ -2,7 +2,8 @@ import os, sys, bpy, re
 
 # === CONFIGURACIÓN DE RUTAS ===
 BASE_DIR = os.getcwd()
-ASSETS_FOLDER = os.path.abspath(os.path.join(BASE_DIR, "scripts/exportados"))
+ASSETS_FOLDER = os.path.abspath(os.path.join(BASE_DIR, "assets/images"))
+#ASSETS_FOLDER = os.path.abspath(os.path.join(BASE_DIR, "scripts/exportados"))
 MODELS_FOLDER = os.path.join(BASE_DIR, "models")
 WEAPONS_FOLDER = os.path.join(BASE_DIR, "assets/weapons")
 
@@ -14,10 +15,11 @@ weapon_aliases = {
     "galil-ar": ["galilar", "galil", "galil_ar"],
     "usp-s": ["usp", "usp-s", "usp_s"],
     "ump-45" : ["ump", "ump45", "ump_45", "ump-45"],
+    "karambit": ["kar", "karambit", "karam"],
 }
 
 skin_aliases = {
-    "dragon_lore": ["dragon", "dragonlore", "dragon_lore"],
+    "dragon_lore": ["dragon", "dragonlore", "dragon_lore", "lore"],
     "crime_scene": ["crime", "crime_scene", "crimescene"],
     "phoenix_blacklight": ["phoenix", "blacklight", "phoenix_blacklight"],
 }

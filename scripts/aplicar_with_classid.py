@@ -55,7 +55,7 @@ def get_aliases(name, alias_dict):
     else:
         return [name]
 
-def find_exact_texture(base_folder, texture_names, extensions):
+def find_texture(base_folder, texture_names, extensions):
     print(f"\n📁 Explorando carpeta: {base_folder}")
     print(f"📦 Extensiones permitidas: {extensions}")
 
@@ -133,7 +133,7 @@ def main(classid):
             possible_texture_names.append(f"{s}_{w}")
 
     print("🔍 Buscando textura entre:", possible_texture_names)
-    texture_path = find_exact_texture(ASSETS_FOLDER, possible_texture_names, [".tga", ".png", ".jpg"])
+    texture_path = find_texture(ASSETS_FOLDER, possible_texture_names, [".tga", ".png", ".jpg"])
     if not texture_path:
         raise FileNotFoundError("❌ No se encontró ninguna textura válida para la skin.")
     print("✅ Textura encontrada:", texture_path)
