@@ -9,8 +9,8 @@ WEAPONS_FOLDER = os.path.join(BASE_DIR, "assets/weapons")
 
 # === ALIAS DE ARMAS Y SKINS ===
 weapon_aliases = {
-    "desert-eagle": ["deagle", "deserteagle", "desert_eagle", "deag"],
-    "m4a1-s": ["m4a1s", "m4a1_s", "m4a1-s"],
+    "desert-eagle": ["desert_eagle", "deserteagle", "deag"],
+    "m4a1-s": ["m4a1s", "m4a1-s"],
     "ak-47": ["ak", "ak47", "ak_47", "ak-47"],
     "galil-ar": ["galilar", "galil", "galil_ar"],
     "usp-s": ["usp", "usp-s", "usp_s"],
@@ -36,7 +36,6 @@ def get_aliases(name, alias_dict):
 
 def find_exact_texture(base_folder, texture_names, extensions):
     print(f"\n📁 Explorando carpeta: {base_folder}")
-    print(f"📦 Extensiones permitidas: {extensions}")
 
     blacklist_keywords = ["red", "white", "overlay", "mask", "glow", "alpha", "normal", "rough", "ao", "depth", "tint"]
 
@@ -57,10 +56,6 @@ def find_exact_texture(base_folder, texture_names, extensions):
     return None
 
 def find_model(base_folder, weapon_candidates, extensions):
-    print(f"\n📁 Explorando carpeta: {base_folder}")
-    print(f"🔫 Armas: {weapon_candidates}")
-    print(f"📦 Extensiones permitidas: {extensions}")
-
     files = [
         f for f in os.listdir(base_folder)
         if os.path.splitext(f)[1].lower() in extensions
