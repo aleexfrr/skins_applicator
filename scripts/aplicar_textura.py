@@ -3,7 +3,7 @@ import os, sys, bpy, re
 # === CONFIGURACIÓN DE RUTAS ===
 BASE_DIR = os.getcwd()
 ASSETS_FOLDER = os.path.abspath(os.path.join(BASE_DIR, "assets/images"))
-#ASSETS_FOLDER = os.path.abspath(os.path.join(BASE_DIR, "scripts/exportados"))
+FALLBACK_TEXTURE_FOLDER = os.path.abspath(os.path.join(BASE_DIR, "scripts/exportados"))
 MODELS_FOLDER = os.path.join(BASE_DIR, "models")
 WEAPONS_FOLDER = os.path.join(BASE_DIR, "assets/weapons")
 
@@ -11,7 +11,7 @@ WEAPONS_FOLDER = os.path.join(BASE_DIR, "assets/weapons")
 weapon_aliases = {
     "desert-eagle": ["desert_eagle", "deserteagle", "deag"],
     "m4a1-s": ["m4a1s", "m4a1-s"],
-    "ak-47": ["ak", "ak47", "ak_47", "ak-47"],
+    "ak-47": ["ak", "ak_47", "ak-47"],
     "galil-ar": ["galilar", "galil", "galil_ar"],
     "usp-s": ["usp", "usp-s", "usp_s"],
     "ump-45" : ["ump", "ump45", "ump_45", "ump-45"],
@@ -52,7 +52,7 @@ def find_exact_texture(base_folder, texture_names, extensions):
                 print(f"🎯 Coincidencia con patrón '{pattern}': {file}")
                 return os.path.join(base_folder, file)
 
-    print("❌ No se encontró ninguna coincidencia precisa.")
+    print("❌ No se encontró ninguna coincidencia precisa en esta carpeta.")
     return None
 
 def find_model(base_folder, weapon_candidates, extensions):
@@ -89,8 +89,14 @@ def main(identifier):
 
     print(f"\n🔍 Buscando textura entre: {possible_texture_names}")
     texture_path = find_exact_texture(ASSETS_FOLDER, possible_texture_names, [".tga", ".png", ".jpg"])
+
+    # Intento secundario si no se encontró textura
     if not texture_path:
-        raise FileNotFoundError("❌ No se encontró ninguna textura válida.")
+        print("\n🔄 Intentando buscar textura en carpeta alternativa...")
+        texture_path = find_exact_texture(FALLBACK_TEXTURE_FOLDER, possible_texture_names, [".tga", ".png", ".jpg"])
+
+    if not texture_path:
+        raise FileNotFoundError("❌ No se encontró ninguna textura válida en ninguna carpeta.")
 
     print("✅ Textura encontrada:", texture_path)
 
