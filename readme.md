@@ -21,11 +21,4 @@ Este proyecto contiene una serie de scripts diseñados para automatizar el proce
    python main.py
    ```
 3. Personaliza los scripts según tus necesidades para modificar parámetros o integrar nuevas funcionalidades.
-
-## Contribuciones
-
-Si deseas contribuir al proyecto, por favor, sigue las buenas prácticas de desarrollo, documenta tus cambios y realiza pruebas antes de enviar un Pull Request.
-
-## Licencia
-
-Este proyecto se distribuye bajo la licencia [Inserta nombre de licencia aquí].
+4. Revisa la documentación de cada script para entender su funcionalidad y cómo interactúan entre sí.

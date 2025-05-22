@@ -9,19 +9,45 @@ WEAPONS_FOLDER = os.path.join(BASE_DIR, "assets/weapons")
 
 # === ALIAS DE ARMAS Y SKINS ===
 weapon_aliases = {
-    "desert-eagle": ["desert_eagle", "deserteagle", "deag"],
+    "desert-eagle": ["desert_eagle", "deagle", "deag"],
     "m4a1-s": ["m4a1s", "m4a1-s"],
-    "ak-47": ["ak", "ak_47", "ak-47"],
+    "ak-47": ["ak", "ak_47", "ak-47", "ak47"],
     "galil-ar": ["galilar", "galil", "galil_ar"],
     "usp-s": ["usp", "usp-s", "usp_s"],
     "ump-45" : ["ump", "ump45", "ump_45", "ump-45"],
     "karambit": ["kar", "karambit", "karam"],
+    "awp": ["awp", "awp-s"],
+    "broken-fang-gloves" : ["brokenfang-gloves", "brokenfang"],
+    "hand-wraps" : ["handwraps", "handwrap"],
+    "butterfly-knife" : ["butterflyknife", "butterfly"],
 }
 
 skin_aliases = {
     "dragon_lore": ["dragon", "dragonlore", "dragon_lore", "lore"],
+    "neo_noir": ["neo", "neonoir"],
     "crime_scene": ["crime", "crime_scene", "crimescene"],
     "phoenix_blacklight": ["phoenix", "blacklight", "phoenix_blacklight"],
+    "caution_" : ["caution", "caution_"],
+}
+
+# === MODELOS PERSONALIZADOS POR SKIN ===
+weapon_skin_models = {
+    "desert-eagle": {
+        "printstream": "desert_eagle.obj",
+        "heat_treated": "deagle.obj",
+    },
+    "m4a1-s": {
+        "fade": "m4a1-sil.obj",
+        "__default__": "m4a1-s.obj",
+    },
+    "awp": {
+        "longdog": "awp-s.obj",
+        "__default__": "awp.obj",
+    },
+    "ak-47": {
+        "inheritance": "ak47.obj",
+        "__default__": "ak-47.obj",
+    }
 }
 
 def sanitize_filename(name):
@@ -101,7 +127,29 @@ def main(identifier):
     print("✅ Textura encontrada:", texture_path)
 
     raw_weapon_model = weapon_raw.lower()
-    model_path = find_model(WEAPONS_FOLDER, [raw_weapon_model] + weapon_variants, [".obj", ".fbx"])
+    skin_key = sanitize_filename(skin_raw)
+    model_path = None
+
+    # Buscar modelo específico si aplica
+    if raw_weapon_model in weapon_skin_models:
+        weapon_models = weapon_skin_models[raw_weapon_model]
+        if skin_key in weapon_models:
+            model_filename = weapon_models[skin_key]
+            candidate_path = os.path.join(WEAPONS_FOLDER, model_filename)
+            if os.path.isfile(candidate_path):
+                model_path = candidate_path
+                print(f"🎯 Usando modelo específico para '{raw_weapon_model}_{skin_key}': {model_filename}")
+        elif "__default__" in weapon_models:
+            model_filename = weapon_models["__default__"]
+            candidate_path = os.path.join(WEAPONS_FOLDER, model_filename)
+            if os.path.isfile(candidate_path):
+                model_path = candidate_path
+                print(f"ℹ️ Usando modelo por defecto para '{raw_weapon_model}': {model_filename}")
+
+    # Fallback por coincidencia con alias si no se encontró
+    if not model_path:
+        model_path = find_model(WEAPONS_FOLDER, [raw_weapon_model] + weapon_variants, [".obj", ".fbx"])
+
     if not model_path:
         raise FileNotFoundError("❌ No se encontró el modelo del arma.")
     print("✅ Modelo encontrado:", model_path)

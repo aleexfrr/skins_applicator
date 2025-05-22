@@ -7,3 +7,7 @@
 # También puedes ignorar otros entornos virtuales comunes si usas distintos nombres
 venv/
 env/
+
+# Ignorar texturas extraidas del juego
+scripts/exportados
+scripts/filtrados
