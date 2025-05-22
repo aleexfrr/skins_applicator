@@ -12,6 +12,7 @@ Este proyecto contiene una serie de scripts diseñados para automatizar el proce
 
 - Python 3.12.10
 - Paquetes: `pip`, `requests` (y otros que puedas necesitar de acuerdo a tu entorno)
+- Blender 3.6.2
 
 ## Uso
 
