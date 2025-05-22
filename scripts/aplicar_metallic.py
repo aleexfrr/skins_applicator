@@ -18,12 +18,14 @@ weapon_aliases = {
     "karambit": ["kar", "karambit", "karam"],
     "dual-berettas": ["dualberettas", "dual", "duals"],
     "butterfly-knife" : ["butterflyknife", "butterfly"],
+    "paracord-knife" : ["paracordknife", "paracord"],
 }
 
 skin_aliases = {
     "dragon_lore": ["dragon", "dragonlore", "dragon_lore", "lore"],
     "crime_scene": ["crime", "crime_scene", "crimescene"],
     "phoenix_blacklight": ["phoenix", "blacklight", "phoenix_blacklight"],
+    "case_hardened": ["case", "case_hardened", "hardened"],
 }
 
 # === MODELOS PERSONALIZADOS POR SKIN ===

@@ -20,6 +20,7 @@ weapon_aliases = {
     "broken-fang-gloves" : ["brokenfang-gloves", "brokenfang"],
     "hand-wraps" : ["handwraps", "handwrap"],
     "butterfly-knife" : ["butterflyknife", "butterfly"],
+    "dual-berettas": ["dualberettas", "dual", "duals"],
 }
 
 skin_aliases = {

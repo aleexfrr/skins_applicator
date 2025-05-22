@@ -19,14 +19,18 @@ SKINS_DATA_URL = "https://steamcommunity.com/inventory/76561198322754349/730/2"
 
 PREFIXES = ["StatTrak™", "Souvenir"]
 
-METALLIC_KEYWORDS = [
-    "cromo", "metalizado", "metalizados", "brillante", "perl", "anodiz",
-    "carbón vegetal", "recubierto", "acero inoxidable",
-    "espejo", "iridiscente", "reflectante", "pulido", "dorado",
+METALLIC_NAME_KEYWORDS = [
+    "doppler", "gamma doppler", "marble fade", "fade",
+    "case hardened", "slaughter", "tiger tooth",
+    "ultraviolet", "black pearl", "blue steel",
+    "autotronic", "freehand", "crimson web",
+    "stained", "rust coat", "damascus steel",
+    "bright water", "night", "forest ddpat", "boreal forest",
+    "emerald", "hot rod", "gold",
 ]
 
 INVALID_KEYWORDS = [
-    "sticker", "music kit", "patch", "case", "key",
+    "sticker", "music kit", "patch", "key",
     "graffiti", "medal", "collectible", "pin",
     "name tag", "sealed graffiti", "coin", "spray"
 ]
@@ -48,25 +52,9 @@ def sanitize_name(full_name):
     skin_snake = to_snake_case(skin_name)
     return f"{weapon_kebab}_{skin_snake}"
 
-def is_metallic_description(skin):
-    # Verifica si es una Doppler directamente
-    market_name = skin.get("market_hash_name", "").lower()
-    if "doppler" in market_name or "fade" in market_name or "gamma doppler" in market_name or "gold" in market_name:
-        return True
-
-    # Verifica descripciones por keywords
-    descriptions = skin.get("descriptions", [])
-    for desc in descriptions:
-        value = desc.get("value", "")
-        if not value.strip():
-            continue
-        # Limpiar etiquetas HTML y bajar a minúsculas
-        text = re.sub(r"<.*?>", "", value).lower()
-        if any(keyword in text for keyword in METALLIC_KEYWORDS):
-            return True
-
-    return False
-
+def is_metallic_by_name(name):
+    lower_name = name.lower()
+    return any(keyword in lower_name for keyword in METALLIC_NAME_KEYWORDS)
 
 def is_valid_skin(market_hash_name):
     lower_name = market_hash_name.lower()
@@ -95,8 +83,7 @@ def main():
         processed.add(normalized_name)
         normalized_name = normalized_name.lstrip('-')
 
-        # is_metallic = is_metallic_description(skin.get("descriptions", []))
-        is_metallic = is_metallic_description(skin)
+        is_metallic = is_metallic_by_name(market_name)
         script_to_run = SCRIPT_METALLIC if is_metallic else SCRIPT_TEXTURE
         print(f"\n🛠 Ejecutando Blender para: {normalized_name} ({'metallic' if is_metallic else 'normal'})")
 
