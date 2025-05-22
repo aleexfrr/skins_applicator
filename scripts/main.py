@@ -57,12 +57,18 @@ class BlenderExecutor:
             errors="replace"
         )
 
-        if result.returncode != 0:
+        # Detectar error real aunque returncode sea 0
+        error_indicators = ["Traceback", "Error", "Exception"]
+        combined_output = (result.stdout or "") + (result.stderr or "")
+        has_error_output = any(err in combined_output for err in error_indicators)
+
+        if result.returncode != 0 or has_error_output:
             with open(self.error_log_path, "a", encoding="utf-8") as log_file:
                 log_file.write(f"\n❌ Error ejecutando Blender para '{name}':\n")
                 log_file.write("COMMAND:\n" + " ".join(command) + "\n")
                 log_file.write("STDOUT:\n" + (result.stdout or "") + "\n")
                 log_file.write("STDERR:\n" + (result.stderr or "") + "\n")
                 log_file.write("-" * 80 + "\n")
+            return False
 
-        return result.returncode == 0
+        return True
