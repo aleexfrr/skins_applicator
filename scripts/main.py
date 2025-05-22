@@ -1,139 +1,68 @@
-import os, subprocess, re, shutil, requests
+import re, subprocess
+from config import *
 
-# Configuración rutas
-BASE_DIR = os.getcwd()
-BLENDER_PATH = "blender"  # Cambia si Blender no está en PATH
+class SkinProcessor:
+    def __init__(self, data):
+        self.data = data
+        self.processed = set()
 
-EXPORT_DIR = os.path.join(BASE_DIR, "models")
-ZIP_FILE = os.path.join(BASE_DIR, "exported_models.zip")
+    @staticmethod
+    def to_kebab_case(text):
+        return re.sub(r"[^\w]+", "-", text.strip().lower())
 
-REMOTE_USER = "ubuntu"
-REMOTE_HOST = "192.168.1.100"
-REMOTE_PATH = "/home/ubuntu/skins/"
+    @staticmethod
+    def to_snake_case(text):
+        return re.sub(r"[^\w]+", "_", text.strip().lower())
 
-SCRIPT_TEXTURE = os.path.join(BASE_DIR, "scripts/aplicar_textura.py")
-SCRIPT_METALLIC = os.path.join(BASE_DIR, "scripts/aplicar_metallic.py")
+    def sanitize_name(self, full_name):
+        for prefix in PREFIXES:
+            full_name = full_name.replace(prefix, "")
+        full_name = re.sub(r"\s*\(.*?\)", "", full_name)
+        if "|" not in full_name:
+            return None
+        weapon_name, skin_name = map(str.strip, full_name.split("|", 1))
+        weapon_kebab = self.to_kebab_case(weapon_name)
+        skin_snake = self.to_snake_case(skin_name)
+        return f"{weapon_kebab}_{skin_snake}".lstrip("-")
 
-# URL donde se encuentra el JSON de skins
-SKINS_DATA_URL = "https://steamcommunity.com/inventory/76561198322754349/730/2"
+    def is_metallic_by_name(self, name):
+        lower_name = name.lower()
+        return any(keyword in lower_name for keyword in METALLIC_NAME_KEYWORDS)
 
-PREFIXES = ["StatTrak™", "Souvenir"]
+    def is_valid_skin(self, market_hash_name):
+        lower_name = market_hash_name.lower()
+        return not any(invalid in lower_name for invalid in INVALID_KEYWORDS)
 
-METALLIC_NAME_KEYWORDS = [
-    "doppler", "gamma doppler", "marble fade", "fade",
-    "case hardened", "slaughter", "tiger tooth",
-    "ultraviolet", "black pearl", "blue steel",
-    "autotronic", "freehand", "crimson web",
-    "stained", "rust coat", "damascus steel",
-    "bright water", "night", "forest ddpat", "boreal forest",
-    "emerald", "hot rod", "gold",
-]
+    def is_already_exported(self, name):
+        return os.path.exists(os.path.join(EXPORT_DIR, f"{name}.glb"))
 
-INVALID_KEYWORDS = [
-    "sticker", "music kit", "patch", "key",
-    "graffiti", "medal", "collectible", "pin",
-    "name tag", "sealed graffiti", "coin", "spray"
-]
+    def get_skins(self):
+        return self.data.get("descriptions", [])
 
-def to_kebab_case(text):
-    return re.sub(r"[^\w]+", "-", text.strip().lower())
+class BlenderExecutor:
+    def __init__(self):
+        os.makedirs(EXPORT_DIR, exist_ok=True)
+        os.makedirs(os.path.join(BASE_DIR, "logs"), exist_ok=True)
+        self.error_log_path = os.path.join(BASE_DIR, "logs", "blender_errors.log")
 
-def to_snake_case(text):
-    return re.sub(r"[^\w]+", "_", text.strip().lower())
+    def run(self, name, metallic):
+        script = SCRIPT_METALLIC if metallic else SCRIPT_TEXTURE
+        command = [BLENDER_PATH, "-b", "-P", script, "--", name]
 
-def sanitize_name(full_name):
-    for prefix in PREFIXES:
-        full_name = full_name.replace(prefix, "")
-    full_name = re.sub(r"\s*\(.*?\)", "", full_name)
-    if "|" not in full_name:
-        return None
-    weapon_name, skin_name = map(str.strip, full_name.split("|", 1))
-    weapon_kebab = to_kebab_case(weapon_name)
-    skin_snake = to_snake_case(skin_name)
-    return f"{weapon_kebab}_{skin_snake}"
+        result = subprocess.run(
+            command,
+            capture_output=True,
+            text=True,
+            encoding="utf-8",
+            errors="replace"
+        )
 
-def is_metallic_by_name(name):
-    lower_name = name.lower()
-    return any(keyword in lower_name for keyword in METALLIC_NAME_KEYWORDS)
-
-def is_valid_skin(market_hash_name):
-    lower_name = market_hash_name.lower()
-    return not any(invalid in lower_name for invalid in INVALID_KEYWORDS)
-
-def main():
-    print(f"📥 Descargando datos desde {SKINS_DATA_URL}...")
-    response = requests.get(SKINS_DATA_URL)
-    if response.status_code != 200:
-        print("❌ Error al descargar el JSON de skins.")
-        return
-
-    data = response.json()
-    skins = data.get("descriptions", [])
-    processed = set()
-
-    for skin in skins:
-        market_name = skin.get("market_hash_name", "")
-        if not market_name or not is_valid_skin(market_name):
-            continue
-
-        normalized_name = sanitize_name(market_name)
-        if not normalized_name or normalized_name in processed:
-            continue
-
-        processed.add(normalized_name)
-        normalized_name = normalized_name.lstrip('-')
-
-        is_metallic = is_metallic_by_name(market_name)
-        script_to_run = SCRIPT_METALLIC if is_metallic else SCRIPT_TEXTURE
-        print(f"\n🛠 Ejecutando Blender para: {normalized_name} ({'metallic' if is_metallic else 'normal'})")
-
-        command = [
-            BLENDER_PATH,
-            "-b",
-            "-P", script_to_run,
-            "--",
-            normalized_name
-        ]
-        result = subprocess.run(command, capture_output=True, text=True, encoding="utf-8")
         if result.returncode != 0:
-            print(f"❌ Error ejecutando Blender para skin {normalized_name}:")
-            print(result.stderr)
-        else:
-            print(f"✅ Ejecutado correctamente para skin {normalized_name}")
-            print(result.stdout)
+            with open(self.error_log_path, "a", encoding="utf-8") as log_file:
+                log_file.write(f"\n❌ Error ejecutando Blender para '{name}':\n")
+                log_file.write("COMMAND:\n" + " ".join(command) + "\n")
+                log_file.write("STDOUT:\n" + (result.stdout or "") + "\n")
+                log_file.write("STDERR:\n" + (result.stderr or "") + "\n")
+                log_file.write("-" * 80 + "\n")
 
-def compress_exported_models():
-    if os.path.exists(ZIP_FILE):
-        os.remove(ZIP_FILE)
-    shutil.make_archive("exported_models", "zip", EXPORT_DIR)
-    print("📦 Carpeta exportada comprimida correctamente.")
-
-def send_to_server():
-    scp_command = [
-        "scp",
-        ZIP_FILE,
-        f"{REMOTE_USER}@{REMOTE_HOST}:{REMOTE_PATH}"
-    ]
-    print(f"📤 Enviando '{ZIP_FILE}' a {REMOTE_USER}@{REMOTE_HOST}:{REMOTE_PATH}...")
-    result = subprocess.run(scp_command, capture_output=True, text=True, encoding="utf-8")
-    if result.returncode != 0:
-        print("❌ Error al enviar el archivo al servidor:")
-        print(result.stderr)
-    else:
-        print("✅ Archivo enviado correctamente.")
-
-def clean_up():
-    if os.path.exists(ZIP_FILE):
-        os.remove(ZIP_FILE)
-        print("🧹 Archivo ZIP local eliminado: exported_models.zip")
-    if os.path.exists(EXPORT_DIR):
-        shutil.rmtree(EXPORT_DIR)
-        print("🧹 Carpeta models/ eliminada.")
-    os.makedirs(EXPORT_DIR, exist_ok=True)
-    print("📁 Carpeta models/ recreada.")
-
-if __name__ == "__main__":
-    main()
-    # compress_exported_models()
-    # send_to_server()
-    # clean_up()
+        return result.returncode == 0

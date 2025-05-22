@@ -8,6 +8,9 @@
 venv/
 env/
 
+blender_logs
+scripts/__pycache__/
+
 # Ignorar texturas extraidas del juego
 scripts/exportados
 scripts/filtrados

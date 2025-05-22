@@ -19,7 +19,7 @@ Este proyecto contiene una serie de scripts diseñados para automatizar el proce
 1. Configura el entorno de Python e instala las dependencias necesarias.
 2. Ejecuta el script principal para iniciar el proceso de generación:
    ```bash
-   python main.py
+   python run.py
    ```
 3. Personaliza los scripts según tus necesidades para modificar parámetros o integrar nuevas funcionalidades.
 4. Revisa la documentación de cada script para entender su funcionalidad y cómo interactúan entre sí.
